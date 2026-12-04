@@ -20,12 +20,14 @@ Mantido por [STANTON BEACON](https://stanton-beacon.com).
 
 ```
 LIVE/
+  ATUAL                          ← nome da pasta da versão LIVE em uso
   4.10.3-LIVE.13220821/          ← <versão>-<canal>.<changelist>
     manifest.json                ← build, data do Data.p4k, contagens
     libs/foundry/records/…       ← um JSON por registro do DataCore
     Data/Localization/<idioma>/global.ini
 PTU/
-  <versão>-PTU.<changelist>/     ← mesmo formato
+  ATUAL                          ← nome da pasta da versão PTU em uso
+  5.0.0-PTU.13350365/            ← mesmo formato
 ```
 
 - **Caminhos originais preservados.** Os registros se referenciam por caminho relativo
@@ -66,5 +68,6 @@ The **entire DataCore** and **every language's `global.ini`** for each Star Citi
 (LIVE and PTU), extracted from `Data.p4k` as readable JSON. One folder per channel, one
 subfolder per build (`<version>-<channel>.<changelist>`), original paths preserved so the
 relative record references resolve. Output is deterministic, so `git diff` between two
-builds shows only what changed in the game. Use the sparse checkout above to fetch a single
+builds shows only what changed in the game. Each channel folder has an `ATUAL` file
+naming the build currently in use. Use the sparse checkout above to fetch a single
 build.
