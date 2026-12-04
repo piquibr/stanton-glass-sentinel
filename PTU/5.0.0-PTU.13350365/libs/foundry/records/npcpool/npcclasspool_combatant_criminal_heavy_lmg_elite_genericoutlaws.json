@@ -1,0 +1,11 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Criminal_Heavy_LMG_Elite_GenericOutlaws",
+  "_RecordId_": "053f51a1-6420-4741-96e0-75918d68e288",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_heavy_lmg_elite_genericoutlaws.json"}]}}

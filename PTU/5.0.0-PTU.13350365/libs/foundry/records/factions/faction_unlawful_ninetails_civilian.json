@@ -1,0 +1,23 @@
+{
+  "_RecordName_": "Faction.Faction_Unlawful_NineTails_Civilian",
+  "_RecordId_": "ab5c71b3-21cd-4006-97b8-c8eaead8b089",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "Faction",
+    "name": "@NineTails_RepUI_Name",
+    "description": "@NineTails_RepUI_Description",
+    "defaultReaction": "Neutral",
+    "alliedFactions": [
+      "file://./../../../../libs/foundry/records/factions/faction_special_alliedtoall.json",
+      "file://./../../../../libs/foundry/records/factions/faction_creature_neutral_livestock.json",
+      "file://./../../../../libs/foundry/records/factions/faction_unlawful_frontierfighters.json",
+      "file://./../../../../libs/foundry/records/factions/faction_creature_hostile_kopion_ninetails.json",
+      "file://./../../../../libs/foundry/records/factions/faction_unlawful_ninetails.json"],
+    "enemyFactions": [],
+    "friendlyFireBehaviorOverrides": [],
+    "factionType": "Unlawful",
+    "ableToArrest": false,
+    "policesLawfulTrespass": false,
+    "policesCriminality": false,
+    "noLegalRights": false,
+    "factionReputationRef": null}}

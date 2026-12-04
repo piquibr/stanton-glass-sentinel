@@ -1,0 +1,87 @@
+{
+  "_RecordName_": "CraftingBlueprintRecord.BP_CRAFT_klwe_ubarrel_lasr_s1",
+  "_RecordId_": "5dc65b8a-f959-4e96-9378-017bf203c328",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "CraftingBlueprintRecord",
+    "blueprint": {
+      "_Type_": "CraftingBlueprint",
+      "category": {
+        "_RecordPath_": "file://./../../../../../../../../../libs/foundry/records/crafting/blueprintcategories/blueprintcategorydatabase.json",
+        "_RecordName_": "BlueprintCategoryRecord.FPSWeapons",
+        "_RecordId_": "f9ccf95d-ad0e-4c33-97e0-e56c847a7e37"},
+      "blueprintName": "@LOC_PLACEHOLDER",
+      "processSpecificData": {
+        "_Type_": "CraftingProcess_Creation",
+        "entityClass": "file://./../../../../../../../../../libs/foundry/records/entities/scitem/weapons/weapon_modifier/klwe_ubarrel_lasr_s1.json"},
+      "tiers": [
+        {
+          "_Type_": "CraftingBlueprintTier",
+          "recipe": {
+            "_Type_": "CraftingRecipe",
+            "processSpecificData": null,
+            "costs": {
+              "_Type_": "CraftingRecipeCosts",
+              "craftTime": {
+                "_Type_": "TimeValue_Partitioned",
+                "days": 0,
+                "hours": 0,
+                "minutes": 0,
+                "seconds": 30.0},
+              "mandatoryCost": {
+                "_Type_": "CraftingCost_Select",
+                "context": [
+                  {
+                    "_Type_": "CraftingCostContext_ResultCompositionInclusion",
+                    "option": "Exclude"}],
+                "nameInfo": {
+                  "_Type_": "CraftingNameInfo",
+                  "debugName": "ASPECTS",
+                  "displayName": "@LOC_PLACEHOLDER"},
+                "count": 2,
+                "options": [
+                  {
+                    "_Type_": "CraftingCost_Select",
+                    "context": [],
+                    "nameInfo": {
+                      "_Type_": "CraftingNameInfo",
+                      "debugName": "EMITTER",
+                      "displayName": "@crafting_ui_slotname_emitter"},
+                    "count": 1,
+                    "options": [
+                      {
+                        "_Type_": "CraftingCost_Resource",
+                        "context": [],
+                        "resource": {
+                          "_RecordPath_": "file://./../../../../../../../../../libs/foundry/records/resourcetypedatabase/resourcetypedatabase.json",
+                          "_RecordName_": "ResourceType.Quartz",
+                          "_RecordId_": "35121003-f1af-481a-b16f-7f48d8af0efb"},
+                        "quantity": {
+                          "_Type_": "SStandardCargoUnit",
+                          "standardCargoUnits": 0.027},
+                        "minQuality": 0}]},
+                  {
+                    "_Type_": "CraftingCost_Select",
+                    "context": [],
+                    "nameInfo": {
+                      "_Type_": "CraftingNameInfo",
+                      "debugName": "WIRING",
+                      "displayName": "@crafting_ui_slotname_wiring"},
+                    "count": 1,
+                    "options": [
+                      {
+                        "_Type_": "CraftingCost_Resource",
+                        "context": [],
+                        "resource": {
+                          "_RecordPath_": "file://./../../../../../../../../../libs/foundry/records/resourcetypedatabase/resourcetypedatabase.json",
+                          "_RecordName_": "ResourceType.Copper",
+                          "_RecordId_": "a789f57a-e12b-4bcd-8132-e0c03d84fc89"},
+                        "quantity": {
+                          "_Type_": "SStandardCargoUnit",
+                          "standardCargoUnits": 0.03},
+                        "minQuality": 0}]}]},
+              "optionalCosts": []},
+            "results": {
+              "_Type_": "CraftingRecipeResults",
+              "results": []}},
+          "research": null}]}}}

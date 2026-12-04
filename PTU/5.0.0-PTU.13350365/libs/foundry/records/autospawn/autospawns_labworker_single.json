@@ -1,0 +1,10 @@
+{
+  "_RecordName_": "AutoSpawns.AutoSpawns_LabWorker_Single",
+  "_RecordId_": "1a3f37ea-bb0a-4609-a324-58b35027d2cc",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawns",
+    "autoSpawnData": [
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_labworker.json"}]}}

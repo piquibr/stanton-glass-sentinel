@@ -1,0 +1,26 @@
+{
+  "canal": "PTU",
+  "versao": "5.0.0",
+  "changelist": "13350365",
+  "pasta": "PTU/5.0.0-PTU.13350365",
+  "build_manifest": {
+    "Branch": "sc-alpha-5.0.0",
+    "Version": "5.0.203.46557",
+    "BuildDateStamp": "Thu Dec 03 2026",
+    "BuildId": "b359baba-436e-4d74-aedb-be1b3c6a8b70",
+    "Tag": "public",
+    "Config": "shipping",
+    "Shelved_Change": "13189109"
+  },
+  "data_p4k": {
+    "bytes": 165192331264,
+    "modificado": "2026-12-04 14:54 (Europe/Madrid)"
+  },
+  "extraido_em": "2026-12-04",
+  "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+  "conteudo": {
+    "registros_datacore": 66399,
+    "arquivos_localizacao": 11,
+    "bytes_total": 3404792719
+  }
+}

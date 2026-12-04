@@ -1,0 +1,13 @@
+{
+  "_RecordName_": "BlueprintPoolRecord.BP_MISSIONREWARD_NYX_Missionboard_34",
+  "_RecordId_": "f469c090-b25a-4901-869c-140dd3218c53",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "BlueprintPoolRecord",
+    "blueprintPoolDisplayName": "@LOC_UNINITIALIZED",
+    "useFirstElementAsDisplayName": false,
+    "blueprintRewards": [
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/attachments/optics/bp_craft_lbco_optics_tsco_x16_s3.json"}]}}

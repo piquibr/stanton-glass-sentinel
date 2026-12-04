@@ -1,0 +1,33 @@
+{
+  "_RecordName_": "ModuleDeclaration.UploadData_locked",
+  "_RecordId_": "e7753ea8-5a16-4a77-af67-49c4c0f504b8",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "ModuleDeclaration",
+    "module": "Libs/Subsumption/Missions/PU/Modules/SabotageData/SabotageData.xml",
+    "moduleType": {
+      "_Type_": "ModuleDeclarationType_Mission",
+      "requiredLocationModules": [],
+      "requiredResourceSlot": null,
+      "pausesLocationNPCAutospawns": false},
+    "locationEntities": [
+      {
+        "_Pointer_": "ptr:1",
+        "_Type_": "ModuleLocationEntities_Static",
+        "debugName": "ServerRack",
+        "requiredForInit": true,
+        "optional": false,
+        "acquiringStrategy": {
+          "_Type_": "ModuleLocationEntitiesAcquiringStrategy_ExactCount",
+          "count": 1},
+        "entityDeclarations": [
+          "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationentitytypes/interactable_terminal_datasabotage_locked.json"]}],
+    "properties": [],
+    "spawnedEntities": [],
+    "declaredObjectives": [],
+    "declaredVariables": [
+      {
+        "_Type_": "VariableDeclaration_LocationEntities",
+        "subsumptionVariableName": "ServerRack_BP",
+        "locationEntities": [
+          "_PointsTo_:ptr:1"]}]}}

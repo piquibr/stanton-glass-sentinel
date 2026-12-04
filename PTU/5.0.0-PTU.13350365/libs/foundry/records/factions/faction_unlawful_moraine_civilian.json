@@ -1,0 +1,21 @@
+{
+  "_RecordName_": "Faction.Faction_Unlawful_Moraine_Civilian",
+  "_RecordId_": "757e091e-3d37-4159-b7bb-d396822d3d4e",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "Faction",
+    "name": "@Factions_Moraine_DisplayName",
+    "description": "@Outlaw_RepUI_Description",
+    "defaultReaction": "Neutral",
+    "alliedFactions": [
+      "file://./../../../../libs/foundry/records/factions/faction_special_alliedtoall.json",
+      "file://./../../../../libs/foundry/records/factions/faction_creature_neutral_livestock.json",
+      "file://./../../../../libs/foundry/records/factions/faction_unlawful_moraine.json"],
+    "enemyFactions": [],
+    "friendlyFireBehaviorOverrides": [],
+    "factionType": "Unlawful",
+    "ableToArrest": false,
+    "policesLawfulTrespass": false,
+    "policesCriminality": false,
+    "noLegalRights": false,
+    "factionReputationRef": null}}

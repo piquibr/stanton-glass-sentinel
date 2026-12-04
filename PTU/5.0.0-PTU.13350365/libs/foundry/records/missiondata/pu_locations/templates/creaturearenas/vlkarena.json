@@ -1,0 +1,125 @@
+{
+  "_RecordName_": "MissionLocationTemplate.VlkArena",
+  "_RecordId_": "e3b2062d-7647-4a9c-945d-413c31a6bf05",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "MissionLocationTemplate",
+    "locationData": {
+      "_Type_": "MissionLocationData",
+      "locationClass": null,
+      "locationSize": null,
+      "locationFunction": null,
+      "generalTags": {
+        "_Type_": "MissionLocationTags",
+        "tags": [
+          {
+            "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.c70dbe51-3d1e-47b7-9795-290d3eba1728",
+            "_RecordId_": "c70dbe51-3d1e-47b7-9795-290d3eba1728"},
+          {
+            "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.3fe96e88-447c-4e90-9893-ba656a3ebd50",
+            "_RecordId_": "3fe96e88-447c-4e90-9893-ba656a3ebd50"}]},
+      "producesTags": {
+        "_Type_": "TagSearchTerm",
+        "positiveTags": [],
+        "negativeTags": []},
+      "consumesTags": {
+        "_Type_": "TagSearchTerm",
+        "positiveTags": [],
+        "negativeTags": []},
+      "aiSpawnTags": {
+        "_Type_": "TagList",
+        "tags": []},
+      "stringVariants": {
+        "_Type_": "MissionStringVariants",
+        "variants": []},
+      "missionModules": [
+        {
+          "_Type_": "SMissionLocationModule",
+          "isPersistent": false,
+          "missionModule": "Libs/Subsumption/Missions/PU/PlanetaryModules/vlkApexArena.xml",
+          "missionInputs": [],
+          "properties": [
+            {
+              "_Type_": "MissionProperty",
+              "missionVariableName": "Creature_SDs",
+              "extendedTextToken": "",
+              "value": {
+                "_Type_": "MissionPropertyValue_EntitySpawnDescriptions",
+                "spawnDescriptions": [
+                  {
+                    "_Type_": "SpawnDescription_EntityGroup",
+                    "Name": "",
+                    "entities": [
+                      {
+                        "_Type_": "SpawnDescription_EntityOptions",
+                        "options": [
+                          {
+                            "_Type_": "SpawnDescription_Entity",
+                            "tags": {
+                              "_Type_": "TagList",
+                              "tags": [
+                                {
+                                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.e1f514a8-13c8-4cc0-b7bf-0729e73dca48",
+                                  "_RecordId_": "e1f514a8-13c8-4cc0-b7bf-0729e73dca48"}]},
+                            "negativeTags": {
+                              "_Type_": "TagList",
+                              "tags": []},
+                            "markupTags": {
+                              "_Type_": "TagList",
+                              "tags": []},
+                            "entityTags": {
+                              "_Type_": "TagList",
+                              "tags": []},
+                            "amount": 12,
+                            "weight": 1.0}]}]}]}},
+            {
+              "_Type_": "MissionProperty",
+              "missionVariableName": "Apex_SDs",
+              "extendedTextToken": "",
+              "value": {
+                "_Type_": "MissionPropertyValue_EntitySpawnDescriptions",
+                "spawnDescriptions": [
+                  {
+                    "_Type_": "SpawnDescription_EntityGroup",
+                    "Name": "",
+                    "entities": [
+                      {
+                        "_Type_": "SpawnDescription_EntityOptions",
+                        "options": [
+                          {
+                            "_Type_": "SpawnDescription_Entity",
+                            "tags": {
+                              "_Type_": "TagList",
+                              "tags": [
+                                {
+                                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.04e90670-1c22-4e9d-a5e3-479b05c43654",
+                                  "_RecordId_": "04e90670-1c22-4e9d-a5e3-479b05c43654"}]},
+                            "negativeTags": {
+                              "_Type_": "TagList",
+                              "tags": [
+                                {
+                                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.1d4ec7e5-0785-4b62-92d9-dc3dc90de8cf",
+                                  "_RecordId_": "1d4ec7e5-0785-4b62-92d9-dc3dc90de8cf"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.cd33cc16-b5dd-44d5-b850-2edf2f5b7130",
+                                  "_RecordId_": "cd33cc16-b5dd-44d5-b850-2edf2f5b7130"}]},
+                            "markupTags": {
+                              "_Type_": "TagList",
+                              "tags": []},
+                            "entityTags": {
+                              "_Type_": "TagList",
+                              "tags": []},
+                            "amount": 1,
+                            "weight": 1.0}]}]}]}}]}],
+      "missionLimits": [],
+      "autoSpawnSettings": [],
+      "isSecurityNetworkHost": false,
+      "defaultSecurityNetworkManifest": null,
+      "disabled": false,
+      "entityClusterMember": "file://./../../../../../../../libs/foundry/records/missiondata/entityclustermembers/orbageddon/orbageddon_vlkarena.json"}}}

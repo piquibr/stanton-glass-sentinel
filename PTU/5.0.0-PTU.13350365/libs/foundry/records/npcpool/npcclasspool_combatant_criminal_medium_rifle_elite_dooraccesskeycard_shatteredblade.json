@@ -1,0 +1,15 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Criminal_Medium_Rifle_Elite_DoorAccessKeycard_ShatteredBlade",
+  "_RecordId_": "6b9f6086-2c28-4a90-ad52-aa9d5fb57b5c",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 50.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_medium_rifle_elite_dooraccesskeycard_shatteredblade.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 35.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_medium_rifle_elite_dooraccesskeycard_shatteredblade_mediumsec.json"}]}}

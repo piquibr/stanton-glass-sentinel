@@ -1,0 +1,35 @@
+{
+  "_RecordName_": "MissionItem.LockBox_1H",
+  "_RecordId_": "c6d08f87-22c9-4b79-95f8-308d4e89f6dc",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "MissionItem",
+    "tags": [
+      {
+        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.00ead468-9073-485b-a6df-ca6b94053603",
+        "_RecordId_": "00ead468-9073-485b-a6df-ca6b94053603"},
+      {
+        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.c08564a2-68d2-4eb1-903b-e3c3ecf12ac1",
+        "_RecordId_": "c08564a2-68d2-4eb1-903b-e3c3ecf12ac1"},
+      {
+        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.5e11a544-7fea-4160-b2bf-98c6cf9ee9df",
+        "_RecordId_": "5e11a544-7fea-4160-b2bf-98c6cf9ee9df"},
+      {
+        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.785d0459-9ddf-4836-ae2a-f77d7af85e82",
+        "_RecordId_": "785d0459-9ddf-4836-ae2a-f77d7af85e82"}],
+    "stringVariants": {
+      "_Type_": "MissionStringVariants",
+      "variants": [
+        {
+          "_Type_": "MissionStringVariant",
+          "tag": {
+            "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.0130de18-97e2-4d4c-9bb1-3e7ef5fd0490",
+            "_RecordId_": "0130de18-97e2-4d4c-9bb1-3e7ef5fd0490"},
+          "string": "@item_Name_GPI_Carryables_1H_Lockbox"}]},
+    "weighting": 1.0,
+    "entityClass": "file://./../../../../../../../libs/foundry/records/entities/scitem/gameplayinteractables/carryables/gpi_carryables_1h_lockbox.json"}}

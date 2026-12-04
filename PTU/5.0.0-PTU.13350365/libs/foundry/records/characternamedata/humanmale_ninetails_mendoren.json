@@ -1,0 +1,13 @@
+{
+  "_RecordName_": "CharacterRandomNameParams.HumanMale_Ninetails_MendoRen",
+  "_RecordId_": "e5ba9817-2128-4944-9261-01d6206dadc6",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CharacterRandomNameParams",
+    "firstNameString": "Name_NT_MendoRen",
+    "nickNameString": "",
+    "lastNameString": "",
+    "numFirstNames": 1,
+    "numNickNames": 0,
+    "numLastNames": 1,
+    "nicknameChance": 0.05}}

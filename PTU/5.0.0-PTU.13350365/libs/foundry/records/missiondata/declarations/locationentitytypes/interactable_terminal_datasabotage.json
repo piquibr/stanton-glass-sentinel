@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Interactable_Terminal_DataSabotage",
+  "_RecordId_": "4ec06550-7ff0-4410-8f59-41989bfb773a",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.08c25fc7-7bfc-4996-8bbd-42cd0bbf3a28",
+          "_RecordId_": "08c25fc7-7bfc-4996-8bbd-42cd0bbf3a28"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/datasabotage.json"}}

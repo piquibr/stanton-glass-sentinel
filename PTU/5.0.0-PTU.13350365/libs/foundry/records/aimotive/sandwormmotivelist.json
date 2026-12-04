@@ -1,0 +1,1031 @@
+{
+  "_RecordName_": "AIMotiveList.SandwormMotiveList",
+  "_RecordId_": "64792b92-2873-4695-9db9-fa950a25c47b",
+  "_RecordTag_": "CoreAI",
+  "_RecordValue_": {
+    "_Type_": "AIMotiveList",
+    "motiveList": [
+      {
+        "_Type_": "AIBossMotive",
+        "id": "2bc85f4a-f780-45da-8314-c17b74f12d7e",
+        "actionDefs": [
+          {
+            "_Pointer_": "ptr:5",
+            "_Type_": "AIMotiveAction",
+            "id": "c7ce4b3a-ce80-4ecc-9d59-f917c75fc851",
+            "actionName": "Wander",
+            "conditions": [],
+            "priority": 1000,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "AreaTPS",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/creaturebehaviourqueries/sandworm/sandwormwanderpositioninarena.json"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "NoAreaTPS",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/creaturebehaviourqueries/sandworm/sandwormwanderposition.json"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "NoSetupTPS",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/creaturebehaviourqueries/sandworm/sandwormwanderpositionnosetup.json"}]},
+          {
+            "_Pointer_": "ptr:11",
+            "_Type_": "AIMotiveAction",
+            "id": "388a55e9-ee94-48b1-8a7d-30de9e4bf489",
+            "actionName": "Entrance",
+            "conditions": [
+              {
+                "_Type_": "Condition_MaxNumUses",
+                "id": "9f5f8361-65d5-46db-aefa-98b6b911c371",
+                "minSatisfactionDuration": -1.0,
+                "maxNumUses": 1}],
+            "priority": 1,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "EmergeBurrowType",
+                "value": "Default"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "SubmergeBurrowType",
+                "value": "Default"}]},
+          {
+            "_Pointer_": "ptr:6",
+            "_Type_": "AIMotiveAction",
+            "id": "57a8073a-16e2-4c04-985b-ad7443f3982d",
+            "actionName": "SubmergeAndDespawn",
+            "conditions": [
+              {
+                "_Type_": "Condition_TimeSinceSpawn",
+                "id": "2b926c39-21cf-4756-9b9e-0dd37e543f30",
+                "minSatisfactionDuration": -1.0,
+                "timerDuration": 120.0},
+              {
+                "_Type_": "Condition_TimeSinceDamaged",
+                "id": "94c578bf-f0ac-4ac1-9ded-542309b184d5",
+                "minSatisfactionDuration": -1.0,
+                "timerDuration": 600.0,
+                "minDamage": {
+                  "_Type_": "DamageInfo",
+                  "DamagePhysical": 10.0,
+                  "DamageEnergy": 0.0,
+                  "DamageDistortion": 0.0,
+                  "DamageThermal": 0.0,
+                  "DamageBiochemical": 0.0,
+                  "DamageStun": 0.0}}],
+            "priority": 10,
+            "params": []},
+          {
+            "_Pointer_": "ptr:14",
+            "_Type_": "AIMotiveAction",
+            "id": "4b36d1fe-0b53-4f22-baf1-7e4cbc9f8197",
+            "actionName": "StaticBeam",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "51f2806b-d5a7-4990-98f6-e92d008d47f5",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_Stance",
+                "id": "1259627c-7a51-40e4-824c-c79cf2d2aff3",
+                "minSatisfactionDuration": -1.0,
+                "stance": "Stand",
+                "matchStance": true},
+              null],
+            "priority": 100,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FireMode",
+                "value": "Beam"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragId",
+                "value": "melee_heavy"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragTags",
+                "value": "beam"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Secondary"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattargetbeam.json"},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "BlockBulletBending",
+                "value": true}]},
+          {
+            "_Pointer_": "ptr:12",
+            "_Type_": "AIMotiveAction",
+            "id": "5301ad1d-d520-4be0-814b-3275411563b0",
+            "actionName": "StaticFlak",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "4c697608-ce65-4a01-94bd-608ba7686cf6",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_Stance",
+                "id": "a17e2e67-ed0a-4aec-b243-f4063d5d3e25",
+                "minSatisfactionDuration": -1.0,
+                "stance": "Stand",
+                "matchStance": true},
+              {
+                "_Type_": "Condition_SharedTimer",
+                "id": "bbf30f70-58e0-43e9-88e2-84d4cdd5f573",
+                "minSatisfactionDuration": -1.0,
+                "duration": 20.0,
+                "timerName": "FlakCooldown"}],
+            "priority": 70,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FireMode",
+                "value": "Flak"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragId",
+                "value": "melee_heavy"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragTags",
+                "value": "flak"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Primary"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattarget.json"},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "BlockBulletBending",
+                "value": true}]},
+          {
+            "_Pointer_": "ptr:3",
+            "_Type_": "AIMotiveAction",
+            "id": "40cdd098-f45a-4a1e-91e1-1490f910172a",
+            "actionName": "ForceEmerge",
+            "conditions": [
+              {
+                "_Type_": "Condition_ScriptedTrigger",
+                "id": "6e3bb7af-2090-46fa-9ff8-7651cfd1426b",
+                "minSatisfactionDuration": -1.0,
+                "resetAfterTrigger": true}],
+            "priority": 5,
+            "params": []},
+          {
+            "_Pointer_": "ptr:4",
+            "_Type_": "AIMotiveAction",
+            "id": "eace9964-c302-4113-b9c8-f3633cee04ee",
+            "actionName": "ForceSubmerge",
+            "conditions": [
+              {
+                "_Type_": "Condition_ScriptedTrigger",
+                "id": "53a9a5a0-1513-4c50-adfc-4b0a794d209b",
+                "minSatisfactionDuration": -1.0,
+                "resetAfterTrigger": true}],
+            "priority": 5,
+            "params": []},
+          {
+            "_Pointer_": "ptr:15",
+            "_Type_": "AIMotiveAction",
+            "id": "98faf778-ea6e-4257-b245-13785d86a1a6",
+            "actionName": "EmergeBeam",
+            "conditions": [],
+            "priority": 100,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "beam"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Secondary"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattargetbeam.json"},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "BlockBulletBending",
+                "value": true}]},
+          {
+            "_Pointer_": "ptr:8",
+            "_Type_": "AIMotiveAction",
+            "id": "aa5648de-f486-49fe-99c2-561d3175cc09",
+            "actionName": "EmergeFlak",
+            "conditions": [
+              {
+                "_Type_": "Condition_SharedTimer",
+                "id": "408146d8-6fbe-4197-8936-dbf7857c7baa",
+                "minSatisfactionDuration": -1.0,
+                "duration": 20.0,
+                "timerName": "FlakCooldown"}],
+            "priority": 70,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "flak"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Primary"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattarget.json"},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "BlockBulletBending",
+                "value": true}]},
+          {
+            "_Pointer_": "ptr:10",
+            "_Type_": "AIMotiveAction",
+            "id": "a1023d10-ac03-4090-a367-645cdbdb92fd",
+            "actionName": "EmergeNoAttack",
+            "conditions": [],
+            "priority": 500,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": ""}]},
+          {
+            "_Pointer_": "ptr:13",
+            "_Type_": "AIMotiveAction",
+            "id": "4df653b8-8b17-4ec5-905b-e15a36549234",
+            "actionName": "SubmergeBeam",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "e43f756b-2d06-4826-a2da-1cb880265906",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_Stance",
+                "id": "2bcb97e2-7e18-4630-90e7-5f6070360f71",
+                "minSatisfactionDuration": -1.0,
+                "stance": "Stand",
+                "matchStance": true}],
+            "priority": 200,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "beam"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Secondary"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattargetbeam.json"},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "BlockBulletBending",
+                "value": true}]},
+          {
+            "_Pointer_": "ptr:7",
+            "_Type_": "AIMotiveAction",
+            "id": "c6df8124-c2d7-4a91-9e0e-4930af1add66",
+            "actionName": "SubmergeFlak",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "6d1de581-31e2-4b42-ba9e-cdeb5a5d63fa",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_SharedTimer",
+                "id": "7012be1a-5443-4af6-8eef-36bd2bcbe056",
+                "minSatisfactionDuration": -1.0,
+                "duration": 20.0,
+                "timerName": "FlakCooldown"},
+              {
+                "_Type_": "Condition_Stance",
+                "id": "ce3f670c-ce3e-4842-9721-ad835de4295c",
+                "minSatisfactionDuration": -1.0,
+                "stance": "Stand",
+                "matchStance": true}],
+            "priority": 90,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "flak"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Primary"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattarget.json"},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "BlockBulletBending",
+                "value": true}]},
+          {
+            "_Pointer_": "ptr:9",
+            "_Type_": "AIMotiveAction",
+            "id": "0a4cd736-a76c-4aa1-94a1-7cead661af7b",
+            "actionName": "SubmergeNoAttack",
+            "conditions": [
+              {
+                "_Type_": "Condition_Stance",
+                "id": "b75d9b89-d70a-447d-9a50-6442e141dab2",
+                "minSatisfactionDuration": -1.0,
+                "stance": "Stand",
+                "matchStance": true}],
+            "priority": 500,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": ""}]},
+          {
+            "_Pointer_": "ptr:2",
+            "_Type_": "AIMotiveAction",
+            "id": "2f2d999d-e88d-480f-8154-0302dfab1c65",
+            "actionName": "TriggerAttack",
+            "conditions": [
+              {
+                "_Type_": "Condition_AudioIntensityHeard",
+                "id": "6a9c92e9-cd15-4b8b-94c7-dc659e78838a",
+                "minSatisfactionDuration": -1.0,
+                "threshold": 10.0,
+                "maxAllowedPause": 15.0,
+                "resetAfterTrigger": true},
+              {
+                "_Type_": "Condition_Stance",
+                "id": "ff7e03a0-289a-40ae-8cea-6c0428eeafbf",
+                "minSatisfactionDuration": 5.0,
+                "stance": "Underground",
+                "matchStance": true},
+              {
+                "_Type_": "Condition_Cooldown",
+                "id": "90f8dd5f-9c5a-43e4-a48e-29fc72d1a861",
+                "minSatisfactionDuration": -1.0,
+                "duration": 30.0,
+                "cooldownStartsImmediatelyUponActionTrigger": true,
+                "startsReady": true}],
+            "priority": 0,
+            "params": []},
+          {
+            "_Pointer_": "ptr:1",
+            "_Type_": "AIMotiveAction",
+            "id": "b9c1a989-713e-4fe8-9e84-5bd20089402a",
+            "actionName": "Stagger",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttachedEntityDestruction",
+                "id": "8ec411f0-f612-4b2d-b49f-ebf4693c3fae",
+                "minSatisfactionDuration": -1.0,
+                "tags": {
+                  "_Type_": "TagsDNF",
+                  "terms": [
+                    {
+                      "_Type_": "TagsDNFTerm",
+                      "positiveTags": [
+                        {
+                          "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                          "_RecordName_": "Tag.95a892e4-06bc-4c2c-a05d-8bc4db0894df",
+                          "_RecordId_": "95a892e4-06bc-4c2c-a05d-8bc4db0894df"}],
+                      "negativeTags": []}]},
+                "resetAfterTrigger": true}],
+            "priority": 0,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragId",
+                "value": "SpecialEvent"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragTags",
+                "value": "HPStagger"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "Default"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "BurrowTPS",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/creaturebehaviourqueries/sandworm/sandwormsubmergeposition.json"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Sidearm"}]},
+          {
+            "_Pointer_": "ptr:16",
+            "_Type_": "AIMotiveAction",
+            "id": "85ca937b-df5c-4f03-96d9-24df4eaa00c3",
+            "actionName": "MultiBeam",
+            "conditions": [
+              {
+                "_Type_": "Condition_Stance",
+                "id": "3a6d291f-6223-424d-9642-0347e04af947",
+                "minSatisfactionDuration": -1.0,
+                "stance": "Stand",
+                "matchStance": true},
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "f5848924-d680-41af-8ada-5b907ca9ff13",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_SharedTimer",
+                "id": "dce5a06e-97cd-4624-9314-aa96197948b5",
+                "minSatisfactionDuration": -1.0,
+                "duration": 60.0,
+                "timerName": "MultiAttackSharedTimer"}],
+            "priority": 65,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragId",
+                "value": "melee_heavy"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragTags",
+                "value": "beam+multi"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Secondary"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQueryMulti",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattargetbeam.json"},
+              {
+                "_Type_": "MotiveParameter_Int",
+                "name": "MaxNumTargets",
+                "value": 5},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "BlockBulletBending",
+                "value": true}]},
+          {
+            "_Pointer_": "ptr:17",
+            "_Type_": "AIMotiveAction",
+            "id": "9145712d-0309-439c-8da4-a4a545f819ef",
+            "actionName": "MultiFlak",
+            "conditions": [
+              {
+                "_Type_": "Condition_Stance",
+                "id": "3d0462d1-6401-4c8a-a3f9-03ac880661d8",
+                "minSatisfactionDuration": -1.0,
+                "stance": "Stand",
+                "matchStance": true},
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "f2e58cb3-84d9-42bd-99c0-3b9ab1bb3dee",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_SharedTimer",
+                "id": "7b8299f8-df6e-487b-9010-936e58471987",
+                "minSatisfactionDuration": -1.0,
+                "duration": 30.0,
+                "timerName": "MultiAttackSharedTimer"},
+              {
+                "_Type_": "Condition_SharedTimer",
+                "id": "061cb280-bd85-48b9-8bb7-002e0835a4b9",
+                "minSatisfactionDuration": -1.0,
+                "duration": 60.0,
+                "timerName": "FlakCooldown"}],
+            "priority": 50,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragId",
+                "value": "melee_heavy"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragTags",
+                "value": "flak+multi"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Primary"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQueryMulti",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattarget.json"},
+              {
+                "_Type_": "MotiveParameter_Int",
+                "name": "MaxNumTargets",
+                "value": 5},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "BlockBulletBending",
+                "value": true}]},
+          {
+            "_Pointer_": "ptr:23",
+            "_Type_": "AIMotiveAction",
+            "id": "fca4f790-9e58-49ed-a184-d016e36de335",
+            "actionName": "RapidDives",
+            "conditions": [
+              {
+                "_Type_": "Condition_Stance",
+                "id": "43e7ae18-b3ad-4a47-95af-3442f6fb63d3",
+                "minSatisfactionDuration": -1.0,
+                "stance": "Stand",
+                "matchStance": true},
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "e7cee856-e394-436d-8a28-e1656b49583b",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_SharedTimer",
+                "id": "83065b29-8d53-4c55-bb2e-5fcfb519118b",
+                "minSatisfactionDuration": -1.0,
+                "duration": 90.0,
+                "timerName": "DivesCooldown"}],
+            "priority": 25,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "SubmergeBurrowType",
+                "value": "various"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "various"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Secondary"},
+              {
+                "_Type_": "MotiveParameter_Int",
+                "name": "NumDives",
+                "value": 3},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "DiveDirectionTPS",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/creaturebehaviourqueries/sandworm/sandwormsubmergeposition.json"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQueryMulti",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattarget.json"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattarget.json"},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "BlockBulletBending",
+                "value": false}]},
+          {
+            "_Pointer_": "ptr:24",
+            "_Type_": "AIMotiveAction",
+            "id": "d3a3c4f7-8235-4acf-8ddf-ed896d7276ae",
+            "actionName": "RapidDivesWithFlak",
+            "conditions": [
+              {
+                "_Type_": "Condition_SharedTimer",
+                "id": "6045e886-411f-4553-a8bb-84634c365ad0",
+                "minSatisfactionDuration": -1.0,
+                "duration": 60.0,
+                "timerName": "FlakCooldown"},
+              {
+                "_Type_": "Condition_Stance",
+                "id": "a7cd56e9-21fc-402e-8f56-5f20d458488f",
+                "minSatisfactionDuration": -1.0,
+                "stance": "Stand",
+                "matchStance": true},
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "f06bdc40-58f9-4afd-95e2-4ced9703eb14",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_SharedTimer",
+                "id": "0c41e920-4c20-4a6b-abe4-1684b71c02fe",
+                "minSatisfactionDuration": -1.0,
+                "duration": 90.0,
+                "timerName": "DivesCooldown"}],
+            "priority": 24,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "SubmergeBurrowType",
+                "value": "various"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "various"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Secondary"},
+              {
+                "_Type_": "MotiveParameter_Int",
+                "name": "NumDives",
+                "value": 3},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "DiveDirectionTPS",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/creaturebehaviourqueries/sandworm/sandwormsubmergeposition.json"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQueryMulti",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattarget.json"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattarget.json"},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "BlockBulletBending",
+                "value": false}]},
+          {
+            "_Pointer_": "ptr:18",
+            "_Type_": "AIMotiveAction",
+            "id": "fc34cef2-d00b-4268-ae2f-27f6c9950b8d",
+            "actionName": "EmergeVariety",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "9fa089c3-40d6-47bb-a0ad-41a937f00308",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_SharedTimer",
+                "id": "7e9324ae-0c17-41b2-9916-398ff3d17840",
+                "minSatisfactionDuration": -1.0,
+                "duration": 20.0,
+                "timerName": "FlakCooldown"}],
+            "priority": 90,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "various"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Primary"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattarget.json"},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "BlockBulletBending",
+                "value": true}]},
+          {
+            "_Pointer_": "ptr:19",
+            "_Type_": "AIMotiveAction",
+            "id": "d7c6328c-0b02-40aa-b858-26b2d062fd23",
+            "actionName": "SubmergeVariety",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "56734c50-a4bb-490f-a357-7ff60f6dbd86",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_SharedTimer",
+                "id": "f5daaa41-8a46-473a-94f9-6b2a6032fd27",
+                "minSatisfactionDuration": -1.0,
+                "duration": 20.0,
+                "timerName": "FlakCooldown"},
+              {
+                "_Type_": "Condition_Stance",
+                "id": "7383e592-198d-4f4e-a9e6-07cad047d592",
+                "minSatisfactionDuration": -1.0,
+                "stance": "Stand",
+                "matchStance": true}],
+            "priority": 90,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "various"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Primary"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattarget.json"},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "BlockBulletBending",
+                "value": true}]},
+          {
+            "_Pointer_": "ptr:20",
+            "_Type_": "AIMotiveAction",
+            "id": "f2669634-8877-4e9d-a543-fc7b0c5c1d00",
+            "actionName": "LockOnBeam",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "886108b0-e7d2-42e2-b928-118538a4af57",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_Cooldown",
+                "id": "8cf1fe36-5381-4f0c-9eda-cbe3f55f3bd6",
+                "minSatisfactionDuration": -1.0,
+                "duration": 60.0,
+                "cooldownStartsImmediatelyUponActionTrigger": false,
+                "startsReady": true},
+              {
+                "_Type_": "Condition_TargetIsShip",
+                "id": "d6f12972-b591-41eb-8065-16ad318b15db",
+                "minSatisfactionDuration": -1.0,
+                "isShip": true},
+              {
+                "_Type_": "Condition_Stance",
+                "id": "d7746e08-dbbf-4cc4-a79b-dff6eba52b2a",
+                "minSatisfactionDuration": -1.0,
+                "stance": "Stand",
+                "matchStance": true}],
+            "priority": 100,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragId",
+                "value": "melee_heavy"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragTags",
+                "value": "beam+sustain"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Secondary"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattargetbeam.json"},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "BlockBulletBending",
+                "value": true}]},
+          {
+            "_Pointer_": "ptr:21",
+            "_Type_": "AIMotiveAction",
+            "id": "70b066cc-293b-41d5-881c-60c04f2420f4",
+            "actionName": "ScatterShot_OneTarget",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "ceef9ff9-7dc6-4d9f-91c6-a15a7b16c099",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_Cooldown",
+                "id": "1a10a022-5465-411e-a9ba-88a86eefc4c8",
+                "minSatisfactionDuration": -1.0,
+                "duration": 45.0,
+                "cooldownStartsImmediatelyUponActionTrigger": false,
+                "startsReady": false},
+              {
+                "_Type_": "Condition_Stance",
+                "id": "94676861-fdfb-4a04-b3a5-604febae1314",
+                "minSatisfactionDuration": -1.0,
+                "stance": "Stand",
+                "matchStance": true}],
+            "priority": 75,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragId",
+                "value": "melee_heavy"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragTags",
+                "value": "beam+rapid"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Secondary"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattargetbeam.json"},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "BlockBulletBending",
+                "value": true}]},
+          {
+            "_Pointer_": "ptr:22",
+            "_Type_": "AIMotiveAction",
+            "id": "539dd23e-83fd-49d6-a444-7950fb9a43b3",
+            "actionName": "ScatterShot_MultiTarget",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "9217202b-70a1-481a-b42c-499387a8d41f",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_PerceivedHostilesInRange",
+                "id": "52df121f-8b84-461d-a6d3-37bc0a9b883e",
+                "minSatisfactionDuration": -1.0,
+                "minimumCount": 2,
+                "maximumCount": -1,
+                "minimumRange": 0.0,
+                "maximumRange": 1000.0,
+                "halfAngle": 120.0,
+                "maxTime": 3.0},
+              {
+                "_Type_": "Condition_Cooldown",
+                "id": "999694ad-14ff-40e4-a585-4f4b528cd65b",
+                "minSatisfactionDuration": -1.0,
+                "duration": 45.0,
+                "cooldownStartsImmediatelyUponActionTrigger": false,
+                "startsReady": false},
+              {
+                "_Type_": "Condition_Stance",
+                "id": "36c6b0d2-efad-4f2c-8a6e-cf4fb63851c2",
+                "minSatisfactionDuration": -1.0,
+                "stance": "Stand",
+                "matchStance": true}],
+            "priority": 74,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragId",
+                "value": "melee_heavy"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragTags",
+                "value": "beam+rapid+multi"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "WeaponSlot",
+                "value": "EWeaponSelectionSlot_Secondary"},
+              {
+                "_Type_": "MotiveParameter_Int",
+                "name": "MaxNumTargets",
+                "value": 5},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TargetQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattargetbeam.json"},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "BlockBulletBending",
+                "value": true}]}],
+        "triggerableActions": [
+          "_PointsTo_:ptr:1",
+          "_PointsTo_:ptr:2",
+          "_PointsTo_:ptr:3",
+          "_PointsTo_:ptr:4"],
+        "globalBehaviorParameters": [
+          {
+            "_Type_": "MotiveParameter_TacticalQuery",
+            "name": "TargetQuery",
+            "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattarget.json"},
+          {
+            "_Type_": "MotiveParameter_TacticalQuery",
+            "name": "SubmergeTPS",
+            "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/creaturebehaviourqueries/sandworm/sandwormsubmergeposition.json"},
+          {
+            "_Type_": "MotiveParameter_String",
+            "name": "DefaultWeaponSlot",
+            "value": "EWeaponSelectionSlot_Primary"},
+          {
+            "_Type_": "MotiveParameter_Float",
+            "name": "MaxTurnToFaceTime",
+            "value": 5.0}],
+        "phases": [
+          {
+            "_Pointer_": "ptr:29",
+            "_Type_": "AIBossPhase",
+            "id": "11797b98-7cc0-43f8-be0c-759f0ee0e2f8",
+            "phaseName": "Global",
+            "availableActions": [
+              "_PointsTo_:ptr:2",
+              "_PointsTo_:ptr:1",
+              "_PointsTo_:ptr:5",
+              "_PointsTo_:ptr:6"],
+            "behaviorParameters": []},
+          {
+            "_Pointer_": "ptr:25",
+            "_Type_": "AIBossPhase",
+            "id": "6fc57a49-0d6d-44b6-8970-18de38023d00",
+            "phaseName": "Phase1",
+            "availableActions": [
+              "_PointsTo_:ptr:7",
+              "_PointsTo_:ptr:8",
+              "_PointsTo_:ptr:9",
+              "_PointsTo_:ptr:10",
+              "_PointsTo_:ptr:11",
+              "_PointsTo_:ptr:12"],
+            "behaviorParameters": []},
+          {
+            "_Pointer_": "ptr:26",
+            "_Type_": "AIBossPhase",
+            "id": "9a2ee263-44d7-476d-aab0-5bd1f74873ed",
+            "phaseName": "Phase2",
+            "availableActions": [
+              "_PointsTo_:ptr:7",
+              "_PointsTo_:ptr:13",
+              "_PointsTo_:ptr:9",
+              "_PointsTo_:ptr:8",
+              "_PointsTo_:ptr:10",
+              "_PointsTo_:ptr:12",
+              "_PointsTo_:ptr:14"],
+            "behaviorParameters": []},
+          {
+            "_Pointer_": "ptr:27",
+            "_Type_": "AIBossPhase",
+            "id": "cb9baa33-8eae-4d15-974a-c966cdbe9d39",
+            "phaseName": "Phase3",
+            "availableActions": [
+              "_PointsTo_:ptr:13",
+              "_PointsTo_:ptr:9",
+              "_PointsTo_:ptr:15",
+              "_PointsTo_:ptr:10",
+              "_PointsTo_:ptr:16",
+              "_PointsTo_:ptr:17",
+              "_PointsTo_:ptr:18",
+              "_PointsTo_:ptr:19",
+              "_PointsTo_:ptr:20",
+              "_PointsTo_:ptr:21",
+              "_PointsTo_:ptr:22"],
+            "behaviorParameters": []},
+          {
+            "_Pointer_": "ptr:28",
+            "_Type_": "AIBossPhase",
+            "id": "6b2e29fa-07a8-4121-89de-b60d9207621b",
+            "phaseName": "Phase4",
+            "availableActions": [
+              "_PointsTo_:ptr:13",
+              "_PointsTo_:ptr:9",
+              "_PointsTo_:ptr:15",
+              "_PointsTo_:ptr:10",
+              "_PointsTo_:ptr:23",
+              "_PointsTo_:ptr:24",
+              "_PointsTo_:ptr:20",
+              "_PointsTo_:ptr:17",
+              "_PointsTo_:ptr:21",
+              "_PointsTo_:ptr:22"],
+            "behaviorParameters": []}],
+        "transitions": [
+          {
+            "_Type_": "AIBossPhaseTransition",
+            "id": "bf9cbc62-4993-4bfb-a203-cef80a188246",
+            "from": "_PointsTo_:ptr:25",
+            "to": "_PointsTo_:ptr:26",
+            "conditions": [
+              {
+                "_Type_": "Condition_HPThreshold",
+                "id": "cc406ee1-9a65-4ba4-8ad8-9c23d596b526",
+                "minSatisfactionDuration": -1.0,
+                "threshold": 0.91}]},
+          {
+            "_Type_": "AIBossPhaseTransition",
+            "id": "af39738d-4ab7-409e-9313-0f41f893f8e3",
+            "from": "_PointsTo_:ptr:26",
+            "to": "_PointsTo_:ptr:27",
+            "conditions": [
+              {
+                "_Type_": "Condition_HPThreshold",
+                "id": "bb04becf-6455-49b7-8735-f3ae7adaffcb",
+                "minSatisfactionDuration": -1.0,
+                "threshold": 0.6}]},
+          {
+            "_Type_": "AIBossPhaseTransition",
+            "id": "116520f4-e61f-475b-8805-f8ad3b774189",
+            "from": "_PointsTo_:ptr:27",
+            "to": "_PointsTo_:ptr:28",
+            "conditions": [
+              {
+                "_Type_": "Condition_HPThreshold",
+                "id": "11c95033-d63f-4f15-a3bd-754fcd0a2637",
+                "minSatisfactionDuration": -1.0,
+                "threshold": 0.4}]}],
+        "initialPhase": "_PointsTo_:ptr:25",
+        "globalPhase": "_PointsTo_:ptr:29"}]}}

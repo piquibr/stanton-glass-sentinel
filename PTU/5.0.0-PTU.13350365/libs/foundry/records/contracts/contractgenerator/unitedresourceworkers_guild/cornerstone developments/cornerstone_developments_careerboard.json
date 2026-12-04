@@ -1,0 +1,2215 @@
+{
+  "_RecordName_": "ContractGenerator.Cornerstone_Developments_CareerBoard",
+  "_RecordId_": "c7570e32-fcbe-48cf-b922-012a986fcc44",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "ContractGenerator",
+    "generators": [
+      {
+        "_Type_": "ContractGeneratorHandler_Career",
+        "notForRelease": false,
+        "workInProgress": false,
+        "debugName": "Cornerstone_CareerBoard_Global",
+        "localGeneratorParams": {
+          "_Type_": "LocalContractGeneratorParams",
+          "scope": "PlanetaryBody",
+          "parentLocationGeneralTags": {
+            "_Type_": "TagsDNF",
+            "terms": []},
+          "factionIdentities": []},
+        "required_active_scenarios": [],
+        "defaultAvailability": {
+          "_Type_": "ContractAvailability",
+          "prerequisites": [],
+          "notifyOnAvailable": false,
+          "maxPlayersPerInstance": 1,
+          "onceOnly": false,
+          "availableInPrison": false,
+          "canReacceptAfterAbandoning": false,
+          "abandonedCooldownTime": 1.0,
+          "abandonedCooldownTimeVariation": 1.0,
+          "canReacceptAfterFailing": false,
+          "hasPersonalCooldown": false,
+          "personalCooldownTime": 1.0,
+          "personalCooldownTimeVariation": 1.0,
+          "hideInMobiGlas": true,
+          "missionBoardAvailability": "Career"},
+        "contractParams": {
+          "_Type_": "ContractParamOverrides",
+          "stringParamOverrides": [
+            {
+              "_Type_": "ContractStringParam",
+              "param": "Contractor",
+              "value": "@Cornerstone_RepUI_Name"}],
+          "boolParamOverrides": [],
+          "intParamOverrides": [],
+          "propertyTagReplacement": [],
+          "propertyOverrides": [],
+          "modifierOverrides": [],
+          "missionTypeOverride": null,
+          "overridePhaseMissionDetailsDisplayInfo": []},
+        "introContracts": [],
+        "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+        "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+        "contracts": [
+          {
+            "_Type_": "CareerContract",
+            "id": "324e2ecd-b553-4f3f-825a-93c390173df2",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "CB_URWG_G_Cornerstone_Diagnostics_Download_Single_H",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/findanddeliverintel_diagnostics.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@CB_URWG_G_Cornerstone_Diagnostics_Download_Single_H_Title_001"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@CB_URWG_G_Cornerstone_Diagnostics_Download_Single_H_Desc_001"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "StarchitectLocation_BP",
+                  "extendedTextToken": "Location",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.Large",
+                          "_RecordId_": "c5caa85f-a436-4613-98a1-f530c6b08371"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraLarge",
+                          "_RecordId_": "45c4eca7-181f-4f67-9231-2c42e56c4246"}]},
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "DropoffLocation_BP",
+                  "extendedTextToken": "Destination",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClasses",
+                      "locationClasses": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                          "_RecordName_": "MissionLocationClass.ClusterHub",
+                          "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                          "_RecordName_": "MissionLocationClass.SectorHub",
+                          "_RecordId_": "d89c1131-d2c2-41d1-94fd-d4d6e1cfdf7c"}]},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [
+              {
+                "_Type_": "ContractPrerequisite_Reputation",
+                "includePrerequisiteWhenSharing": false,
+                "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                "scope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                "exclude": false,
+                "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_02.json",
+                "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_50.json"}],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_hard.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_hard.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 16.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/general.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Barely_even_breaking_a_sweat_2",
+                "gameKnowledge": "Noob_gaming_or_tutorial_1"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank1.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank6.json"},
+          {
+            "_Type_": "CareerContract",
+            "id": "280fd63f-806d-4350-a08d-881d132b7929",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "CB_URWG_G_Cornerstone_PowerOn-Antenna_3Locations_H",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/poweronequipment_antenna_3location.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@CB_URWG_G_Cornerstone_PowerOn-Antenna_3Locations_H_Title_001"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@CB_URWG_G_Cornerstone_PowerOn-Antenna_3Locations_H_Desc_001"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Pointer_": "ptr:1",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Location1",
+                  "extendedTextToken": "Location01",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": null,
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Pointer_": "ptr:2",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Location2",
+                  "extendedTextToken": "Location02",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": null,
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": {
+                      "_Type_": "LocationCondition_NotLocation",
+                      "location": "_PointsTo_:ptr:1"},
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Location3",
+                  "extendedTextToken": "Location03",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": null,
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": {
+                      "_Type_": "LocationCondition_NotLocations",
+                      "locations": [
+                        "_PointsTo_:ptr:1",
+                        "_PointsTo_:ptr:2"]},
+                    "relativeLocationFilter": null}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [
+              {
+                "_Type_": "ContractPrerequisite_Reputation",
+                "includePrerequisiteWhenSharing": false,
+                "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                "scope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                "exclude": false,
+                "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_02.json",
+                "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_50.json"}],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_hard.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_hard.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 20.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/general.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Barely_even_breaking_a_sweat_2",
+                "gameKnowledge": "Noob_gaming_or_tutorial_1"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank1.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank6.json"},
+          {
+            "_Type_": "CareerContract",
+            "id": "c0a7d1f1-1444-40b2-afce-139ba152406b",
+            "notForRelease": true,
+            "workInProgress": false,
+            "debugName": "CB_URWG_G_Cornerstone_PowerOn-Extractor_Multi_H",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/poweron_miningextractor_withbattery_multix5.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@CB_URWG_R_Cornerstone_PowerOn-Extractor_Multi_H_Title_001"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@CB_URWG_R_Cornerstone_PowerOn-Extractor_Multi_H_Desc_001"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "PickupLocation",
+                  "extendedTextToken": "PickupLocation",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClasses",
+                      "locationClasses": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                          "_RecordName_": "MissionLocationClass.ClusterHub",
+                          "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                          "_RecordName_": "MissionLocationClass.SectorHub",
+                          "_RecordId_": "d89c1131-d2c2-41d1-94fd-d4d6e1cfdf7c"}]},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "StarchitectLocation_BP",
+                  "extendedTextToken": "Location",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraLarge",
+                          "_RecordId_": "45c4eca7-181f-4f67-9231-2c42e56c4246"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.Large",
+                          "_RecordId_": "c5caa85f-a436-4613-98a1-f530c6b08371"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.Medium",
+                          "_RecordId_": "9122a3a9-b4e1-44d9-85bb-a07eb2d8d478"}]},
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "ItemToSpawn",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_MissionItem",
+                    "minItemsToFind": 1,
+                    "maxItemsToFind": 1,
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+                        "items": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_items/carryable_2h/battery_plasmacanister.json"]}],
+                    "debugForceChosenItem": null}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [
+              {
+                "_Type_": "ContractPrerequisite_Reputation",
+                "includePrerequisiteWhenSharing": false,
+                "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                "scope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                "exclude": false,
+                "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_02.json",
+                "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_50.json"}],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_hard.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_hard.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 22.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/general.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Barely_even_breaking_a_sweat_2",
+                "gameKnowledge": "Noob_gaming_or_tutorial_1"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank1.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank6.json"},
+          {
+            "_Type_": "CareerContract",
+            "id": "549b203a-8043-4fae-8e18-40a80a4f22df",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "CB_URWG_G_Cornerstone_PowerOn-Relay_3Location_H",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/poweron_relay_withbattery_3location.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@CB_URWG_G_Cornerstone_PowerOn-Relay_3Location_H_Title_001"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@CB_URWG_G_Cornerstone_PowerOn-Relay_3Location_H_Desc_001"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "PickupLocation",
+                  "extendedTextToken": "PickupLocation",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClasses",
+                      "locationClasses": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                          "_RecordName_": "MissionLocationClass.ClusterHub",
+                          "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                          "_RecordName_": "MissionLocationClass.SectorHub",
+                          "_RecordId_": "d89c1131-d2c2-41d1-94fd-d4d6e1cfdf7c"}]},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Pointer_": "ptr:3",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Location1",
+                  "extendedTextToken": "Location01",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": null,
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraSmall",
+                          "_RecordId_": "7526273a-c04e-4822-94f9-a807671234f5"}]},
+                    "locationFunctionFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationFunctions",
+                      "locationFunctions": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Comms",
+                          "_RecordId_": "1c2283a6-30b7-43b0-9979-06a9e5e7940c"}]},
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Pointer_": "ptr:4",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Location2",
+                  "extendedTextToken": "Location02",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": null,
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraSmall",
+                          "_RecordId_": "7526273a-c04e-4822-94f9-a807671234f5"}]},
+                    "locationFunctionFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationFunctions",
+                      "locationFunctions": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Comms",
+                          "_RecordId_": "1c2283a6-30b7-43b0-9979-06a9e5e7940c"}]},
+                    "otherLocationFilter": {
+                      "_Type_": "LocationCondition_NotLocation",
+                      "location": "_PointsTo_:ptr:3"},
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Location3",
+                  "extendedTextToken": "Location03",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": null,
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraSmall",
+                          "_RecordId_": "7526273a-c04e-4822-94f9-a807671234f5"}]},
+                    "locationFunctionFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationFunctions",
+                      "locationFunctions": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Comms",
+                          "_RecordId_": "1c2283a6-30b7-43b0-9979-06a9e5e7940c"}]},
+                    "otherLocationFilter": {
+                      "_Type_": "LocationCondition_NotLocations",
+                      "locations": [
+                        "_PointsTo_:ptr:3",
+                        "_PointsTo_:ptr:4"]},
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "ItemToSpawn",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_MissionItem",
+                    "minItemsToFind": 1,
+                    "maxItemsToFind": 1,
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+                        "items": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_items/carryable_2h/battery_plasmacanister.json"]}],
+                    "debugForceChosenItem": null}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [
+              {
+                "_Type_": "ContractPrerequisite_Reputation",
+                "includePrerequisiteWhenSharing": false,
+                "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                "scope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                "exclude": false,
+                "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_02.json",
+                "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_50.json"}],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_hard.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_hard.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 25.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/general.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Barely_even_breaking_a_sweat_2",
+                "gameKnowledge": "Noob_gaming_or_tutorial_1"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank1.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank6.json"},
+          {
+            "_Type_": "CareerContract",
+            "id": "7d7ae781-6dac-4533-8ee4-d386676aec60",
+            "notForRelease": true,
+            "workInProgress": false,
+            "debugName": "CB_URWG_G_Cornerstone_PowerOn-Relay_5Location_VH",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/poweron_relay_withbattery_5location.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@CB_URWG_G_Cornerstone_PowerOn-Relay_5Location_VH_Title_001"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@CB_URWG_G_Cornerstone_PowerOn-Relay_5Location_VH_Desc_001"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "PickupLocation",
+                  "extendedTextToken": "PickupLocation",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClasses",
+                      "locationClasses": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                          "_RecordName_": "MissionLocationClass.ClusterHub",
+                          "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                          "_RecordName_": "MissionLocationClass.SectorHub",
+                          "_RecordId_": "d89c1131-d2c2-41d1-94fd-d4d6e1cfdf7c"}]},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Pointer_": "ptr:5",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Location1",
+                  "extendedTextToken": "Location01",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": null,
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraSmall",
+                          "_RecordId_": "7526273a-c04e-4822-94f9-a807671234f5"}]},
+                    "locationFunctionFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationFunctions",
+                      "locationFunctions": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Comms",
+                          "_RecordId_": "1c2283a6-30b7-43b0-9979-06a9e5e7940c"}]},
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Pointer_": "ptr:6",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Location2",
+                  "extendedTextToken": "Location02",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": null,
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraSmall",
+                          "_RecordId_": "7526273a-c04e-4822-94f9-a807671234f5"}]},
+                    "locationFunctionFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationFunctions",
+                      "locationFunctions": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Comms",
+                          "_RecordId_": "1c2283a6-30b7-43b0-9979-06a9e5e7940c"}]},
+                    "otherLocationFilter": {
+                      "_Type_": "LocationCondition_NotLocations",
+                      "locations": [
+                        "_PointsTo_:ptr:5"]},
+                    "relativeLocationFilter": null}},
+                {
+                  "_Pointer_": "ptr:7",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Location3",
+                  "extendedTextToken": "Location03",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": null,
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraSmall",
+                          "_RecordId_": "7526273a-c04e-4822-94f9-a807671234f5"}]},
+                    "locationFunctionFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationFunctions",
+                      "locationFunctions": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Comms",
+                          "_RecordId_": "1c2283a6-30b7-43b0-9979-06a9e5e7940c"}]},
+                    "otherLocationFilter": {
+                      "_Type_": "LocationCondition_NotLocations",
+                      "locations": [
+                        "_PointsTo_:ptr:5",
+                        "_PointsTo_:ptr:6"]},
+                    "relativeLocationFilter": null}},
+                {
+                  "_Pointer_": "ptr:8",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Location4",
+                  "extendedTextToken": "Location04",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": null,
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraSmall",
+                          "_RecordId_": "7526273a-c04e-4822-94f9-a807671234f5"}]},
+                    "locationFunctionFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationFunctions",
+                      "locationFunctions": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Comms",
+                          "_RecordId_": "1c2283a6-30b7-43b0-9979-06a9e5e7940c"}]},
+                    "otherLocationFilter": {
+                      "_Type_": "LocationCondition_NotLocations",
+                      "locations": [
+                        "_PointsTo_:ptr:5",
+                        "_PointsTo_:ptr:6",
+                        "_PointsTo_:ptr:7"]},
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Location5",
+                  "extendedTextToken": "Location05",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": null,
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraSmall",
+                          "_RecordId_": "7526273a-c04e-4822-94f9-a807671234f5"}]},
+                    "locationFunctionFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationFunctions",
+                      "locationFunctions": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Comms",
+                          "_RecordId_": "1c2283a6-30b7-43b0-9979-06a9e5e7940c"}]},
+                    "otherLocationFilter": {
+                      "_Type_": "LocationCondition_NotLocations",
+                      "locations": [
+                        "_PointsTo_:ptr:5",
+                        "_PointsTo_:ptr:6",
+                        "_PointsTo_:ptr:7",
+                        "_PointsTo_:ptr:8"]},
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "ItemToSpawn",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_MissionItem",
+                    "minItemsToFind": 1,
+                    "maxItemsToFind": 1,
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+                        "items": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_items/carryable_2h/battery_plasmacanister.json"]}],
+                    "debugForceChosenItem": null}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [
+              {
+                "_Type_": "ContractPrerequisite_Reputation",
+                "includePrerequisiteWhenSharing": false,
+                "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                "scope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                "exclude": false,
+                "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_03.json",
+                "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_50.json"}],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_hard.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_hard.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]},
+                {
+                  "_Type_": "BlueprintRewards",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "chance": 1.0,
+                  "blueprintPool": "file://./../../../../../../../libs/foundry/records/crafting/blueprintrewards/blueprintmissionpools/nyx_missionboard/bp_missionreward_nyx_missionboard_38.json"}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 28.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/general.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Barely_even_breaking_a_sweat_2",
+                "gameKnowledge": "Noob_gaming_or_tutorial_1"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank2.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank6.json"}]},
+      {
+        "_Type_": "ContractGeneratorHandler_Career",
+        "notForRelease": false,
+        "workInProgress": false,
+        "debugName": "Cornerstone_CareerBoard_Regional",
+        "localGeneratorParams": {
+          "_Type_": "LocalContractGeneratorParams",
+          "scope": "Sector",
+          "parentLocationGeneralTags": {
+            "_Type_": "TagsDNF",
+            "terms": []},
+          "factionIdentities": []},
+        "required_active_scenarios": [],
+        "defaultAvailability": {
+          "_Type_": "ContractAvailability",
+          "prerequisites": [],
+          "notifyOnAvailable": false,
+          "maxPlayersPerInstance": 1,
+          "onceOnly": false,
+          "availableInPrison": false,
+          "canReacceptAfterAbandoning": false,
+          "abandonedCooldownTime": 1.0,
+          "abandonedCooldownTimeVariation": 1.0,
+          "canReacceptAfterFailing": false,
+          "hasPersonalCooldown": false,
+          "personalCooldownTime": 1.0,
+          "personalCooldownTimeVariation": 1.0,
+          "hideInMobiGlas": true,
+          "missionBoardAvailability": "Career"},
+        "contractParams": {
+          "_Type_": "ContractParamOverrides",
+          "stringParamOverrides": [
+            {
+              "_Type_": "ContractStringParam",
+              "param": "Contractor",
+              "value": "@Cornerstone_RepUI_Name"}],
+          "boolParamOverrides": [],
+          "intParamOverrides": [],
+          "propertyTagReplacement": [],
+          "propertyOverrides": [],
+          "modifierOverrides": [],
+          "missionTypeOverride": null,
+          "overridePhaseMissionDetailsDisplayInfo": []},
+        "introContracts": [],
+        "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+        "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+        "contracts": [
+          {
+            "_Type_": "CareerContract",
+            "id": "748a3290-0636-42ff-a9be-0307f73d5bd9",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "CB_URWG_R_Cornerstone_Diagnostics_Download_Single_M",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/findanddeliverintel_diagnostics.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@CB_URWG_R_Cornerstone_Diagnostics_Download_Single_M_Title_001"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@CB_URWG_R_Cornerstone_Diagnostics_Download_Single_M_Desc_001"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "StarchitectLocation_BP",
+                  "extendedTextToken": "Location",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSize",
+                      "locationSize": {
+                        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                        "_RecordName_": "MissionLocationSize.Medium",
+                        "_RecordId_": "9122a3a9-b4e1-44d9-85bb-a07eb2d8d478"}},
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "DropoffLocation_BP",
+                  "extendedTextToken": "Destination",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClasses",
+                      "locationClasses": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                          "_RecordName_": "MissionLocationClass.ClusterHub",
+                          "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                          "_RecordName_": "MissionLocationClass.SectorHub",
+                          "_RecordId_": "d89c1131-d2c2-41d1-94fd-d4d6e1cfdf7c"}]},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_medium.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_medium.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 14.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/general.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Barely_even_breaking_a_sweat_2",
+                "gameKnowledge": "Noob_gaming_or_tutorial_1"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank0.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank6.json"},
+          {
+            "_Type_": "CareerContract",
+            "id": "e270dadb-5c2f-476a-9f0f-d6c47dd79db5",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "CB_URWG_R_Cornerstone_PowerOn-Antenna_Multi_M",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/poweronequipment_antenna_multi.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@CB_URWG_R_Cornerstone_PowerOn-Antenna_Multi_M_Title_001"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@CB_URWG_R_Cornerstone_PowerOn-Antenna_Multi_M_Desc_001"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "StarchitectLocation_BP",
+                  "extendedTextToken": "Location",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.Medium",
+                          "_RecordId_": "9122a3a9-b4e1-44d9-85bb-a07eb2d8d478"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.Large",
+                          "_RecordId_": "c5caa85f-a436-4613-98a1-f530c6b08371"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraLarge",
+                          "_RecordId_": "45c4eca7-181f-4f67-9231-2c42e56c4246"}]},
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_medium.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_medium.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 16.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/general.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Barely_even_breaking_a_sweat_2",
+                "gameKnowledge": "Noob_gaming_or_tutorial_1"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank0.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank6.json"},
+          {
+            "_Type_": "CareerContract",
+            "id": "211ef3bc-a8aa-4bdf-8681-c5d8dd17864c",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "CB_URWG_R_Cornerstone_PowerOn-Sprinkler_Multi_M",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/poweronequipment_sprinkle_multi.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@CB_URWG_R_Cornerstone_PowerOn-Sprinkler_Multi_M_Title_001"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@CB_URWG_R_Cornerstone_PowerOn-Sprinkler_Multi_M_Desc_001"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "StarchitectLocation_BP",
+                  "extendedTextToken": "Location",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_ExcludedLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraSmall",
+                          "_RecordId_": "7526273a-c04e-4822-94f9-a807671234f5"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.Small",
+                          "_RecordId_": "9aad4178-2716-49b3-ac6a-57ed24f8e5a3"}]},
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_medium.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_medium.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 16.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/general.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Barely_even_breaking_a_sweat_2",
+                "gameKnowledge": "Noob_gaming_or_tutorial_1"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank0.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank6.json"},
+          {
+            "_Type_": "CareerContract",
+            "id": "7b319e43-96be-40e8-afb1-266b2132f9dd",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "CB_URWG_R_Cornerstone_PowerOn-Extractor_Multi_M",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/poweron_miningextractor_withbattery_multix3.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@CB_URWG_G_Cornerstone_PowerOn-Extractor_Multi_M_Title_001"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@CB_URWG_G_Cornerstone_PowerOn-Extractor_Multi_M_Desc_001"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "PickupLocation",
+                  "extendedTextToken": "PickupLocation",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClasses",
+                      "locationClasses": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                          "_RecordName_": "MissionLocationClass.ClusterHub",
+                          "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"}]},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "StarchitectLocation_BP",
+                  "extendedTextToken": "Location",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.Small",
+                          "_RecordId_": "9aad4178-2716-49b3-ac6a-57ed24f8e5a3"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.Medium",
+                          "_RecordId_": "9122a3a9-b4e1-44d9-85bb-a07eb2d8d478"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.Large",
+                          "_RecordId_": "c5caa85f-a436-4613-98a1-f530c6b08371"}]},
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "ItemToSpawn",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_MissionItem",
+                    "minItemsToFind": 1,
+                    "maxItemsToFind": 1,
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+                        "items": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_items/carryable_2h/battery_plasmacanister.json"]}],
+                    "debugForceChosenItem": null}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_medium.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_medium.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 18.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/general.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Barely_even_breaking_a_sweat_2",
+                "gameKnowledge": "Noob_gaming_or_tutorial_1"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank0.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank6.json"},
+          {
+            "_Type_": "CareerContract",
+            "id": "76e05604-7cde-41f8-b83b-dd536671c49a",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "CB_URWG_R_Cornerstone_PowerOn-Relay_Single_M",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/poweron_relay_withbattery.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@CB_URWG_R_Cornerstone_PowerOn-Relay_Single_M_Title_001"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@CB_URWG_R_Cornerstone_PowerOn-Relay_Single_M_Desc_001"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "PickupLocation",
+                  "extendedTextToken": "PickupLocation",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClasses",
+                      "locationClasses": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                          "_RecordName_": "MissionLocationClass.ClusterHub",
+                          "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                          "_RecordName_": "MissionLocationClass.SectorHub",
+                          "_RecordId_": "d89c1131-d2c2-41d1-94fd-d4d6e1cfdf7c"}]},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "StarchitectLocation_BP",
+                  "extendedTextToken": "Location",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": null,
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraSmall",
+                          "_RecordId_": "7526273a-c04e-4822-94f9-a807671234f5"}]},
+                    "locationFunctionFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationFunctions",
+                      "locationFunctions": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Comms",
+                          "_RecordId_": "1c2283a6-30b7-43b0-9979-06a9e5e7940c"}]},
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "ItemToSpawn",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_MissionItem",
+                    "minItemsToFind": 1,
+                    "maxItemsToFind": 1,
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+                        "items": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_items/carryable_2h/battery_plasmacanister.json"]}],
+                    "debugForceChosenItem": null}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_medium.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_medium.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 14.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/general.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Barely_even_breaking_a_sweat_2",
+                "gameKnowledge": "Noob_gaming_or_tutorial_1"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank0.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank6.json"}]},
+      {
+        "_Type_": "ContractGeneratorHandler_Career",
+        "notForRelease": false,
+        "workInProgress": false,
+        "debugName": "Cornerstone_CareerBoard_Local",
+        "localGeneratorParams": {
+          "_Type_": "LocalContractGeneratorParams",
+          "scope": "Cluster",
+          "parentLocationGeneralTags": {
+            "_Type_": "TagsDNF",
+            "terms": []},
+          "factionIdentities": []},
+        "required_active_scenarios": [],
+        "defaultAvailability": {
+          "_Type_": "ContractAvailability",
+          "prerequisites": [],
+          "notifyOnAvailable": false,
+          "maxPlayersPerInstance": 1,
+          "onceOnly": false,
+          "availableInPrison": false,
+          "canReacceptAfterAbandoning": false,
+          "abandonedCooldownTime": 1.0,
+          "abandonedCooldownTimeVariation": 1.0,
+          "canReacceptAfterFailing": false,
+          "hasPersonalCooldown": false,
+          "personalCooldownTime": 1.0,
+          "personalCooldownTimeVariation": 1.0,
+          "hideInMobiGlas": true,
+          "missionBoardAvailability": "Career"},
+        "contractParams": {
+          "_Type_": "ContractParamOverrides",
+          "stringParamOverrides": [
+            {
+              "_Type_": "ContractStringParam",
+              "param": "Contractor",
+              "value": "@Cornerstone_RepUI_Name"}],
+          "boolParamOverrides": [],
+          "intParamOverrides": [],
+          "propertyTagReplacement": [],
+          "propertyOverrides": [],
+          "modifierOverrides": [],
+          "missionTypeOverride": null,
+          "overridePhaseMissionDetailsDisplayInfo": []},
+        "introContracts": [],
+        "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+        "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+        "contracts": [
+          {
+            "_Type_": "CareerContract",
+            "id": "8b1dbfc9-a549-45ab-9cae-4bd212b01b5d",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "CB_URWG_L_Cornerstone_Diagnostics_Download_Single_E",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/findanddeliverintel_diagnostics.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@Cornerstone_DownloadData_E_Title_001"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@Cornerstone_DownloadData_E_Desc_001"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "StarchitectLocation_BP",
+                  "extendedTextToken": "Location",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraSmall",
+                          "_RecordId_": "7526273a-c04e-4822-94f9-a807671234f5"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.Small",
+                          "_RecordId_": "9aad4178-2716-49b3-ac6a-57ed24f8e5a3"}]},
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "DropoffLocation_BP",
+                  "extendedTextToken": "Destination",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClass",
+                      "locationClass": {
+                        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                        "_RecordName_": "MissionLocationClass.ClusterHub",
+                        "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"}},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_easy.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_veryeasy.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 12.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/general.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Barely_even_breaking_a_sweat_2",
+                "gameKnowledge": "Noob_gaming_or_tutorial_1"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank0.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank6.json"},
+          {
+            "_Type_": "CareerContract",
+            "id": "03adfdd2-65b7-41e4-9c20-87229dbe49aa",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "CB_URWG_L_Cornerstone_PowerOn-Antenna_Single_E",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/poweronequipment_antenna.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@CB_URWG_L_Cornerstone_PowerOn-Antenna_Single_E_Title_001"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@CB_URWG_L_Cornerstone_PowerOn-Antenna_Single_E_Desc_001"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "StarchitectLocation_BP",
+                  "extendedTextToken": "Location",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraSmall",
+                          "_RecordId_": "7526273a-c04e-4822-94f9-a807671234f5"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.Small",
+                          "_RecordId_": "9aad4178-2716-49b3-ac6a-57ed24f8e5a3"}]},
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_easy.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_veryeasy.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 10.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/general.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Barely_even_breaking_a_sweat_2",
+                "gameKnowledge": "Noob_gaming_or_tutorial_1"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank0.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank6.json"},
+          {
+            "_Type_": "CareerContract",
+            "id": "cef89978-03fa-4f1e-a350-c8ec8c462e02",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "CB_URWG_L_Cornerstone_PowerOn-Sprinkler_Single_E",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/poweronequipment_sprinkle.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@CB_URWG_L_Cornerstone_PowerOn-Sprinkler_Single_E_Title_001"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@CB_URWG_L_Cornerstone_PowerOn-Sprinkler_Single_E_Desc_001"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "StarchitectLocation_BP",
+                  "extendedTextToken": "Location",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraSmall",
+                          "_RecordId_": "7526273a-c04e-4822-94f9-a807671234f5"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.Small",
+                          "_RecordId_": "9aad4178-2716-49b3-ac6a-57ed24f8e5a3"}]},
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_easy.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_veryeasy.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 10.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/general.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Barely_even_breaking_a_sweat_2",
+                "gameKnowledge": "Noob_gaming_or_tutorial_1"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank0.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank6.json"},
+          {
+            "_Type_": "CareerContract",
+            "id": "3d9e6eda-b0f1-4464-9abc-db61e2b77012",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "CB_URWG_L_Cornerstone_PowerOn-Extractor_Single_E",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/poweron_miningextractor_withbattery.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@CB_URWG_L_Cornerstone_PowerOn-Extractor_Single_E_Title_001"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@CB_URWG_L_Cornerstone_PowerOn-Extractor_Single_E_Desc_001"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "PickupLocation",
+                  "extendedTextToken": "PickupLocation",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClasses",
+                      "locationClasses": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                          "_RecordName_": "MissionLocationClass.ClusterHub",
+                          "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"}]},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "StarchitectLocation_BP",
+                  "extendedTextToken": "Location",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": null,
+                    "locationSizeFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationSizes",
+                      "locationSizes": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.ExtraSmall",
+                          "_RecordId_": "7526273a-c04e-4822-94f9-a807671234f5"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationsizes.json",
+                          "_RecordName_": "MissionLocationSize.Small",
+                          "_RecordId_": "9aad4178-2716-49b3-ac6a-57ed24f8e5a3"}]},
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "ItemToSpawn",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_MissionItem",
+                    "minItemsToFind": 1,
+                    "maxItemsToFind": 1,
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+                        "items": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_items/carryable_2h/battery_plasmacanister.json"]}],
+                    "debugForceChosenItem": null}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_industrial.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_easy.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_cornerstonedevelopments.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_veryeasy.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]},
+                {
+                  "_Type_": "BlueprintRewards",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "chance": 1.0,
+                  "blueprintPool": "file://./../../../../../../../libs/foundry/records/crafting/blueprintrewards/blueprintmissionpools/nyx_missionboard/bp_missionreward_nyx_missionboard_23.json"}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 12.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/general.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Barely_even_breaking_a_sweat_2",
+                "gameKnowledge": "Noob_gaming_or_tutorial_1"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank0.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank6.json"}]}],
+    "required_active_scenarios": []}}

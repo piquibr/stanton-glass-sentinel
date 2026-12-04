@@ -1,0 +1,13 @@
+{
+  "_RecordName_": "CharacterRandomNameParams.HumanMale_Moraine_IsaacKepler",
+  "_RecordId_": "3481a079-99a6-4ca8-ab86-d2a139ee5ac5",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CharacterRandomNameParams",
+    "firstNameString": "Name_Moraine_IsaacKepler",
+    "nickNameString": "",
+    "lastNameString": "",
+    "numFirstNames": 1,
+    "numNickNames": 0,
+    "numLastNames": 0,
+    "nicknameChance": 0.0}}

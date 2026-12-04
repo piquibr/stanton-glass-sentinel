@@ -1,0 +1,21 @@
+{
+  "_RecordName_": "SReputationScopeParams.MissionProviderReputationScope_Battaglia",
+  "_RecordId_": "3d5342a7-c3da-4ca0-872b-4b184efe5a07",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "SReputationScopeParams",
+    "scopeName": "MissionProviderReputation_Battaglia",
+    "displayName": "@mobiGlas_Reputation_Standing",
+    "description": "@LOC_PLACEHOLDER",
+    "icon": "",
+    "standingMap": {
+      "_Type_": "SReputationStandingMapParams",
+      "reputationCeiling": 69600,
+      "initialReputation": 0,
+      "standings": [
+        "file://./../../../../../../libs/foundry/records/reputation/standings/missionprovider/battaglia/reputationstanding_missionproviderrep_battaglia_rank0.json",
+        "file://./../../../../../../libs/foundry/records/reputation/standings/missionprovider/battaglia/reputationstanding_missionproviderrep_battaglia_rank1.json",
+        "file://./../../../../../../libs/foundry/records/reputation/standings/missionprovider/battaglia/reputationstanding_missionproviderrep_battaglia_rank2.json",
+        "file://./../../../../../../libs/foundry/records/reputation/standings/missionprovider/battaglia/reputationstanding_missionproviderrep_battaglia_rank3.json",
+        "file://./../../../../../../libs/foundry/records/reputation/standings/missionprovider/battaglia/reputationstanding_missionproviderrep_battaglia_rank4.json",
+        "file://./../../../../../../libs/foundry/records/reputation/standings/missionprovider/battaglia/reputationstanding_missionproviderrep_battaglia_rank5.json"]}}}

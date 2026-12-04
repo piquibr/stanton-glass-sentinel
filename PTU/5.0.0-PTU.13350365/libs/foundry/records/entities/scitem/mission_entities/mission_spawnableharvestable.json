@@ -1,0 +1,40 @@
+{
+  "_RecordName_": "EntityClassDefinition.Mission_SpawnableHarvestable",
+  "_RecordId_": "d9815aca-f102-4f59-abe3-77db4a96bf02",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "EntityClassDefinition",
+    "Category": "Default",
+    "Icon": "Default.bmp",
+    "Invisible": false,
+    "BBoxSelection": false,
+    "defaultEditorColor": {
+      "_Type_": "RGB",
+      "r": 1.0,
+      "g": 1.0,
+      "b": 0.0},
+    "entityDensityClass": null,
+    "tags": [
+      {
+        "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.00ead468-9073-485b-a6df-ca6b94053603",
+        "_RecordId_": "00ead468-9073-485b-a6df-ca6b94053603"},
+      {
+        "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.c08564a2-68d2-4eb1-903b-e3c3ecf12ac1",
+        "_RecordId_": "c08564a2-68d2-4eb1-903b-e3c3ecf12ac1"},
+      {
+        "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.11fd415d-f7ac-4958-96c7-b0519db4acd7",
+        "_RecordId_": "11fd415d-f7ac-4958-96c7-b0519db4acd7"},
+      {
+        "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.dab1859b-5683-4764-a116-d16528dc62ee",
+        "_RecordId_": "dab1859b-5683-4764-a116-d16528dc62ee"}],
+    "StaticEntityClassData": [],
+    "Components": [
+      {
+        "_Type_": "SObjectContainerComponentParams",
+        "objectContainer": "ObjectContainers/PU/design/SpawnableHarvestable/spawnableharvestable_triple.socpak"},
+      {
+        "_Type_": "SubsumptionMissionLinkComponentParams"}]}}

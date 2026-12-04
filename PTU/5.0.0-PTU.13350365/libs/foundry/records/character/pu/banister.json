@@ -1,0 +1,24 @@
+{
+  "_RecordName_": "Character.BANISTER",
+  "_RecordId_": "1859cf49-0132-4e7a-ac86-7b69d36f8720",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "Character",
+    "characterPersonalData": {
+      "_Type_": "CharacterPersonalData",
+      "title": "@Name_ICC_TessaBanister_Title",
+      "firstName": "@Name_ICC_TessaBanister_First_Name",
+      "nickName": "@LOC_UNINITIALIZED",
+      "lastName": "@Name_ICC_TessaBanister_Last_Name",
+      "randomNameParams": null,
+      "affiliation": "@ICC_From",
+      "details": "@LOC_UNINITIALIZED"},
+    "audioSwitchStateName": "",
+    "animationRemapAlias": "",
+    "characterMannequinTag": "MC_BANISTER",
+    "styleMannequinTag": "",
+    "combatStyle": "NotSet",
+    "gender": "NotSet",
+    "characterSpeedOverrides": [],
+    "nicknameChance": 0.0,
+    "name": "BANISTER"}}

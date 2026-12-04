@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "SReputationContextUI.ReputationContext_Battaglia",
+  "_RecordId_": "94e2970e-8853-4757-a37a-7d597f820819",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "SReputationContextUI",
+    "sortOrderScope": "Alphabetical",
+    "primaryScopeContext": {
+      "_Type_": "SReputationScopeContextUI",
+      "scope": "file://./../../../../../../libs/foundry/records/reputation/scopes/reputationscope_affinity.json",
+      "propertiesBB": []},
+    "scopeContextList": [
+      {
+        "_Type_": "SReputationScopeContextUI",
+        "scope": "file://./../../../../../../libs/foundry/records/reputation/scopes/missionprovider/missionproviderreputationscope_battaglia.json",
+        "propertiesBB": []}]}}

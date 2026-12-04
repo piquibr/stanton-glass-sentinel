@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LoadoutKit.XNAA_SanTokYai_Yilen_Black_Black_Black_Tiger",
+  "_RecordId_": "25c2f47f-f209-4bd2-8523-f52af10b92a1",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LoadoutKit",
+    "name": "@item_NameSanTokYai_Paint_Black_Black_Black_Tiger",
+    "description": "@item_DescSanTokYai_Paint_Black_Black_Black_Tiger",
+    "loadout": {
+      "_Type_": "SItemPortLoadoutManualParams",
+      "WearRange": null,
+      "DirtRange": null,
+      "SkipInventoryItemsOnMissionEntities": false,
+      "InventoryItems": [],
+      "entries": [
+        {
+          "_Type_": "SItemPortLoadoutEntryParams",
+          "itemPortName": "hardpoint_paint",
+          "entityClassName": "",
+          "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/paints/paint_santokyai_black_black_black_tiger.json",
+          "inventoryContainer": null,
+          "loadout": null}]}}}
