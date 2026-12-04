@@ -1,0 +1,12 @@
+{
+  "_RecordName_": "SecurityClearanceToken.Instance",
+  "_RecordId_": "fc2da152-d4eb-418b-b952-d3858657859a",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "SecurityClearanceToken",
+    "customCondition": {
+      "_Type_": "SecurityClearanceTokenData_Instance",
+      "conditionFailedTag": null},
+    "manualInput": null,
+    "missionNote": null,
+    "notifications": null}}

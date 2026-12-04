@@ -1,0 +1,19 @@
+{
+  "_RecordName_": "Faction.Faction_Creature_Hostile_Kopion_Ninetails",
+  "_RecordId_": "acb798bc-a3c6-462f-8535-4bda90386f71",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "Faction",
+    "name": "@LOC_UNINITIALIZED",
+    "description": "@LOC_EMPTY",
+    "defaultReaction": "Hostile",
+    "alliedFactions": [
+      "file://./../../../../libs/foundry/records/factions/faction_unlawful_ninetails.json"],
+    "enemyFactions": [],
+    "friendlyFireBehaviorOverrides": [],
+    "factionType": "Unlawful",
+    "ableToArrest": false,
+    "policesLawfulTrespass": false,
+    "policesCriminality": false,
+    "noLegalRights": true,
+    "factionReputationRef": null}}

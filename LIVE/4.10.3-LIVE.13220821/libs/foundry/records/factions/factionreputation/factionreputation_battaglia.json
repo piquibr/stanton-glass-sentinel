@@ -1,0 +1,76 @@
+{
+  "_RecordName_": "FactionReputation.FactionReputation_Battaglia",
+  "_RecordId_": "f4cc3bfe-ee9d-41d1-818b-fdb55c979d09",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "FactionReputation",
+    "name": "(Default)",
+    "displayName": "@mg_battaglia_contractor",
+    "GEID": 199999007029,
+    "logo": "UI/SharedAssets/ManufacturerLogos/rep_ui_icon_NPC_ReccoBattaglia-v3.tif",
+    "hideInDelpihApp": false,
+    "isNPC": false,
+    "reputationContextPropertiesUI": "file://./../../../../../libs/foundry/records/reputation/contexts/missionprovider/reputationcontext_battaglia.json",
+    "allies": [],
+    "enemies": [],
+    "hostilityParams": {
+      "_Type_": "RelationStandingParams",
+      "scope": "file://./../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+      "standing": "file://./../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_negativerep.json",
+      "markerParams": {
+        "_Type_": "RelationMarkerParams",
+        "description": "@LOC_PLACEHOLDER",
+        "icon": ""}},
+    "alliedParams": {
+      "_Type_": "RelationStandingParams",
+      "scope": "file://./../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+      "standing": "file://./../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank1.json",
+      "markerParams": {
+        "_Type_": "RelationMarkerParams",
+        "description": "@LOC_PLACEHOLDER",
+        "icon": ""}},
+    "propertiesBB": [
+      {
+        "_Type_": "SReputationContextBBPropertyParams",
+        "name": "entityDescription",
+        "dynamicProperty": {
+          "_Type_": "SBBDynamicPropertyLocString",
+          "value": "@ReccoBattaglia_RepUI_Biography"}},
+      {
+        "_Type_": "SReputationContextBBPropertyParams",
+        "name": "entityLawful",
+        "dynamicProperty": {
+          "_Type_": "SBBDynamicPropertyBool",
+          "value": true}},
+      {
+        "_Type_": "SReputationContextBBPropertyParams",
+        "name": "entityHeadquarters",
+        "dynamicProperty": {
+          "_Type_": "SBBDynamicPropertyLocString",
+          "value": "@ReccoBattaglia_RepUI_Location"}},
+      {
+        "_Type_": "SReputationContextBBPropertyParams",
+        "name": "entityFounded",
+        "dynamicProperty": {
+          "_Type_": "SBBDynamicPropertyLocString",
+          "value": "@ReccoBattaglia_RepUI_Founded"}},
+      {
+        "_Type_": "SReputationContextBBPropertyParams",
+        "name": "entityLeadership",
+        "dynamicProperty": {
+          "_Type_": "SBBDynamicPropertyLocString",
+          "value": "@ReccoBattaglia_RepUI_Leadership"}},
+      {
+        "_Type_": "SReputationContextBBPropertyParams",
+        "name": "entityArea",
+        "dynamicProperty": {
+          "_Type_": "SBBDynamicPropertyLocString",
+          "value": "@ReccoBattaglia_RepUI_Area"}},
+      {
+        "_Type_": "SReputationContextBBPropertyParams",
+        "name": "entityFocus",
+        "dynamicProperty": {
+          "_Type_": "SBBDynamicPropertyLocString",
+          "value": "@ReccoBattaglia_RepUI_Focus"}}],
+    "perkReputationRewardList": [],
+    "sandboxTriggers": []}}

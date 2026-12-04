@@ -1,0 +1,24 @@
+{
+  "_RecordName_": "SubHarvestableMultiConfigRecord.V3SlotPreset_Harvestable_BattagliaIntro",
+  "_RecordId_": "f95bbc79-76d2-460f-b134-7ee218345f81",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "SubHarvestableMultiConfigRecord",
+    "multiConfig": {
+      "_Type_": "SubHarvestableMultiConfig",
+      "defaultConfig": null,
+      "ignoreAttachableTagsForTaggedConfigs": true,
+      "taggedConfigs": [
+        {
+          "_Type_": "TaggedSubHarvestableConfig",
+          "name": "Central",
+          "tagList": {
+            "_Type_": "HarvestableTagListTagEditor",
+            "tags": [
+              {
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                "_RecordName_": "Tag.224e27cb-6f6c-4755-871b-73e405cd2f24",
+                "_RecordId_": "224e27cb-6f6c-4755-871b-73e405cd2f24"}]},
+          "subConfig": {
+            "_Type_": "SubHarvestableConfigSingleRef",
+            "subConfigRef": "file://./../../../../../libs/foundry/records/harvestable/subharvestableconfigs/v3subharvestableconfig_titaniumrock_battagliaintro.json"}}]}}}

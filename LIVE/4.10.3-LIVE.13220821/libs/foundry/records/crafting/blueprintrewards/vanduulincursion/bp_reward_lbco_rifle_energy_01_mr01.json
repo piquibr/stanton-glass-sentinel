@@ -1,0 +1,11 @@
+{
+  "_RecordName_": "BlueprintPoolRecord.BP_REWARD_lbco_rifle_energy_01_mr01",
+  "_RecordId_": "909180a9-2e15-4243-8900-29bf24a4e8f3",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "BlueprintPoolRecord",
+    "blueprintRewards": [
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/rifle/bp_craft_lbco_rifle_energy_01_mr01.json"}]}}

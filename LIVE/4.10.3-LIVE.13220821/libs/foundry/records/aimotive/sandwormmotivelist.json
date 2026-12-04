@@ -1,0 +1,374 @@
+{
+  "_RecordName_": "AIMotiveList.SandwormMotiveList",
+  "_RecordId_": "64792b92-2873-4695-9db9-fa950a25c47b",
+  "_RecordTag_": "CoreAI",
+  "_RecordValue_": {
+    "_Type_": "AIMotiveList",
+    "motiveList": [
+      {
+        "_Type_": "AIMotive",
+        "id": "425e8449-9c1e-4bd4-991c-536e00dbeb56",
+        "actionDefs": [
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "3d2b0e08-895a-4574-ab5a-c3ce35b8bc51",
+            "actionName": "Wander",
+            "conditions": [],
+            "priority": 1000,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "ArenaTPS",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/creaturebehaviourqueries/sandworm/sandwormwanderpositioninarena.json"}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "96e05665-7d80-49a3-94d3-afa3ecdc2133",
+            "actionName": "Entrance",
+            "conditions": [],
+            "priority": 1,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "EmergeBurrowType",
+                "value": "Default"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "SubmergeBurrowType",
+                "value": "Default"}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "ab3dcd26-1de7-4459-b584-2bc8ce390789",
+            "actionName": "StandardAttack",
+            "conditions": [
+              {
+                "_Type_": "Condition_ScriptedTrigger",
+                "id": "7e89835a-16ca-4c09-a6ae-a8b545e8f2b2",
+                "minSatisfactionDuration": -1.0,
+                "resetAfterTrigger": true},
+              {
+                "_Type_": "Condition_Cooldown",
+                "id": "0aafb449-1fc6-4b41-8dcf-047598a415d5",
+                "minSatisfactionDuration": -1.0,
+                "duration": 10.0,
+                "cooldownStartsImmediatelyUponActionTrigger": false,
+                "startsReady": true}],
+            "priority": 100,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragId",
+                "value": "melee_heavy"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragTags",
+                "value": "flak"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "Default"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FireMode",
+                "value": "Default"}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "32f48b48-573d-4615-b599-fd474b7665d0",
+            "actionName": "EndWander",
+            "conditions": [
+              {
+                "_Type_": "Condition_ScriptedTrigger",
+                "id": "84e07dee-c995-4b66-b988-23c04ab9220c",
+                "minSatisfactionDuration": -1.0,
+                "resetAfterTrigger": true}],
+            "priority": 999,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_Float",
+                "name": "EndWanderTimerDuration",
+                "value": 60.0},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "Default"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "BurrowTPSQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/creaturebehaviourqueries/sandworm/sandwormsubmergeposition.json"}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "d752901e-d5cc-4afd-b5ff-8a996eef7ed1",
+            "actionName": "SubmergeAndDespawn",
+            "conditions": [
+              {
+                "_Type_": "Condition_TimeSinceSpawn",
+                "id": "f3d2d3b2-d231-4dae-9876-9732fb5a9e83",
+                "minSatisfactionDuration": -1.0,
+                "timerDuration": 600.0},
+              {
+                "_Type_": "Condition_TimeSinceDamaged",
+                "id": "a7703203-3403-4bd6-bc71-45a74c58df9f",
+                "minSatisfactionDuration": -1.0,
+                "timerDuration": 600.0,
+                "minDamage": {
+                  "_Type_": "DamageInfo",
+                  "DamagePhysical": 10.0,
+                  "DamageEnergy": 0.0,
+                  "DamageDistortion": 0.0,
+                  "DamageThermal": 0.0,
+                  "DamageBiochemical": 0.0,
+                  "DamageStun": 0.0}}],
+            "priority": 10,
+            "params": []},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "334e7fdc-191b-4810-9583-623d7d5cb0b3",
+            "actionName": "StaticBeam",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "c88660b5-3b77-4ded-ae0c-795b54b81282",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false}],
+            "priority": 100,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FireMode",
+                "value": "Beam"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragId",
+                "value": "melee_heavy"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragTags",
+                "value": "beam"}]},
+          {
+            "_Pointer_": "ptr:1",
+            "_Type_": "AIMotiveAction",
+            "id": "57f0e159-ec39-4a52-87be-7b361aa89029",
+            "actionName": "ForceEmerge",
+            "conditions": [
+              {
+                "_Type_": "Condition_ScriptedTrigger",
+                "id": "3ed3f607-c3c0-4d12-b882-2e598aa99e57",
+                "minSatisfactionDuration": -1.0,
+                "resetAfterTrigger": true}],
+            "priority": 5,
+            "params": []},
+          {
+            "_Pointer_": "ptr:2",
+            "_Type_": "AIMotiveAction",
+            "id": "e0c5adc3-b1e9-41fe-a7e2-2e1698f442d8",
+            "actionName": "ForceSubmerge",
+            "conditions": [
+              {
+                "_Type_": "Condition_ScriptedTrigger",
+                "id": "7d34e91b-67ba-4720-a1fc-2df4cc112035",
+                "minSatisfactionDuration": -1.0,
+                "resetAfterTrigger": true}],
+            "priority": 5,
+            "params": []},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "0696a248-930d-431d-9fac-16dbdf9f85a5",
+            "actionName": "EmergeBeam",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "39be6a19-7f63-4905-b08b-299987727d3d",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false}],
+            "priority": 100,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "beam"}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "323bc95c-8ce5-482d-b883-156cf03690d7",
+            "actionName": "EmergeFlak",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "d9816f68-ae18-40f2-a3f6-dedf12e3dde6",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false}],
+            "priority": -1,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "flak"}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "b1e30808-afde-4c0a-b288-17aa0734a512",
+            "actionName": "EmergeVariety",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "fd1b4a89-4ce9-439b-b193-072cd28468e5",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_ScriptedTrigger",
+                "id": "5852d0bb-e7b1-4f86-8b30-2da9b6fa6bcf",
+                "minSatisfactionDuration": -1.0,
+                "resetAfterTrigger": true}],
+            "priority": -1,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "various"}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "141e7e9c-70fb-4068-8180-21a296f0e9cd",
+            "actionName": "EmergeNoAttack",
+            "conditions": [],
+            "priority": 500,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": ""}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "8ccd6c4f-351e-473f-9a80-f29b437cbf41",
+            "actionName": "SubmergeBeam",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "2ef458ea-ef22-4e9d-bca5-7407e7c2420b",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false}],
+            "priority": 100,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "beam"}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "6797e3de-7c76-4316-9d2f-04be3c214d56",
+            "actionName": "SubmergeFlak",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "f06354fe-d3a2-4f08-9557-32240bece4ae",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false}],
+            "priority": -1,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "flak"}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "edd3245d-f225-4551-a7e3-895b9f2e2ea7",
+            "actionName": "SubmergeVariety",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "8f10a92a-c564-4fed-9cad-8960e2a6041a",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_ScriptedTrigger",
+                "id": "938ce52e-f431-4e44-883f-5f72c1dd6626",
+                "minSatisfactionDuration": -1.0,
+                "resetAfterTrigger": true}],
+            "priority": -1,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "various"}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "dcf6f740-8b48-4fca-b942-936a370c771f",
+            "actionName": "SubmergeNoAttack",
+            "conditions": [],
+            "priority": 500,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": ""}]},
+          {
+            "_Pointer_": "ptr:3",
+            "_Type_": "AIMotiveAction",
+            "id": "c561b6b9-55ac-4b97-ab8e-45d7199a8395",
+            "actionName": "TriggerAttack",
+            "conditions": [
+              {
+                "_Type_": "Condition_ScriptedTrigger",
+                "id": "0a608178-ac3c-45ff-9004-41a1e374a704",
+                "minSatisfactionDuration": -1.0,
+                "resetAfterTrigger": true}],
+            "priority": 0,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_Int",
+                "name": "BulletHitsToTriggerAttack",
+                "value": 6}]},
+          {
+            "_Pointer_": "ptr:4",
+            "_Type_": "AIMotiveAction",
+            "id": "b8e87f14-7e7a-48c9-a902-fa67a802e206",
+            "actionName": "Stagger",
+            "conditions": [
+              {
+                "_Type_": "Condition_DamageReceivedWhileTracking",
+                "id": "dcee1e05-a60f-4e81-9d4e-6ece210ee187",
+                "minSatisfactionDuration": -1.0,
+                "damage": {
+                  "_Type_": "DamageInfo",
+                  "DamagePhysical": 7500.0,
+                  "DamageEnergy": 0.0,
+                  "DamageDistortion": 0.0,
+                  "DamageThermal": 0.0,
+                  "DamageBiochemical": 0.0,
+                  "DamageStun": 0.0},
+                "resetWhenTrackingRestarts": true}],
+            "priority": 0,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragId",
+                "value": "SpecialEvent"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragTags",
+                "value": "HPStagger"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "Default"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "BurrowTPS",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/creaturebehaviourqueries/sandworm/sandwormsubmergeposition.json"}]}],
+        "triggerableActions": [
+          "_PointsTo_:ptr:1",
+          "_PointsTo_:ptr:2",
+          "_PointsTo_:ptr:3",
+          "_PointsTo_:ptr:4"],
+        "globalBehaviorParameters": [
+          {
+            "_Type_": "MotiveParameter_TacticalQuery",
+            "name": "TargetQuery",
+            "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/sandwormcombattarget.json"},
+          {
+            "_Type_": "MotiveParameter_TacticalQuery",
+            "name": "SubmergeTPS",
+            "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/creaturebehaviourqueries/sandworm/sandwormsubmergeposition.json"}]}]}}

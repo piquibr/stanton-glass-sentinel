@@ -1,0 +1,33 @@
+{
+  "_RecordName_": "CommsNotification.MCN_PeoplesAlliance_Battaglia_RBM_Repeatable_MissionAbandon",
+  "_RecordId_": "c1cfec07-f89c-4324-9b8b-d9892cee774a",
+  "_RecordTag_": "Content",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.693cad9b-33a2-4cea-bc9e-25c48d1c1116",
+          "_RecordId_": "693cad9b-33a2-4cea-bc9e-25c48d1c1116"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.111d40e6-1c8b-465b-ab5e-059ef8e86f31",
+          "_RecordId_": "111d40e6-1c8b-465b-ab5e-059ef8e86f31"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.8f3546e5-7c73-4498-9191-ffbd90cc4e1b",
+          "_RecordId_": "8f3546e5-7c73-4498-9191-ffbd90cc4e1b"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.19638670-0a67-4350-9f5d-123404624967",
+          "_RecordId_": "19638670-0a67-4350-9f5d-123404624967"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+          "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4"}]},
+    "communicationName": "file://./../../../../../../libs/foundry/records/communicationname/missioncommunications/basedmissiontriggers/missionabandon.json",
+    "characterEntityClass": "file://./../../../../../../libs/foundry/records/actor/actors/npc_archetypes/female/human/missiongivers/npc_archetypes-female-human-missiongivers-reccobattaglia-mc.json",
+    "fakeCommsAudioEntityClass": null,
+    "stage": "file://./../../../../../../libs/foundry/records/commsnotificationstages/cns_template.json"}}

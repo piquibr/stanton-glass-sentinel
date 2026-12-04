@@ -1,0 +1,50 @@
+{
+  "_RecordName_": "EntityClassDefinition.MissionActionAreaObjectContainer",
+  "_RecordId_": "77461970-eb1d-422d-9f3e-71650f5b2bef",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "EntityClassDefinition",
+    "Category": "Default",
+    "Icon": "ObjectContainer.bmp",
+    "Invisible": false,
+    "BBoxSelection": true,
+    "defaultEditorColor": {
+      "_Type_": "RGB",
+      "r": 1.0,
+      "g": 1.0,
+      "b": 0.0},
+    "entityDensityClass": null,
+    "tags": [],
+    "StaticEntityClassData": [],
+    "Components": [
+      {
+        "_Type_": "SObjectContainerComponentParams",
+        "objectContainer": ""},
+      {
+        "_Type_": "SSuperGUIDComponentParams"},
+      {
+        "_Type_": "EntityComponentSpawnClosetManagerParams"},
+      {
+        "_Type_": "SMissionLocationComponentParams"},
+      {
+        "_Type_": "SEntityComponentObjectMetadataParams",
+        "name": "@LOC_EMPTY",
+        "hasLocalBounds": true,
+        "isDynamic": false,
+        "metadata": []},
+      {
+        "_Type_": "SActionAreaComponentParams",
+        "triggerOnce": false,
+        "requiredTags": [],
+        "excludedTags": [],
+        "applyTagsToContainedEntities": [],
+        "enterEvent": "ActionAreaEntered",
+        "exitEvent": "ActionAreaExited",
+        "sendEventsToEntity": false,
+        "eventTriggerMask": "AIAndPlayer",
+        "areaExtensions": [],
+        "audioFilter": null},
+      {
+        "_Type_": "SubsumptionMissionLinkComponentParams"},
+      {
+        "_Type_": "AreaSphereComponentParams"}]}}

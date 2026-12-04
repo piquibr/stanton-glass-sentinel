@@ -1,0 +1,92 @@
+{
+  "_RecordName_": "MissionLocationTemplate.Kaboos_CargoDeck3_Temp",
+  "_RecordId_": "a4099dbb-22de-450b-aabe-9fbbd4de765d",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "MissionLocationTemplate",
+    "locationData": {
+      "_Type_": "MissionLocationData",
+      "generalTags": {
+        "_Type_": "MissionLocationTags",
+        "tags": [
+          {
+            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.c363cffa-ffc8-41f7-ae2f-2a4df34588a6",
+            "_RecordId_": "c363cffa-ffc8-41f7-ae2f-2a4df34588a6"}]},
+      "producesTags": {
+        "_Type_": "TagSearchTerm",
+        "positiveTags": [],
+        "negativeTags": []},
+      "consumesTags": {
+        "_Type_": "TagSearchTerm",
+        "positiveTags": [],
+        "negativeTags": []},
+      "aiSpawnTags": {
+        "_Type_": "TagList",
+        "tags": []},
+      "stringVariants": {
+        "_Type_": "MissionStringVariants",
+        "variants": []},
+      "missionModules": [
+        {
+          "_Type_": "SMissionLocationModule",
+          "isPersistent": false,
+          "missionModule": "Libs/Subsumption/Missions/PU/Missions/Kaboos/Kaboos_CargoDeck.xml",
+          "missionInputs": [],
+          "properties": [
+            {
+              "_Pointer_": "ptr:1",
+              "_Type_": "MissionProperty",
+              "missionVariableName": "MissionLocation",
+              "extendedTextToken": "",
+              "value": {
+                "_Type_": "MissionPropertyValue_Location",
+                "matchConditions": [],
+                "resourceTags": [],
+                "logErrorOnSearchFail": true}},
+            {
+              "_Type_": "MissionProperty",
+              "missionVariableName": "StationLocation_BP",
+              "extendedTextToken": "",
+              "value": {
+                "_Type_": "MissionPropertyValue_Location",
+                "matchConditions": [
+                  {
+                    "_Type_": "DataSetMatchCondition_ExcludeDistantLocationsDef",
+                    "locationProperty": "_PointsTo_:ptr:1",
+                    "exclusionRangeKm": 30.0},
+                  {
+                    "_Type_": "DataSetMatchCondition_TagSearch",
+                    "tagSearch": [
+                      {
+                        "_Type_": "TagSearchTerm",
+                        "positiveTags": [
+                          {
+                            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                            "_RecordName_": "Tag.5fa026c4-21cc-46e5-801d-ca4e4c9b5fcf",
+                            "_RecordId_": "5fa026c4-21cc-46e5-801d-ca4e4c9b5fcf"}],
+                        "negativeTags": []}],
+                    "tagType": "General"}],
+                "resourceTags": [],
+                "logErrorOnSearchFail": true}},
+            {
+              "_Type_": "MissionProperty",
+              "missionVariableName": "CargoDeckNumber_BP",
+              "extendedTextToken": "",
+              "value": {
+                "_Type_": "MissionPropertyValue_Integer",
+                "options": [
+                  {
+                    "_Type_": "MissionPropertyValueOption_Integer",
+                    "textId": "@LOC_UNINITIALIZED",
+                    "weighting": 1.0,
+                    "DEBUG_forceChooseThisOption": false,
+                    "dependentProperties": [],
+                    "value": 3,
+                    "variation": 0}]}}]}],
+      "missionLimits": [],
+      "autoSpawnSettings": [],
+      "isSecurityNetworkHost": false,
+      "defaultSecurityNetworkManifest": null,
+      "disabled": false,
+      "entityClusterMember": null}}}

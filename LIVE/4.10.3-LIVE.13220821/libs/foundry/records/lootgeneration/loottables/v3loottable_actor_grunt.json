@@ -1,0 +1,52 @@
+{
+  "_RecordName_": "LootTableV3Record.V3LootTable_Actor_Grunt",
+  "_RecordId_": "51297cb7-7402-4b6c-a504-0b63347ab058",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LootTableV3Record",
+    "lootTable": {
+      "_Type_": "LootTableV3",
+      "lootArchetypes": [
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Ammo",
+          "weight": 10.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3",
+            "entries": [
+              {
+                "_Type_": "LootArchetypeV3Entry",
+                "name": "Ammo",
+                "weight": 1.0,
+                "selector": {
+                  "_Type_": "LootArchetypeV3Selector_Tags",
+                  "tags": {
+                    "_Type_": "TagsDNFTerm",
+                    "positiveTags": [
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.6c6028af-fcc2-4205-b18c-8e344c629c10",
+                        "_RecordId_": "6c6028af-fcc2-4205-b18c-8e344c629c10"},
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.cdef6808-2dff-487b-8183-47c83694772c",
+                        "_RecordId_": "cdef6808-2dff-487b-8183-47c83694772c"}],
+                    "negativeTags": [
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.4b98a74f-aeca-48b7-aba8-92ced1edc981",
+                        "_RecordId_": "4b98a74f-aeca-48b7-aba8-92ced1edc981"},
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.9c2de36a-e03c-4606-b9c3-e6a63ffda4aa",
+                        "_RecordId_": "9c2de36a-e03c-4606-b9c3-e6a63ffda4aa"}]}},
+                "optionalData": []}]},
+          "optionalData": []},
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Medpens",
+          "weight": 1.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3_RecordRef",
+            "lootArchetypeRecord": "file://./../../../../../libs/foundry/records/lootgeneration/lootarchetypes/v3lootarchetype_medpen_healing.json"},
+          "optionalData": []}]}}}

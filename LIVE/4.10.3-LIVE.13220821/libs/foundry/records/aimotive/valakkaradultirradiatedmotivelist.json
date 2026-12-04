@@ -1,0 +1,260 @@
+{
+  "_RecordName_": "AIMotiveList.ValakkarAdultIrradiatedMotiveList",
+  "_RecordId_": "21f7b2c9-d45f-452e-9bab-cfa54e0db9a1",
+  "_RecordTag_": "CoreAI",
+  "_RecordValue_": {
+    "_Type_": "AIMotiveList",
+    "motiveList": [
+      {
+        "_Type_": "AIMotive",
+        "id": "216c3b05-cda1-4a6e-a0c2-c8268f997c2e",
+        "actionDefs": [
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "ed868f26-6196-4e42-96f8-bad17693ad64",
+            "actionName": "Emerge",
+            "conditions": [],
+            "priority": -1,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "ResolveToNavMeshTPSQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/creaturebehaviourqueries/findpositiononplayernavmesh.json"},
+              {
+                "_Type_": "MotiveParameter_Float",
+                "name": "PreEmergeDelayVariation",
+                "value": 1.5},
+              {
+                "_Type_": "MotiveParameter_Bool",
+                "name": "CheckNavMesh",
+                "value": true}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "2869d408-66bc-4744-8619-6c7c1fe77267",
+            "actionName": "SubmergeToIdle",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "6f341e20-d719-4380-b33e-e9d80baa341b",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": false,
+                "requiresTargetIsPlayer": false}],
+            "priority": 1000,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "Default"}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "caa80b68-2dcb-4a98-9215-5f175e50384f",
+            "actionName": "Spit",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "1493ad4c-413f-44cd-be51-b3ef8ea0e669",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_DistanceToTarget",
+                "id": "00d04bea-01ab-40f9-8e7b-28ab949317b2",
+                "minSatisfactionDuration": -1.0,
+                "minRange": 0.0,
+                "maxRange": 45.0}],
+            "priority": 15,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragId",
+                "value": "melee_heavy"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FragTags",
+                "value": "projectile+grounded"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "FireModeName",
+                "value": "Default"}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "f1020ecf-97a6-431f-bdbc-fb112f67d969",
+            "actionName": "CloseInOnTarget",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "75c6e5d2-aa89-413f-aa12-9db05442edf6",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_DistanceToTarget",
+                "id": "cd4dd24b-d290-43dd-8215-add4ecd476c8",
+                "minSatisfactionDuration": -1.0,
+                "minRange": 15.0,
+                "maxRange": -1.0}],
+            "priority": 20,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "Relocate"}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "fef43f42-13e5-4c15-8d29-6ac0086bbd4b",
+            "actionName": "RepositionForProximity",
+            "conditions": [
+              {
+                "_Type_": "Condition_PerceivedHostilesInRange",
+                "id": "999ffd44-8bb3-4f42-a36e-75363aa47317",
+                "minSatisfactionDuration": -1.0,
+                "minimumCount": 1,
+                "maximumCount": -1,
+                "minimumRange": 0.0,
+                "maximumRange": 5.0,
+                "halfAngle": 180.0,
+                "maxTime": 0.5}],
+            "priority": 10,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "Relocate"},
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TPSQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/creaturebehaviourqueries/vlkbehaviourqueries/vlkjuvenile_combatrelocationposition.json"}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "7509dc7e-076d-4c9c-9e67-9f9c3809bd4f",
+            "actionName": "CombatIdle",
+            "conditions": [],
+            "priority": 500,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_Float",
+                "name": "IdleDuration",
+                "value": 1.0}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "5f0a32cd-58bd-4f96-ab50-a66da203e027",
+            "actionName": "CombatReposition",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "8e465bc8-429e-4a9d-b00f-d74ff32213b9",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false}],
+            "priority": 11,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_TacticalQuery",
+                "name": "TPSQuery",
+                "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/creaturebehaviourqueries/vlkbehaviourqueries/vlkjuvenile_combatreposition.json"},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "Relocate"},
+              {
+                "_Type_": "MotiveParameter_Float",
+                "name": "AttackTimerDuration",
+                "value": 10.0}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "d0398f5a-03f9-44dc-a9ef-bbc9a2a65eca",
+            "actionName": "Bite",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "dcacbbcd-e464-4570-8233-078ed73f75bc",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_DistanceToTarget",
+                "id": "86cbac56-8b42-46aa-b8f4-007eb9ea07c4",
+                "minSatisfactionDuration": -1.0,
+                "minRange": -1.0,
+                "maxRange": 10.0}],
+            "priority": 5,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_Float",
+                "name": "TimeBetweenBites",
+                "value": 30.0}]},
+          {
+            "_Pointer_": "ptr:1",
+            "_Type_": "AIMotiveAction",
+            "id": "e0713753-4423-4cc7-b4f3-a57fdeb5ba8b",
+            "actionName": "CloseOnTargetAndBite",
+            "conditions": [
+              {
+                "_Type_": "Condition_AttentionTarget",
+                "id": "f25ebc23-9b04-47a9-ae90-87807999ead9",
+                "minSatisfactionDuration": -1.0,
+                "requiresTarget": true,
+                "requiresTargetIsPlayer": false},
+              {
+                "_Type_": "Condition_DistanceToTarget",
+                "id": "c4d866d3-9ccb-4473-aa75-f31035effd29",
+                "minSatisfactionDuration": -1.0,
+                "minRange": 15.0,
+                "maxRange": -1.0},
+              {
+                "_Type_": "Condition_HPThreshold",
+                "id": "41983c73-bc40-4656-a204-9934bbe363c5",
+                "minSatisfactionDuration": -1.0,
+                "threshold": 0.75}],
+            "priority": 5,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_Float",
+                "name": "CloseInDistance",
+                "value": 10.0},
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "Damaged"}]},
+          {
+            "_Type_": "AIMotiveAction",
+            "id": "432244ea-bf26-4e81-89c9-0677b08597f3",
+            "actionName": "EmergeWithoutRoar",
+            "conditions": [],
+            "priority": -1,
+            "params": [
+              {
+                "_Type_": "MotiveParameter_String",
+                "name": "BurrowType",
+                "value": "Default"}]}],
+        "triggerableActions": [
+          "_PointsTo_:ptr:1"],
+        "globalBehaviorParameters": [
+          {
+            "_Type_": "MotiveParameter_TacticalQuery",
+            "name": "TargetQuery",
+            "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/vlkadultcombattarget.json"},
+          {
+            "_Type_": "MotiveParameter_Float",
+            "name": "TimeBetweenEmerges",
+            "value": 5.0},
+          {
+            "_Type_": "MotiveParameter_TacticalQuery",
+            "name": "IdleWanderTPSQueryName",
+            "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/socialqueries/creaturerandomnavmeshposition.json"},
+          {
+            "_Type_": "MotiveParameter_Bool",
+            "name": "EmergeImmediately",
+            "value": true},
+          {
+            "_Type_": "MotiveParameter_Float",
+            "name": "PostAttackIdleDuration",
+            "value": 0.25},
+          {
+            "_Type_": "MotiveParameter_TacticalQuery",
+            "name": "TargetQueryUnlimitedRange",
+            "value": "file://./../../../../libs/foundry/records/tacticalquery/ttsqueries/vlkjuvenilecombattargetunlimitedrange.json"},
+          {
+            "_Type_": "MotiveParameter_TacticalQuery",
+            "name": "SubmergeTPSQuery",
+            "value": "file://./../../../../libs/foundry/records/tacticalquery/tpsqueries/creaturebehaviourqueries/vlkbehaviourqueries/vlkjuvenile_submergepoint.json"}]}]}}

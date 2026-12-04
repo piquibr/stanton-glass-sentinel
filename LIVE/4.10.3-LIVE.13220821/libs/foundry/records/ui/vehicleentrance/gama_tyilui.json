@@ -1,0 +1,37 @@
+{
+  "_RecordName_": "SEntrancesDef.GAMA_Tyilui",
+  "_RecordId_": "2fb62408-9a06-4408-bf9a-9c0c465402fb",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "SEntrancesDef",
+    "boundingBoxScale": {
+      "_Type_": "Vec3",
+      "x": 1.2,
+      "y": 1.2,
+      "z": 1.2},
+    "boundingBoxOffset": {
+      "_Type_": "Vec3",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0},
+    "entranceArray": [
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_airlock",
+        "jointName": "gama_railen",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": -3.4007,
+          "y": 12.3137,
+          "z": -7.6793},
+        "shipState": "Flying"},
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_elevator",
+        "jointName": "hardpoint_panel_elevatorcall",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0},
+        "shipState": "Grounded"}]}}

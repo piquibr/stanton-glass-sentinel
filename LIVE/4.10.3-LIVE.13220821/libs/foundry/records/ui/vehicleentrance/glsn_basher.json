@@ -1,0 +1,37 @@
+{
+  "_RecordName_": "SEntrancesDef.GLSN_Basher",
+  "_RecordId_": "c02918f0-8755-4111-8e61-0d178467f3ed",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "SEntrancesDef",
+    "boundingBoxScale": {
+      "_Type_": "Vec3",
+      "x": 2.0,
+      "y": 2.0,
+      "z": 2.0},
+    "boundingBoxOffset": {
+      "_Type_": "Vec3",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0},
+    "entranceArray": [
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_canopy",
+        "jointName": "GLSN_Basher",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": -1.9879,
+          "y": -2.7812,
+          "z": -0.3821},
+        "shipState": "Grounded"},
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_canopy",
+        "jointName": "GLSN_Basher",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": 0.0,
+          "y": -1.8419,
+          "z": 0.7879},
+        "shipState": "Flying"}]}}

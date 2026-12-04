@@ -1,0 +1,11 @@
+{
+  "_RecordName_": "BlueprintPoolRecord.BP_MISSIONREWARD_Mining_Modules_Active_Clearcut",
+  "_RecordId_": "a6655c19-9498-4b8a-99d9-a2899462fbbc",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "BlueprintPoolRecord",
+    "blueprintRewards": [
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/bp_craft_mining_modules_active_clearcut.json"}]}}

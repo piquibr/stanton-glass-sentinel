@@ -1,0 +1,37 @@
+{
+  "_RecordName_": "CommsNotification.MCN_NineTails_MendoRen_TakesDamageAndLeaves_Part3",
+  "_RecordId_": "3a8ee95b-eec3-4115-b6f5-7b55280aadb6",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.743dbe70-30f5-4e67-b989-06ae6beac608",
+          "_RecordId_": "743dbe70-30f5-4e67-b989-06ae6beac608"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.1679444d-66d7-4d58-a712-0121e9df54c9",
+          "_RecordId_": "1679444d-66d7-4d58-a712-0121e9df54c9"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.4c856dbc-cd67-46cd-89bd-10d600e24b12",
+          "_RecordId_": "4c856dbc-cd67-46cd-89bd-10d600e24b12"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.4d48e667-3e89-4e91-a90b-5dcbb4e945a8",
+          "_RecordId_": "4d48e667-3e89-4e91-a90b-5dcbb4e945a8"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.8a449492-9ca0-417c-a6d6-eac93c9bb719",
+          "_RecordId_": "8a449492-9ca0-417c-a6d6-eac93c9bb719"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.c419b798-07b0-45b7-a4f8-60bd92af59f8",
+          "_RecordId_": "c419b798-07b0-45b7-a4f8-60bd92af59f8"}]},
+    "communicationName": "file://./../../../../../../../libs/foundry/records/communicationname/missioncommunications/soo/soo_mendoren_takesdamageandleaves_part3.json",
+    "characterEntityClass": "file://./../../../../../../../libs/foundry/records/actor/actors/ninetails/pu_human-ninetails-superboss-male-mendoren.json",
+    "fakeCommsAudioEntityClass": null,
+    "stage": "file://./../../../../../../../libs/foundry/records/commsnotificationstages/cns_test.json"}}

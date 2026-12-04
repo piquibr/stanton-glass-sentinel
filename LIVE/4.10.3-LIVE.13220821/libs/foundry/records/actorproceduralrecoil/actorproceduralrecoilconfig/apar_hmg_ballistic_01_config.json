@@ -1,0 +1,24 @@
+{
+  "_RecordName_": "ActorProceduralRecoilConfig.apar_hmg_ballistic_01_Config",
+  "_RecordId_": "b7d43de1-15cf-460d-90c6-2170776eddff",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "ActorProceduralRecoilConfig",
+    "actorProceduralRecoilSetup": [
+      {
+        "_Type_": "ActorProceduralRecoilSetup",
+        "filterName": "New Filter",
+        "filterByState": "Any",
+        "filterByMotionSpeed": "Any",
+        "filterByPoseState": "Any",
+        "filterByStanceState": "Any",
+        "filterByAimStanceState": "ADS",
+        "filterByLeanState": "Any",
+        "filterByHeldItemType": "Any",
+        "filterByEquippedArmorClass": "Any",
+        "filterBySkeleton": "Any",
+        "filterByCharacterType": "Any",
+        "filterByRestrainedState": "Any",
+        "filterByPlayerCamera": "Any",
+        "filterByAimingRestriction": "Any",
+        "actorProceduralRecoilModifiers": null}]}}

@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LoadoutKit.XIAN_Nox_Overdrive_Racing_Red_Silver",
+  "_RecordId_": "db268bb2-8ead-484a-9f45-766ec8915fb4",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LoadoutKit",
+    "name": "@item_NameNox_Paint_Racing_Red_Silver",
+    "description": "@item_DescNox_Paint_Racing_Red_Silver",
+    "loadout": {
+      "_Type_": "SItemPortLoadoutManualParams",
+      "WearRange": null,
+      "DirtRange": null,
+      "SkipInventoryItemsOnMissionEntities": false,
+      "InventoryItems": [],
+      "entries": [
+        {
+          "_Type_": "SItemPortLoadoutEntryParams",
+          "itemPortName": "hardpoint_paint",
+          "entityClassName": "",
+          "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/paints/paint_nox_racing_red_silver.json",
+          "inventoryContainer": null,
+          "loadout": null}]}}}

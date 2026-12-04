@@ -1,0 +1,25 @@
+{
+  "canal": "LIVE",
+  "versao": "4.10.3",
+  "changelist": "13220821",
+  "pasta": "LIVE/4.10.3-LIVE.13220821",
+  "build_manifest": {
+    "Branch": "sc-alpha-4.10.0",
+    "Version": "4.10.201.48085",
+    "BuildDateStamp": "Wed Nov 18 2026",
+    "BuildId": "80cee23f-e14a-4ecd-8ed8-3b32b208fcd0",
+    "Tag": "public",
+    "Config": "shipping"
+  },
+  "data_p4k": {
+    "bytes": 165307944960,
+    "modificado": "2026-11-29 23:54 (Europe/Madrid)"
+  },
+  "extraido_em": "2026-12-04",
+  "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+  "conteudo": {
+    "registros_datacore": 63440,
+    "arquivos_localizacao": 11,
+    "bytes_total": 3290460163
+  }
+}

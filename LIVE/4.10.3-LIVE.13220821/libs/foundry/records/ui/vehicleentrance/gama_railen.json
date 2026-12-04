@@ -1,0 +1,47 @@
+{
+  "_RecordName_": "SEntrancesDef.GAMA_Railen",
+  "_RecordId_": "29be986d-27c9-4ca1-a8e6-8fc8d169097b",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "SEntrancesDef",
+    "boundingBoxScale": {
+      "_Type_": "Vec3",
+      "x": 1.2,
+      "y": 1.2,
+      "z": 1.2},
+    "boundingBoxOffset": {
+      "_Type_": "Vec3",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0},
+    "entranceArray": [
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_airlock",
+        "jointName": "gama_railen",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": -3.084,
+          "y": 12.6393,
+          "z": -7.099},
+        "shipState": "Flying"},
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_elevator",
+        "jointName": "hardpoint_panel_elevatorcall",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0},
+        "shipState": "Grounded"},
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_airlock",
+        "jointName": "gama_railen",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": 1.7663,
+          "y": -27.7556,
+          "z": 3.1259},
+        "shipState": "Flying"}]}}
