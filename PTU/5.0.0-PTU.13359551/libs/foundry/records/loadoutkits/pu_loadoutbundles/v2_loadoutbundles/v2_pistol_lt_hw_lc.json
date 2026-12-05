@@ -1,0 +1,193 @@
+{
+  "_RecordName_": "SLoadoutAssortment.V2_Pistol_LT_HW_LC",
+  "_RecordId_": "8ffa0d8a-390a-4790-b094-6ffe611a9d5c",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "SLoadoutAssortment",
+    "Requirement": null,
+    "GroupedLoadouts": [
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "PrimaryWeapon",
+        "Requirement": null,
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutManualParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "entries": [
+              {
+                "_Type_": "SItemPortLoadoutEntryParams",
+                "itemPortName": "Body_ItemPort",
+                "entityClassName": "",
+                "entityClassReference": null,
+                "inventoryContainer": null,
+                "loadout": {
+                  "_Type_": "SItemPortLoadoutManualParams",
+                  "WearRange": null,
+                  "DirtRange": null,
+                  "SkipInventoryItemsOnMissionEntities": false,
+                  "InventoryItems": [],
+                  "entries": [
+                    {
+                      "_Type_": "SItemPortLoadoutEntryParams",
+                      "itemPortName": "Clothing_Legs",
+                      "entityClassName": "",
+                      "entityClassReference": null,
+                      "inventoryContainer": null,
+                      "loadout": {
+                        "_Type_": "SItemPortLoadoutManualParams",
+                        "WearRange": null,
+                        "DirtRange": null,
+                        "SkipInventoryItemsOnMissionEntities": false,
+                        "InventoryItems": [
+                          {
+                            "_Type_": "SLoadoutInventoryItem",
+                            "entityClassName": "",
+                            "entityClassReference": "file://./../../../../../../libs/foundry/records/entities/scitem/weapons/magazines/behr_pistol_ballistic_01_mag.json",
+                            "amount": 2}],
+                        "entries": [
+                          {
+                            "_Type_": "SItemPortLoadoutEntryParams",
+                            "itemPortName": "wep_sidearm",
+                            "entityClassName": "",
+                            "entityClassReference": "file://./../../../../../../libs/foundry/records/entities/scitem/weapons/fps_weapons/behr_pistol_ballistic_01.json",
+                            "inventoryContainer": null,
+                            "loadout": null}]}}]}}]},
+          {
+            "_Type_": "SItemPortLoadoutManualParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "entries": [
+              {
+                "_Type_": "SItemPortLoadoutEntryParams",
+                "itemPortName": "Body_ItemPort",
+                "entityClassName": "",
+                "entityClassReference": null,
+                "inventoryContainer": null,
+                "loadout": {
+                  "_Type_": "SItemPortLoadoutManualParams",
+                  "WearRange": null,
+                  "DirtRange": null,
+                  "SkipInventoryItemsOnMissionEntities": false,
+                  "InventoryItems": [],
+                  "entries": [
+                    {
+                      "_Type_": "SItemPortLoadoutEntryParams",
+                      "itemPortName": "Clothing_Legs",
+                      "entityClassName": "",
+                      "entityClassReference": null,
+                      "inventoryContainer": null,
+                      "loadout": {
+                        "_Type_": "SItemPortLoadoutManualParams",
+                        "WearRange": null,
+                        "DirtRange": null,
+                        "SkipInventoryItemsOnMissionEntities": false,
+                        "InventoryItems": [
+                          {
+                            "_Type_": "SLoadoutInventoryItem",
+                            "entityClassName": "",
+                            "entityClassReference": "file://./../../../../../../libs/foundry/records/entities/scitem/weapons/magazines/gmni_pistol_ballistic_01_mag.json",
+                            "amount": 2}],
+                        "entries": [
+                          {
+                            "_Type_": "SItemPortLoadoutEntryParams",
+                            "itemPortName": "wep_sidearm",
+                            "entityClassName": "",
+                            "entityClassReference": "file://./../../../../../../libs/foundry/records/entities/scitem/weapons/fps_weapons/gmni_pistol_ballistic_01.json",
+                            "inventoryContainer": null,
+                            "loadout": null}]}}]}}]},
+          {
+            "_Type_": "SItemPortLoadoutManualParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "entries": [
+              {
+                "_Type_": "SItemPortLoadoutEntryParams",
+                "itemPortName": "Body_ItemPort",
+                "entityClassName": "",
+                "entityClassReference": null,
+                "inventoryContainer": null,
+                "loadout": {
+                  "_Type_": "SItemPortLoadoutManualParams",
+                  "WearRange": null,
+                  "DirtRange": null,
+                  "SkipInventoryItemsOnMissionEntities": false,
+                  "InventoryItems": [],
+                  "entries": [
+                    {
+                      "_Type_": "SItemPortLoadoutEntryParams",
+                      "itemPortName": "Clothing_Legs",
+                      "entityClassName": "",
+                      "entityClassReference": null,
+                      "inventoryContainer": null,
+                      "loadout": {
+                        "_Type_": "SItemPortLoadoutManualParams",
+                        "WearRange": null,
+                        "DirtRange": null,
+                        "SkipInventoryItemsOnMissionEntities": false,
+                        "InventoryItems": [
+                          {
+                            "_Type_": "SLoadoutInventoryItem",
+                            "entityClassName": "",
+                            "entityClassReference": "file://./../../../../../../libs/foundry/records/entities/scitem/weapons/magazines/hdgw_pistol_ballistic_01_mag.json",
+                            "amount": 2}],
+                        "entries": [
+                          {
+                            "_Type_": "SItemPortLoadoutEntryParams",
+                            "itemPortName": "wep_sidearm",
+                            "entityClassName": "",
+                            "entityClassReference": "file://./../../../../../../libs/foundry/records/entities/scitem/weapons/fps_weapons/hdgw_pistol_ballistic_01.json",
+                            "inventoryContainer": null,
+                            "loadout": null}]}}]}}]},
+          {
+            "_Type_": "SItemPortLoadoutManualParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "entries": [
+              {
+                "_Type_": "SItemPortLoadoutEntryParams",
+                "itemPortName": "Body_ItemPort",
+                "entityClassName": "",
+                "entityClassReference": null,
+                "inventoryContainer": null,
+                "loadout": {
+                  "_Type_": "SItemPortLoadoutManualParams",
+                  "WearRange": null,
+                  "DirtRange": null,
+                  "SkipInventoryItemsOnMissionEntities": false,
+                  "InventoryItems": [],
+                  "entries": [
+                    {
+                      "_Type_": "SItemPortLoadoutEntryParams",
+                      "itemPortName": "Clothing_Legs",
+                      "entityClassName": "",
+                      "entityClassReference": null,
+                      "inventoryContainer": null,
+                      "loadout": {
+                        "_Type_": "SItemPortLoadoutManualParams",
+                        "WearRange": null,
+                        "DirtRange": null,
+                        "SkipInventoryItemsOnMissionEntities": false,
+                        "InventoryItems": [
+                          {
+                            "_Type_": "SLoadoutInventoryItem",
+                            "entityClassName": "",
+                            "entityClassReference": "file://./../../../../../../libs/foundry/records/entities/scitem/weapons/magazines/klwe_pistol_energy_01_mag.json",
+                            "amount": 2}],
+                        "entries": [
+                          {
+                            "_Type_": "SItemPortLoadoutEntryParams",
+                            "itemPortName": "wep_sidearm",
+                            "entityClassName": "",
+                            "entityClassReference": "file://./../../../../../../libs/foundry/records/entities/scitem/weapons/fps_weapons/klwe_pistol_energy_01.json",
+                            "inventoryContainer": null,
+                            "loadout": null}]}}]}}]}]}]}}

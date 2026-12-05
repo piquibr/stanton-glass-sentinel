@@ -1,0 +1,21 @@
+{
+  "_RecordName_": "CommsNotification.MCN_Moraine_Isaac",
+  "_RecordId_": "6c67ccb9-3c88-413f-b3bf-3cefd29d3e68",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.aace25d4-979a-4b08-b525-bac961e6ee3d",
+          "_RecordId_": "aace25d4-979a-4b08-b525-bac961e6ee3d"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.cc387644-8bb3-43a7-bee5-68a1717c9de0",
+          "_RecordId_": "cc387644-8bb3-43a7-bee5-68a1717c9de0"}]},
+    "communicationName": "file://./../../../../../../libs/foundry/records/communicationname/missioncommunications/basedmissiontriggers/missionaccept.json",
+    "characterEntityClass": "file://./../../../../../../libs/foundry/records/actor/actors/npc_archetypes/male/human/missiongivers/npc_archetypes-male-human-missiongivers-isaackepler.json",
+    "fakeCommsAudioEntityClass": null,
+    "stage": "file://./../../../../../../libs/foundry/records/commsnotificationstages/cns_template.json"}}

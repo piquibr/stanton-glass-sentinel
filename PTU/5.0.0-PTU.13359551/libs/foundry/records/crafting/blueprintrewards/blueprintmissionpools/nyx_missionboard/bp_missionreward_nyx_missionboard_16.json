@@ -1,0 +1,13 @@
+{
+  "_RecordName_": "BlueprintPoolRecord.BP_MISSIONREWARD_NYX_Missionboard_16",
+  "_RecordId_": "cfbae0e8-7fbd-4d74-a4a5-da5b3c0ea1ee",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "BlueprintPoolRecord",
+    "blueprintPoolDisplayName": "@LOC_UNINITIALIZED",
+    "useFirstElementAsDisplayName": false,
+    "blueprintRewards": [
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/utility/bp_craft_grin_tractor_01.json"}]}}

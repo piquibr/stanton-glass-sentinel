@@ -1,0 +1,47 @@
+{
+  "_RecordName_": "LootTableV3Record.V3LootTable_Actor_Shotgun",
+  "_RecordId_": "13af7541-85ac-4f53-a5be-7b56433fcac1",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LootTableV3Record",
+    "lootTable": {
+      "_Type_": "LootTableV3",
+      "lootArchetypes": [
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Ammo",
+          "weight": 3.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3",
+            "entries": [
+              {
+                "_Type_": "LootArchetypeV3Entry",
+                "name": "Ammo",
+                "weight": 1.0,
+                "selector": {
+                  "_Type_": "LootArchetypeV3Selector_Tags",
+                  "tags": {
+                    "_Type_": "TagsDNFTerm",
+                    "positiveTags": [
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.6c6028af-fcc2-4205-b18c-8e344c629c10",
+                        "_RecordId_": "6c6028af-fcc2-4205-b18c-8e344c629c10"},
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.b5a641d3-1246-4b86-b3a0-cd2d336591ad",
+                        "_RecordId_": "b5a641d3-1246-4b86-b3a0-cd2d336591ad"}],
+                    "negativeTags": []}},
+                "optionalData": []}]},
+          "optionalData": [
+            {
+              "_Type_": "LootTableOptionalDataV3_DupeLimit",
+              "dupeLimit": 1}]},
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Medpens",
+          "weight": 1.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3_RecordRef",
+            "lootArchetypeRecord": "file://./../../../../../libs/foundry/records/lootgeneration/lootarchetypes/v3lootarchetype_medpen_healing.json"},
+          "optionalData": []}]}}}

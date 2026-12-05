@@ -1,0 +1,10 @@
+{
+  "_RecordName_": "MissionType.Battaglia",
+  "_RecordId_": "faf5b67b-7eea-4f5c-89d1-e970e58a8ae0",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "MissionType",
+    "IconName": "",
+    "LocalisedTypeName": "@mobiGlas_ui_MissionType_Battaglia",
+    "svgIconPath": "UI/Textures/Vector/MobiGlas/App_ContractsManager/PU_mobiapp_icon_mission_mining.svg",
+    "DisplayTime": -1.0}}

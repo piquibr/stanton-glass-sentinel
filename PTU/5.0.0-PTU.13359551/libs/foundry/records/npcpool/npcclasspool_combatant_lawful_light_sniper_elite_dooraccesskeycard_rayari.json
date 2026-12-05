@@ -1,0 +1,15 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Lawful_Light_Sniper_Elite_DoorAccessKeycard_Rayari",
+  "_RecordId_": "5f4c1126-e44b-4d55-b707-5af6cd87f6b7",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 50.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_lawful_light_sniper_elite_dooraccesskeycard_rayari.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 35.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_lawful_light_sniper_elite_dooraccesskeycard_rayari_mediumsec.json"}]}}

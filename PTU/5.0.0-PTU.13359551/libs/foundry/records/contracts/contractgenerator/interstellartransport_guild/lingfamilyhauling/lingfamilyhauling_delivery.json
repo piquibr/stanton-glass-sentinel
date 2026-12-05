@@ -1,0 +1,1124 @@
+{
+  "_RecordName_": "ContractGenerator.LingFamilyHauling_Delivery",
+  "_RecordId_": "1a277b61-c901-41ed-9b0b-a75fa6cab996",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "ContractGenerator",
+    "generators": [
+      {
+        "_Type_": "ContractGeneratorHandler_List",
+        "notForRelease": false,
+        "workInProgress": false,
+        "debugName": "OnceOnlySpeical",
+        "localGeneratorParams": null,
+        "required_active_scenarios": [],
+        "defaultAvailability": {
+          "_Type_": "ContractAvailability",
+          "prerequisites": [],
+          "notifyOnAvailable": false,
+          "maxPlayersPerInstance": 1,
+          "onceOnly": false,
+          "availableInPrison": false,
+          "canReacceptAfterAbandoning": false,
+          "abandonedCooldownTime": 1.0,
+          "abandonedCooldownTimeVariation": 1.0,
+          "canReacceptAfterFailing": false,
+          "hasPersonalCooldown": false,
+          "personalCooldownTime": 1.0,
+          "personalCooldownTimeVariation": 1.0,
+          "hideInMobiGlas": false,
+          "missionBoardAvailability": "None"},
+        "contractParams": {
+          "_Type_": "ContractParamOverrides",
+          "stringParamOverrides": [
+            {
+              "_Type_": "ContractStringParam",
+              "param": "Contractor",
+              "value": "@LingFamily_From"}],
+          "boolParamOverrides": [],
+          "intParamOverrides": [],
+          "propertyTagReplacement": [],
+          "propertyOverrides": [],
+          "modifierOverrides": [],
+          "missionTypeOverride": "file://./../../../../../../../libs/foundry/records/missiontype/pu/missiontype.delivery.json",
+          "overridePhaseMissionDetailsDisplayInfo": []},
+        "contracts": [
+          {
+            "_Type_": "Contract",
+            "id": "ecb6674b-110a-4459-878b-484d46b87cfc",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "shapeless veta",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/haulcargo_atob_override.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@LingFamily_delivery_name_ICC_Special_Cryo"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@LingFamily_delivery_desc_ICC_Special_Cryo"}],
+              "boolParamOverrides": [
+                {
+                  "_Type_": "ContractBoolParam",
+                  "param": "OnceOnly",
+                  "value": true},
+                {
+                  "_Type_": "ContractBoolParam",
+                  "param": "CanReacceptAfterAbandoning",
+                  "value": true}],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "PickupLocation",
+                  "extendedTextToken": "Location",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_Location",
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_TagSearch",
+                        "tagSearch": [
+                          {
+                            "_Type_": "TagSearchTerm",
+                            "positiveTags": [
+                              {
+                                "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                "_RecordName_": "Tag.4c3973cc-ba93-9870-b123-b6fa9afbfcba",
+                                "_RecordId_": "4c3973cc-ba93-9870-b123-b6fa9afbfcba"}],
+                            "negativeTags": []}],
+                        "tagType": "General"}],
+                    "resourceTags": []}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "DropoffLocation",
+                  "extendedTextToken": "Destination",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_Location",
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_TagSearch",
+                        "tagSearch": [
+                          {
+                            "_Type_": "TagSearchTerm",
+                            "positiveTags": [
+                              {
+                                "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                "_RecordName_": "Tag.24ec0a0f-af04-40e3-9575-89b9285330f4",
+                                "_RecordId_": "24ec0a0f-af04-40e3-9575-89b9285330f4"},
+                              {
+                                "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                "_RecordName_": "Tag.4d1faea9-c795-41ab-94b0-a2d1885a3355",
+                                "_RecordId_": "4d1faea9-c795-41ab-94b0-a2d1885a3355"}],
+                            "negativeTags": []}],
+                        "tagType": "General"}],
+                    "resourceTags": []}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "HaulingOrders",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_HaulingOrders",
+                    "haulingOrderContent": [
+                      {
+                        "_Type_": "HaulingOrderContent_EntityClass",
+                        "entityClass": "file://./../../../../../../../libs/foundry/records/entities/scitem/carryables/tractorbeamonly/carryable_tbo_missionitem_cryopod_tb.json",
+                        "minAmount": 1,
+                        "maxAmount": 0}]}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "",
+                  "extendedTextToken": "MissionMaxSCUSize",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_StringHash",
+                    "options": [
+                      {
+                        "_Type_": "MissionPropertyValueOption_StringHash",
+                        "textId": "@FreightElevator_1SCU",
+                        "weighting": 1.0,
+                        "DEBUG_forceChooseThisOption": false,
+                        "dependentProperties": [],
+                        "value": ""}]}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 10.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/logistics.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Barely_even_breaking_a_sweat_2",
+                "gameKnowledge": "FPS_mechanics_walk_shoot_mobiGlass_2"}}}]},
+      {
+        "_Type_": "ContractGeneratorHandler_Career",
+        "notForRelease": false,
+        "workInProgress": false,
+        "debugName": "LingFamilyHauling_Solar",
+        "localGeneratorParams": {
+          "_Type_": "LocalContractGeneratorParams",
+          "scope": "SolarSystem",
+          "parentLocationGeneralTags": {
+            "_Type_": "TagsDNF",
+            "terms": []},
+          "factionIdentities": []},
+        "required_active_scenarios": [],
+        "defaultAvailability": {
+          "_Type_": "ContractAvailability",
+          "prerequisites": [
+            {
+              "_Type_": "ContractPrerequisite_CrimeStat",
+              "includePrerequisiteWhenSharing": false,
+              "crimeStatJurisdictionOverride": null,
+              "minCrimeStat": 0.0,
+              "maxCrimeStat": 2.0}],
+          "notifyOnAvailable": false,
+          "maxPlayersPerInstance": 1,
+          "onceOnly": false,
+          "availableInPrison": false,
+          "canReacceptAfterAbandoning": true,
+          "abandonedCooldownTime": 15.0,
+          "abandonedCooldownTimeVariation": 0.0,
+          "canReacceptAfterFailing": true,
+          "hasPersonalCooldown": true,
+          "personalCooldownTime": 15.0,
+          "personalCooldownTimeVariation": 0.0,
+          "hideInMobiGlas": false,
+          "missionBoardAvailability": "None"},
+        "contractParams": {
+          "_Type_": "ContractParamOverrides",
+          "stringParamOverrides": [
+            {
+              "_Type_": "ContractStringParam",
+              "param": "Contractor",
+              "value": "@mission_contractor_0009"}],
+          "boolParamOverrides": [],
+          "intParamOverrides": [
+            {
+              "_Type_": "ContractIntParam",
+              "param": "PersonalCooldownTime",
+              "value": 30}],
+          "propertyTagReplacement": [],
+          "propertyOverrides": [
+            {
+              "_Type_": "MissionProperty",
+              "missionVariableName": "",
+              "extendedTextToken": "Contractor",
+              "value": {
+                "_Type_": "MissionPropertyValue_Organization",
+                "matchConditions": [
+                  {
+                    "_Type_": "DataSetMatchCondition_SpecificOrganizationsDef",
+                    "organizations": [
+                      "file://./../../../../../../../libs/foundry/records/missiondata/pu_organizations/stanton/stanton2/lingfamilyhauling.json"]}],
+                "debugForceChosenOrganization": null}}],
+          "modifierOverrides": [],
+          "missionTypeOverride": "file://./../../../../../../../libs/foundry/records/missiontype/pu/missiontype.delivery.json",
+          "overridePhaseMissionDetailsDisplayInfo": []},
+        "introContracts": [],
+        "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_lingfamilyhauling.json",
+        "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json",
+        "contracts": [
+          {
+            "_Type_": "CareerContract",
+            "id": "b06a60bf-5109-4e94-8a2c-5d50c69831cd",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "ITG_S_LingFamilyHauling_Delivery_Nyx_RelocatePersonalEffects_Small",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/deliverypilot_1pickup_1dropoff_3items_freightelevator.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@LingFamilyHauling_Delivery_Nyx_RelocatePersonalEffects_Title"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@LingFamilyHauling_Delivery_Nyx_RelocatePersonalEffects_Desc"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Pointer_": "ptr:1",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "PickupLocation_BP1",
+                  "extendedTextToken": "Location",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClass",
+                      "locationClass": {
+                        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                        "_RecordName_": "MissionLocationClass.LEOStation",
+                        "_RecordId_": "cff0d9c4-c7ce-4ddf-8b7a-8fe5c17fd96e"}},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "DropoffLocation_BP1",
+                  "extendedTextToken": "Destination",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClass",
+                      "locationClass": {
+                        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                        "_RecordName_": "MissionLocationClass.ClusterHub",
+                        "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"}},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": {
+                      "_Type_": "LocationCondition_NotLocation",
+                      "location": "_PointsTo_:ptr:1"},
+                    "relativeLocationFilter": null}},
+                {
+                  "_Pointer_": "ptr:2",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Item1",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_MissionItem",
+                    "minItemsToFind": 1,
+                    "maxItemsToFind": 1,
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+                        "items": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_items/carryable_2h/medical/medicalsupplies.json"]}],
+                    "debugForceChosenItem": null}},
+                {
+                  "_Pointer_": "ptr:3",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Item2",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_MissionItem",
+                    "minItemsToFind": 1,
+                    "maxItemsToFind": 1,
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+                        "items": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_items/tbo/1scu/electronicequipment_1scu.json"]}],
+                    "debugForceChosenItem": null}},
+                {
+                  "_Pointer_": "ptr:4",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Item3",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_MissionItem",
+                    "minItemsToFind": 1,
+                    "maxItemsToFind": 1,
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+                        "items": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_items/carryable_2h/stolengoods.json"]}],
+                    "debugForceChosenItem": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "HaulingOrderContent",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_HaulingOrders",
+                    "haulingOrderContent": [
+                      {
+                        "_Type_": "HaulingOrderContent_MissionItem",
+                        "item": "_PointsTo_:ptr:2",
+                        "minAmount": 1,
+                        "maxAmount": 0},
+                      {
+                        "_Type_": "HaulingOrderContent_MissionItem",
+                        "item": "_PointsTo_:ptr:3",
+                        "minAmount": 1,
+                        "maxAmount": 0},
+                      {
+                        "_Type_": "HaulingOrderContent_MissionItem",
+                        "item": "_PointsTo_:ptr:4",
+                        "minAmount": 1,
+                        "maxAmount": 0}]}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [
+              {
+                "_Type_": "ContractPrerequisite_CompletedContractTags",
+                "includePrerequisiteWhenSharing": false,
+                "requiredCompletedContractTags": {
+                  "_Type_": "TagList",
+                  "tags": [
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.1351a46c-2e40-40c5-98f9-70fe28942de9",
+                      "_RecordId_": "1351a46c-2e40-40c5-98f9-70fe28942de9"}]},
+                "requiredCountValue": 1,
+                "excludedCompletedContractTags": {
+                  "_Type_": "TagList",
+                  "tags": []},
+                "excludedCountValue": 1}],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": {
+              "_Type_": "ContractLifeTime",
+              "instanceLifeTime": 5.0,
+              "instanceLifeTimeVariation": 2.0},
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_transport.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_veryeasy.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_lingfamilyhauling.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_veryeasy.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 12.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/logistics.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Safe_and_sound_zzzz_1",
+                "gameKnowledge": "Flight_mechanics_fly_dock_quantum_3"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/delivery/reputationstanding_hauling_rank0.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/delivery/reputationstanding_hauling_rank6.json"},
+          {
+            "_Type_": "CareerContract",
+            "id": "e18d7971-17ff-46df-9dc1-4e33ebaccc6c",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "ITG_S_LingFamilyHauling_Delivery_Nyx_MiningGoodsNeeded_Small",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/deliverypilot_1pickup_3dropoff_3items_freightelevator.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@LingFamilyHauling_Delivery_Nyx_MiningGoodsNeeded_Title"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@LingFamilyHauling_Delivery_Nyx_MiningGoodsNeeded_Desc"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "PickupLocation_BP1",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClass",
+                      "locationClass": {
+                        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                        "_RecordName_": "MissionLocationClass.LEOStation",
+                        "_RecordId_": "cff0d9c4-c7ce-4ddf-8b7a-8fe5c17fd96e"}},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Pointer_": "ptr:5",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "DropoffLocation_BP1",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClass",
+                      "locationClass": {
+                        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                        "_RecordName_": "MissionLocationClass.ClusterHub",
+                        "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"}},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Pointer_": "ptr:6",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "DropoffLocation_BP2",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClass",
+                      "locationClass": {
+                        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                        "_RecordName_": "MissionLocationClass.ClusterHub",
+                        "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"}},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": {
+                      "_Type_": "LocationCondition_NotLocation",
+                      "location": "_PointsTo_:ptr:5"},
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "DropoffLocation_BP3",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClass",
+                      "locationClass": {
+                        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                        "_RecordName_": "MissionLocationClass.ClusterHub",
+                        "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"}},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": {
+                      "_Type_": "LocationCondition_NotLocations",
+                      "locations": [
+                        "_PointsTo_:ptr:5",
+                        "_PointsTo_:ptr:6"]},
+                    "relativeLocationFilter": null}},
+                {
+                  "_Pointer_": "ptr:7",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Item1",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_MissionItem",
+                    "minItemsToFind": 1,
+                    "maxItemsToFind": 1,
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+                        "items": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_items/tbo/1scu/shipammunition_1scu.json"]}],
+                    "debugForceChosenItem": null}},
+                {
+                  "_Pointer_": "ptr:8",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Item2",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_MissionItem",
+                    "minItemsToFind": 1,
+                    "maxItemsToFind": 1,
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+                        "items": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_items/tbo/1scu/processedfood_1scu.json"]}],
+                    "debugForceChosenItem": null}},
+                {
+                  "_Pointer_": "ptr:9",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Item3",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_MissionItem",
+                    "minItemsToFind": 1,
+                    "maxItemsToFind": 1,
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+                        "items": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_items/tbo/1scu/medicalsupplies_1scu.json"]}],
+                    "debugForceChosenItem": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "HaulingOrderContent1",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_HaulingOrders",
+                    "haulingOrderContent": [
+                      {
+                        "_Type_": "HaulingOrderContent_MissionItem",
+                        "item": "_PointsTo_:ptr:7",
+                        "minAmount": 1,
+                        "maxAmount": 0}]}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "HaulingOrderContent2",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_HaulingOrders",
+                    "haulingOrderContent": [
+                      {
+                        "_Type_": "HaulingOrderContent_MissionItem",
+                        "item": "_PointsTo_:ptr:8",
+                        "minAmount": 1,
+                        "maxAmount": 0}]}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "HaulingOrderContent3",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_HaulingOrders",
+                    "haulingOrderContent": [
+                      {
+                        "_Type_": "HaulingOrderContent_MissionItem",
+                        "item": "_PointsTo_:ptr:9",
+                        "minAmount": 1,
+                        "maxAmount": 0}]}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [
+              {
+                "_Type_": "ContractPrerequisite_CompletedContractTags",
+                "includePrerequisiteWhenSharing": false,
+                "requiredCompletedContractTags": {
+                  "_Type_": "TagList",
+                  "tags": [
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.1351a46c-2e40-40c5-98f9-70fe28942de9",
+                      "_RecordId_": "1351a46c-2e40-40c5-98f9-70fe28942de9"}]},
+                "requiredCountValue": 1,
+                "excludedCompletedContractTags": {
+                  "_Type_": "TagList",
+                  "tags": []},
+                "excludedCountValue": 1}],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": {
+              "_Type_": "ContractLifeTime",
+              "instanceLifeTime": 5.0,
+              "instanceLifeTimeVariation": 2.0},
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_transport.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_easy.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_lingfamilyhauling.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_easy.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 20.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/logistics.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Safe_and_sound_zzzz_1",
+                "gameKnowledge": "Flight_mechanics_fly_dock_quantum_3"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/delivery/reputationstanding_hauling_rank1.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/delivery/reputationstanding_hauling_rank6.json"},
+          {
+            "_Type_": "CareerContract",
+            "id": "059e0e80-3926-45d1-9625-4c55b7fc880b",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "ITG_S_HaulCargo_1to3_SmallBits_Small",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/deliverypilot_1pickup_3dropoff_3items_freightelevator.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@LingFamilyHauling_HaulCargo_1to5_SmallBits_Title"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@LingFamilyHauling_HaulCargo_1to5_SmallBits_Desc"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "",
+                  "extendedTextToken": "Contractor",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_Organization",
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificOrganizationsDef",
+                        "organizations": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_organizations/covalexindependentcontractors.json"]}],
+                    "debugForceChosenOrganization": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "",
+                  "extendedTextToken": "CargoRouteToken",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_StringHash",
+                    "options": [
+                      {
+                        "_Type_": "MissionPropertyValueOption_StringHash",
+                        "textId": "@HaulCargo_CargoRoute_Planetary",
+                        "weighting": 1.0,
+                        "DEBUG_forceChooseThisOption": false,
+                        "dependentProperties": [],
+                        "value": ""}]}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "",
+                  "extendedTextToken": "CargoGradeToken",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_StringHash",
+                    "options": [
+                      {
+                        "_Type_": "MissionPropertyValueOption_StringHash",
+                        "textId": "@HaulCargo_CargoScale_Medium",
+                        "weighting": 1.0,
+                        "DEBUG_forceChooseThisOption": false,
+                        "dependentProperties": [],
+                        "value": ""}]}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "",
+                  "extendedTextToken": "MissionMaxSCUSize",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_StringHash",
+                    "options": [
+                      {
+                        "_Type_": "MissionPropertyValueOption_StringHash",
+                        "textId": "@FreightElevator_16SCU",
+                        "weighting": 1.0,
+                        "DEBUG_forceChooseThisOption": false,
+                        "dependentProperties": [],
+                        "value": "@FreightElevator_1SCU"}]}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "",
+                  "extendedTextToken": "ReputationRank",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_StringHash",
+                    "options": [
+                      {
+                        "_Type_": "MissionPropertyValueOption_StringHash",
+                        "textId": "@RepStanding_TransportGuild_Rank1",
+                        "weighting": 1.0,
+                        "DEBUG_forceChooseThisOption": false,
+                        "dependentProperties": [],
+                        "value": ""}]}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "PickupLocation_BP1",
+                  "extendedTextToken": "Location",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClass",
+                      "locationClass": {
+                        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                        "_RecordName_": "MissionLocationClass.LEOStation",
+                        "_RecordId_": "cff0d9c4-c7ce-4ddf-8b7a-8fe5c17fd96e"}},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": null,
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Pointer_": "ptr:10",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "DropoffLocation_BP1",
+                  "extendedTextToken": "Destination",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClass",
+                      "locationClass": {
+                        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                        "_RecordName_": "MissionLocationClass.ClusterHub",
+                        "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"}},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationFunctions",
+                      "locationFunctions": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Habitation",
+                          "_RecordId_": "69455d93-08ea-44ae-92e5-ba3e0c087008"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Logistics",
+                          "_RecordId_": "6e1d9f93-beb8-4968-b9ad-b05dd20991a9"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Extraction",
+                          "_RecordId_": "1420c43f-3237-42c3-a1e1-49c10be0afc2"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Depot",
+                          "_RecordId_": "b4047e3e-19b8-499c-a6de-f9ad19efe074"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Agriculture",
+                          "_RecordId_": "571475f3-a296-4670-bb41-e90433bae503"}]},
+                    "otherLocationFilter": null,
+                    "relativeLocationFilter": null}},
+                {
+                  "_Pointer_": "ptr:11",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "DropoffLocation_BP2",
+                  "extendedTextToken": "Destination1",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClass",
+                      "locationClass": {
+                        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                        "_RecordName_": "MissionLocationClass.ClusterHub",
+                        "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"}},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationFunctions",
+                      "locationFunctions": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Habitation",
+                          "_RecordId_": "69455d93-08ea-44ae-92e5-ba3e0c087008"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Logistics",
+                          "_RecordId_": "6e1d9f93-beb8-4968-b9ad-b05dd20991a9"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Extraction",
+                          "_RecordId_": "1420c43f-3237-42c3-a1e1-49c10be0afc2"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Depot",
+                          "_RecordId_": "b4047e3e-19b8-499c-a6de-f9ad19efe074"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Agriculture",
+                          "_RecordId_": "571475f3-a296-4670-bb41-e90433bae503"}]},
+                    "otherLocationFilter": {
+                      "_Type_": "LocationCondition_NotLocation",
+                      "location": "_PointsTo_:ptr:10"},
+                    "relativeLocationFilter": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "DropoffLocation_BP3",
+                  "extendedTextToken": "Destination2",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ScopedLocation",
+                    "factionFilter": {
+                      "_Type_": "LocationCondition_ExcludedFactionHostility",
+                      "hostility": "Hostile"},
+                    "locationClassFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationClass",
+                      "locationClass": {
+                        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationclasses.json",
+                        "_RecordName_": "MissionLocationClass.ClusterHub",
+                        "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b"}},
+                    "locationSizeFilter": null,
+                    "locationFunctionFilter": {
+                      "_Type_": "LocationCondition_RequiredLocationFunctions",
+                      "locationFunctions": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Habitation",
+                          "_RecordId_": "69455d93-08ea-44ae-92e5-ba3e0c087008"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Logistics",
+                          "_RecordId_": "6e1d9f93-beb8-4968-b9ad-b05dd20991a9"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Extraction",
+                          "_RecordId_": "1420c43f-3237-42c3-a1e1-49c10be0afc2"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Depot",
+                          "_RecordId_": "b4047e3e-19b8-499c-a6de-f9ad19efe074"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/missiondata/missionlocationfunctions.json",
+                          "_RecordName_": "MissionLocationFunction.Agriculture",
+                          "_RecordId_": "571475f3-a296-4670-bb41-e90433bae503"}]},
+                    "otherLocationFilter": {
+                      "_Type_": "LocationCondition_NotLocations",
+                      "locations": [
+                        "_PointsTo_:ptr:10",
+                        "_PointsTo_:ptr:11"]},
+                    "relativeLocationFilter": null}},
+                {
+                  "_Pointer_": "ptr:12",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Item1",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_MissionItem",
+                    "minItemsToFind": 1,
+                    "maxItemsToFind": 1,
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+                        "items": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_items/tbo/1scu/freshfood_1scu.json"]}],
+                    "debugForceChosenItem": null}},
+                {
+                  "_Pointer_": "ptr:13",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Item2",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_MissionItem",
+                    "minItemsToFind": 1,
+                    "maxItemsToFind": 1,
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+                        "items": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_items/tbo/1scu/processedfood_1scu.json"]}],
+                    "debugForceChosenItem": null}},
+                {
+                  "_Pointer_": "ptr:14",
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "Item3",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_MissionItem",
+                    "minItemsToFind": 1,
+                    "maxItemsToFind": 1,
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+                        "items": [
+                          "file://./../../../../../../../libs/foundry/records/missiondata/pu_items/carryable_2h/medical/medicalsupplies.json"]}],
+                    "debugForceChosenItem": null}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "HaulingOrderContent1",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_HaulingOrders",
+                    "haulingOrderContent": [
+                      {
+                        "_Type_": "HaulingOrderContent_MissionItem",
+                        "item": "_PointsTo_:ptr:12",
+                        "minAmount": 1,
+                        "maxAmount": 0}]}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "HaulingOrderContent2",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_HaulingOrders",
+                    "haulingOrderContent": [
+                      {
+                        "_Type_": "HaulingOrderContent_MissionItem",
+                        "item": "_PointsTo_:ptr:13",
+                        "minAmount": 1,
+                        "maxAmount": 0}]}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "HaulingOrderContent3",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_HaulingOrders",
+                    "haulingOrderContent": [
+                      {
+                        "_Type_": "HaulingOrderContent_MissionItem",
+                        "item": "_PointsTo_:ptr:14",
+                        "minAmount": 1,
+                        "maxAmount": 0}]}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [
+              {
+                "_Type_": "ContractPrerequisite_CompletedContractTags",
+                "includePrerequisiteWhenSharing": false,
+                "requiredCompletedContractTags": {
+                  "_Type_": "TagList",
+                  "tags": [
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.1351a46c-2e40-40c5-98f9-70fe28942de9",
+                      "_RecordId_": "1351a46c-2e40-40c5-98f9-70fe28942de9"}]},
+                "requiredCountValue": 1,
+                "excludedCompletedContractTags": {
+                  "_Type_": "TagList",
+                  "tags": []},
+                "excludedCountValue": 1}],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 2.0},
+            "contractLifeTime": null,
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_guild_transport.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_easy.json"}},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_lingfamilyhauling.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_easy.json"}},
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 20.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/logistics.json",
+                "mechanicalSkill": "Zero_risk_of_action_2",
+                "mentalLoad": "Requires_minimal_thought_2",
+                "riskOfLoss": "Safe_and_sound_zzzz_1",
+                "gameKnowledge": "Flight_mechanics_fly_dock_quantum_3"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/delivery/reputationstanding_hauling_rank1.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/delivery/reputationstanding_hauling_rank6.json"}]}],
+    "required_active_scenarios": []}}

@@ -1,0 +1,37 @@
+{
+  "_RecordName_": "CommsNotification.MCN_PeoplesAlliance_Battaglia_RBM_Mission1_FindRock",
+  "_RecordId_": "91e9aef3-b926-498a-905b-e3cf66f78d4c",
+  "_RecordTag_": "Content",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.693cad9b-33a2-4cea-bc9e-25c48d1c1116",
+          "_RecordId_": "693cad9b-33a2-4cea-bc9e-25c48d1c1116"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.111d40e6-1c8b-465b-ab5e-059ef8e86f31",
+          "_RecordId_": "111d40e6-1c8b-465b-ab5e-059ef8e86f31"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.8f3546e5-7c73-4498-9191-ffbd90cc4e1b",
+          "_RecordId_": "8f3546e5-7c73-4498-9191-ffbd90cc4e1b"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.c3d2bfb5-46cb-4ffa-a0e0-97aa0982e68a",
+          "_RecordId_": "c3d2bfb5-46cb-4ffa-a0e0-97aa0982e68a"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.e2fc8eb0-39e0-4d84-a03d-821d459e69f4",
+          "_RecordId_": "e2fc8eb0-39e0-4d84-a03d-821d459e69f4"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.d335aa41-e3c5-44f7-9fc0-cc33381793eb",
+          "_RecordId_": "d335aa41-e3c5-44f7-9fc0-cc33381793eb"}]},
+    "communicationName": "file://./../../../../../../libs/foundry/records/communicationname/missioncommunications/rbm/rbm_mission1_findctyperock.json",
+    "characterEntityClass": "file://./../../../../../../libs/foundry/records/actor/actors/npc_archetypes/female/human/missiongivers/npc_archetypes-female-human-missiongivers-reccobattaglia-mc.json",
+    "fakeCommsAudioEntityClass": null,
+    "stage": "file://./../../../../../../libs/foundry/records/commsnotificationstages/cns_template.json"}}

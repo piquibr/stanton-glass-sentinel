@@ -1,0 +1,28 @@
+{
+  "_RecordName_": "SDCLogoutBehaviourDef.LogoutGlobalParams",
+  "_RecordId_": "00bd5235-56c2-4d62-b767-5bcdee894aad",
+  "_RecordTag_": "CGP2",
+  "_RecordValue_": {
+    "_Type_": "SDCLogoutBehaviourDef",
+    "itemRules": [
+      {
+        "_Type_": "SDCLogoutRuleEntry",
+        "entitySelector": {
+          "_Type_": "SDCLogoutEntitySelector_ClassList",
+          "entityClasses": [
+            "file://./../../../../libs/foundry/records/entities/scitem/carryables/2h/carryable_2h_fl_rdt_vlk_egg.json"]},
+        "ruleDescription": {
+          "_Type_": "SDCLogoutRuleDescription_Location",
+          "positiveLocationSelector": {
+            "_Type_": "SDCLogoutRuleDescription_LocationSelector",
+            "starmapRecords": [],
+            "starmapTypes": []},
+          "negativeLocationSelector": {
+            "_Type_": "SDCLogoutRuleDescription_LocationSelector",
+            "starmapRecords": [],
+            "starmapTypes": [
+              {
+                "_RecordPath_": "file://./../../../../libs/foundry/records/starmap/starmapobjecttypes.json",
+                "_RecordName_": "StarMapObjectType.d68b137c-28c4-4c14-8a29-19e83a586b6d",
+                "_RecordId_": "d68b137c-28c4-4c14-8a29-19e83a586b6d"}]}},
+        "action": "Drop"}]}}

@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Amenity_FreightElevator",
+  "_RecordId_": "8621c861-1e27-4b34-ad7a-d92517789b7f",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.93f8b144-5146-467d-bd4f-97480749e964",
+          "_RecordId_": "93f8b144-5146-467d-bd4f-97480749e964"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": null}}

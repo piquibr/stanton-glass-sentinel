@@ -1,0 +1,52 @@
+{
+  "_RecordName_": "HarvestableSetup.V3HarvestableSetup_Salvageable_Large_2H",
+  "_RecordId_": "db124e78-87bc-4b3a-aeff-d678b1ddfef3",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "HarvestableSetup",
+    "harvestBehaviour": {
+      "_Type_": "HarvestBehaviourParams",
+      "harvestConditions": [
+        {
+          "_Type_": "HarvestConditionMovement",
+          "distance": 75.0},
+        {
+          "_Type_": "HarvestConditionHealth",
+          "healthRatio": 0.95},
+        {
+          "_Type_": "HarvestConditionDamageMap",
+          "damageRatio": 0.05}],
+      "despawnTimer": {
+        "_Type_": "HarvestDespawnTimerParams",
+        "useDespawnBehaviour": true,
+        "despawnTimeSeconds": 600,
+        "additionalWaitForNearbyPlayersSeconds": 300}},
+    "transformParams": {
+      "_Type_": "HarvestableTransformParams",
+      "localRotationOffset": {
+        "_Type_": "Vec3",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0},
+      "minScale": 1.0,
+      "maxScale": 1.0,
+      "terrainNormalAlignment": 1.0,
+      "rotationRange": {
+        "_Type_": "Vec3",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0},
+      "positionOffset": {
+        "_Type_": "Vec3",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0},
+      "minZOffset": 0.0,
+      "maxZOffset": 0.0,
+      "minSlope": 0.0,
+      "maxSlope": 90.0,
+      "minElevation": -10000.0,
+      "maxElevation": 10000.0},
+    "subConfigBase": null,
+    "respawnInSlotTime": 7200.0,
+    "specialHarvestableString": ""}}
