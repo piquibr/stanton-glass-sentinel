@@ -1,0 +1,11 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Criminal_Captain_FirstLegion",
+  "_RecordId_": "40b69627-d1ca-44c8-a2b9-bab6224e707d",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_captain_firstlegion.json"}]}}

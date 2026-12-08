@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LoadoutKit.MISC_Prospector_Nebula_IAE_2952_Black",
+  "_RecordId_": "35e55056-57a3-414c-b636-c4bc320737a6",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LoadoutKit",
+    "name": "@item_NameProspector_Paint_IAE_2952_Black",
+    "description": "@item_DescProspector_Paint_IAE_2952_Black",
+    "loadout": {
+      "_Type_": "SItemPortLoadoutManualParams",
+      "WearRange": null,
+      "DirtRange": null,
+      "SkipInventoryItemsOnMissionEntities": false,
+      "InventoryItems": [],
+      "entries": [
+        {
+          "_Type_": "SItemPortLoadoutEntryParams",
+          "itemPortName": "hardpoint_paint",
+          "entityClassName": "",
+          "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/paints/paint_prospector_iae_2952_black.json",
+          "inventoryContainer": null,
+          "loadout": null}]}}}

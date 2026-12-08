@@ -1,0 +1,13 @@
+{
+  "_RecordName_": "BlueprintPoolRecord.BP_REWARD_behr_rifle_ballistic_01_mr01",
+  "_RecordId_": "4041a259-f8c7-45a0-85ec-b184d73ac163",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "BlueprintPoolRecord",
+    "blueprintPoolDisplayName": "@LOC_UNINITIALIZED",
+    "useFirstElementAsDisplayName": false,
+    "blueprintRewards": [
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/rifle/bp_craft_behr_rifle_ballistic_01_mr01.json"}]}}

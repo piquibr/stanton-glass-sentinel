@@ -1,0 +1,24 @@
+{
+  "_RecordName_": "Character.LUCAS",
+  "_RecordId_": "fe93ef4e-fbe0-4634-b53d-2cc1ce24d0e5",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "Character",
+    "characterPersonalData": {
+      "_Type_": "CharacterPersonalData",
+      "title": "@Human_Crew_Titles_31",
+      "firstName": "@Name_PeoplesAllilance_AmirLucas_First_Name",
+      "nickName": "@LOC_UNINITIALIZED",
+      "lastName": "@Name_PeoplesAllilance_AmirLucas_Last_Name",
+      "randomNameParams": null,
+      "affiliation": "@JurisdictionJournals_PeoplesAlliance_SubHeading",
+      "details": "@LOC_UNINITIALIZED"},
+    "audioSwitchStateName": "",
+    "animationRemapAlias": "",
+    "characterMannequinTag": "LUCAS",
+    "styleMannequinTag": "",
+    "combatStyle": "NotSet",
+    "gender": "NotSet",
+    "characterSpeedOverrides": [],
+    "nicknameChance": 0.0,
+    "name": ""}}

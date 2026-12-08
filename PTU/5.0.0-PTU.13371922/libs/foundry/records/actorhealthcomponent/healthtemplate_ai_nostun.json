@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "HealthTemplate.HealthTemplate_AI_NoStun",
+  "_RecordId_": "76452567-59e2-4460-a027-ca2c281b6eb1",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "HealthTemplate",
+    "bodyMapping": "file://./../../../../libs/foundry/records/actorhealthcomponent/bodymapping/male_v7.json",
+    "healthConfig": "file://./../../../../libs/foundry/records/actorhealthcomponent/healthconfig/healthconfig_ai_nostun.json"}}

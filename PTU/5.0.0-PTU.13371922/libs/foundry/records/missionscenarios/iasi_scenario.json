@@ -1,0 +1,18 @@
+{
+  "_RecordName_": "MissionScenario.Iasi_Scenario",
+  "_RecordId_": "291fcca7-5a15-4c22-8d98-d16a2e76b9e5",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "MissionScenario",
+    "name": "VisitingIasi_Scenario",
+    "description": "",
+    "variables": [],
+    "cycles": [],
+    "schedule": {
+      "_Type_": "MissionScenarioSchedule",
+      "enabled": false,
+      "start_constraint": null,
+      "end_constraint": null,
+      "recurrence": null},
+    "auto_create": true,
+    "track_progress": true}}

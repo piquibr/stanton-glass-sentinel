@@ -1,0 +1,13 @@
+{
+  "_RecordName_": "BlueprintPoolRecord.BP_MISSIONREWARD_NYX_Missionboard_06",
+  "_RecordId_": "ed6149eb-a5b7-4cc8-b257-90dfb8b6f9d0",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "BlueprintPoolRecord",
+    "blueprintPoolDisplayName": "@LOC_UNINITIALIZED",
+    "useFirstElementAsDisplayName": false,
+    "blueprintRewards": [
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/rifle/bp_craft_behr_rifle_ballistic_01.json"}]}}

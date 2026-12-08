@@ -1,0 +1,106 @@
+{
+  "_RecordName_": "LootThemeRecord.Theme_Faction_FirstLegion",
+  "_RecordId_": "408eff04-283e-45fe-8ec1-18a15a6f434f",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "LootThemeRecord",
+    "theme": {
+      "_Type_": "LootTheme_Manual",
+      "tags": {
+        "_Type_": "TagList",
+        "tags": [
+          {
+            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.0eae5b56-574a-489a-99a2-4964a2287733",
+            "_RecordId_": "0eae5b56-574a-489a-99a2-4964a2287733"}]},
+      "poolFilters": {
+        "_Type_": "PoolFilter_Sequence",
+        "filters": [
+          {
+            "_Type_": "PoolFilterInstance",
+            "name": "No factions except specified faction",
+            "mode": "Cumulative",
+            "filter": {
+              "_Type_": "PoolFilter_Sequence",
+              "filters": [
+                {
+                  "_Type_": "PoolFilterInstance",
+                  "name": "No Faction",
+                  "mode": "Cumulative",
+                  "filter": {
+                    "_Type_": "PoolFilter_Tags",
+                    "tagFilter": {
+                      "_Type_": "TagsDNFTerm",
+                      "positiveTags": [],
+                      "negativeTags": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                          "_RecordName_": "Tag.b76e5e37-58b1-4fd9-b5ce-f3a8ed11bf62",
+                          "_RecordId_": "b76e5e37-58b1-4fd9-b5ce-f3a8ed11bf62"},
+                        {
+                          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                          "_RecordName_": "Tag.9651ca6b-8778-4fd4-90c0-fd5320a459f8",
+                          "_RecordId_": "9651ca6b-8778-4fd4-90c0-fd5320a459f8"}]}}},
+                {
+                  "_Type_": "PoolFilterInstance",
+                  "name": "Specified faction",
+                  "mode": "Additive",
+                  "filter": {
+                    "_Type_": "PoolFilter_Tags",
+                    "tagFilter": {
+                      "_Type_": "TagsDNFTerm",
+                      "positiveTags": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                          "_RecordName_": "Tag.582d13e0-bb45-4e32-bc84-1ef46d181c87",
+                          "_RecordId_": "582d13e0-bb45-4e32-bc84-1ef46d181c87"}],
+                      "negativeTags": []}}}]}}]},
+      "secondaryChoices": [
+        {
+          "_Type_": "LootV3SecondaryChoicesLayer",
+          "name": "Specified faction",
+          "choices": [
+            {
+              "_Type_": "LootV3SecondaryChoiceEntry",
+              "name": "Faction",
+              "weight": 0.25,
+              "selector": {
+                "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+                "tags": {
+                  "_Type_": "TagsDNFTerm",
+                  "positiveTags": [
+                    {
+                      "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.582d13e0-bb45-4e32-bc84-1ef46d181c87",
+                      "_RecordId_": "582d13e0-bb45-4e32-bc84-1ef46d181c87"}],
+                  "negativeTags": []}},
+              "subThemeModifier": {
+                "_Type_": "LootSubThemeModifier_Ignore",
+                "themesToIgnore": {
+                  "_Type_": "LootThemeSelector_Tags",
+                  "tags": {
+                    "_Type_": "TagsDNF",
+                    "terms": [
+                      {
+                        "_Type_": "TagsDNFTerm",
+                        "positiveTags": [
+                          {
+                            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                            "_RecordName_": "Tag.ec5b3b9c-7d33-47ef-90a3-fc1ade5d3fef",
+                            "_RecordId_": "ec5b3b9c-7d33-47ef-90a3-fc1ade5d3fef"}],
+                        "negativeTags": []}]}}}},
+            {
+              "_Type_": "LootV3SecondaryChoiceEntry",
+              "name": "Not Specified faction",
+              "weight": 1.0,
+              "selector": {
+                "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+                "tags": {
+                  "_Type_": "TagsDNFTerm",
+                  "positiveTags": [],
+                  "negativeTags": [
+                    {
+                      "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.582d13e0-bb45-4e32-bc84-1ef46d181c87",
+                      "_RecordId_": "582d13e0-bb45-4e32-bc84-1ef46d181c87"}]}},
+              "subThemeModifier": null}]}]}}}

@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "InteriorMapSectionDefinition.Liberator_Deck_2",
+  "_RecordId_": "d605d1a8-9580-4bde-8ae6-06d3e214670b",
+  "_RecordTag_": "Ship",
+  "_RecordValue_": {
+    "_Type_": "InteriorMapSectionDefinition",
+    "name": "@vehicle_deck_02",
+    "restrictViewBounds": false}}

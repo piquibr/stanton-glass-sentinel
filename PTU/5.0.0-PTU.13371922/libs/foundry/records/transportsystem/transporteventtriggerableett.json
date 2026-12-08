@@ -1,0 +1,42 @@
+{
+  "_RecordName_": "EntityClassDefinition.TransportEventTriggerableETT",
+  "_RecordId_": "d7ff5cff-32bb-41df-a3ac-397900990877",
+  "_RecordTag_": "CGP5",
+  "_RecordValue_": {
+    "_Type_": "EntityClassDefinition",
+    "Category": "Default",
+    "Icon": "Default.bmp",
+    "Invisible": false,
+    "BBoxSelection": false,
+    "defaultEditorColor": {
+      "_Type_": "RGB",
+      "r": 1.0,
+      "g": 1.0,
+      "b": 0.0},
+    "entityDensityClass": null,
+    "tags": [],
+    "StaticEntityClassData": [],
+    "Components": [
+      {
+        "_Type_": "SEntityInteractableParams",
+        "Interactable": {
+          "_Type_": "SInteractableParams",
+          "SharedInteractions": [],
+          "InteractionPoints": [],
+          "interactionTasks": [],
+          "actionHandlerTasks": [],
+          "itemActionTasks": [],
+          "menuTitle": null}},
+      {
+        "_Type_": "SInteractionLinkParams",
+        "vehicleItemPortInteractionLinks": [],
+        "linkPlugs": []},
+      {
+        "_Type_": "SEntityTraversingTreeParams",
+        "TraversingNodes": [],
+        "TraversingTargets": []},
+      {
+        "_Type_": "TransportEventListenerParams"},
+      {
+        "_Type_": "TransportEventInteractionTriggerParams",
+        "interactionLinks": []}]}}

@@ -1,0 +1,75 @@
+{
+  "_RecordName_": "MissionLocationClasses.MissionLocationClasses",
+  "_RecordId_": "56cc3c04-86c2-499b-967e-8e4825bfc7f1",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "MissionLocationClasses",
+    "locationClasses": [
+      {
+        "_RecordId_": "cc87ece1-7a5a-45cb-a651-9ed40d0cfa93",
+        "_RecordName_": "MissionLocationClass.JumpPointStation",
+        "_Type_": "MissionLocationClass",
+        "scopesVisibleTo": [
+          "Universe",
+          "SolarSystem"]},
+      {
+        "_RecordId_": "f72ffeed-c359-4cb3-bbfc-581974d94e97",
+        "_RecordName_": "MissionLocationClass.SpaceLocation",
+        "_Type_": "MissionLocationClass",
+        "scopesVisibleTo": [
+          "SolarSystem",
+          "PlanetarySystem",
+          "PlanetaryBody"]},
+      {
+        "_RecordId_": "7a88021a-e211-41d1-926e-c805a9e80444",
+        "_RecordName_": "MissionLocationClass.LagrangeStation",
+        "_Type_": "MissionLocationClass",
+        "scopesVisibleTo": [
+          "SolarSystem"]},
+      {
+        "_RecordId_": "9ba9ee3b-f61a-4dfd-a719-ec37c5c485f8",
+        "_RecordName_": "MissionLocationClass.PlanetaryBody",
+        "_Type_": "MissionLocationClass",
+        "scopesVisibleTo": [
+          "PlanetarySystem",
+          "PlanetaryBody"]},
+      {
+        "_RecordId_": "cff0d9c4-c7ce-4ddf-8b7a-8fe5c17fd96e",
+        "_RecordName_": "MissionLocationClass.LEOStation",
+        "_Type_": "MissionLocationClass",
+        "scopesVisibleTo": [
+          "SolarSystem",
+          "PlanetarySystem",
+          "PlanetaryBody"]},
+      {
+        "_RecordId_": "d89c1131-d2c2-41d1-94fd-d4d6e1cfdf7c",
+        "_RecordName_": "MissionLocationClass.SectorHub",
+        "_Type_": "MissionLocationClass",
+        "scopesVisibleTo": [
+          "PlanetaryBody",
+          "Sector"]},
+      {
+        "_RecordId_": "708ad5e7-8ae1-432b-8407-61c0f22a3e4b",
+        "_RecordName_": "MissionLocationClass.ClusterHub",
+        "_Type_": "MissionLocationClass",
+        "scopesVisibleTo": [
+          "SolarSystem",
+          "PlanetarySystem",
+          "PlanetaryBody",
+          "Sector",
+          "Cluster"]},
+      {
+        "_RecordId_": "171c3082-85de-446e-85cf-67f39053dfb3",
+        "_RecordName_": "MissionLocationClass.Location",
+        "_Type_": "MissionLocationClass",
+        "scopesVisibleTo": [
+          "PlanetaryBody",
+          "Sector",
+          "Cluster",
+          "Location"]},
+      {
+        "_RecordId_": "f1da40fb-1ce9-4f9c-913f-1d5ed767525e",
+        "_RecordName_": "MissionLocationClass.Tile",
+        "_Type_": "MissionLocationClass",
+        "scopesVisibleTo": [
+          "Location"]}]}}

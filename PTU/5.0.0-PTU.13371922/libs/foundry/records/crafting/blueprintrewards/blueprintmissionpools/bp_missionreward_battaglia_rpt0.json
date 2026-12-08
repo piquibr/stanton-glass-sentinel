@@ -1,0 +1,25 @@
+{
+  "_RecordName_": "BlueprintPoolRecord.BP_MISSIONREWARD_Battaglia_RPT0",
+  "_RecordId_": "97fcac79-c90b-4d19-9dc9-98b5b72adf8c",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "BlueprintPoolRecord",
+    "blueprintPoolDisplayName": "@LOC_UNINITIALIZED",
+    "useFirstElementAsDisplayName": false,
+    "blueprintRewards": [
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/mininglaser/bp_craft_mining_laser_shin_hofstede_s0.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/mininglaser/bp_craft_mining_laser_shin_klein_s0.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/refuelling/nozzle/bp_craft_nozzle_fuelgiver_grin_nozzlesecure.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/refuelling/nozzle/bp_craft_nozzle_fuelgiver_misc_nozzlestandard.json"}]}}

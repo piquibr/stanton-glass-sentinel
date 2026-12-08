@@ -1,0 +1,129 @@
+{
+  "_RecordName_": "LootArchetypeV3Record.V3LootArchetype_CryptoKeys",
+  "_RecordId_": "e73e0576-e144-444c-9d7a-ed168d5277f7",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "LootArchetypeV3Record",
+    "lootArchetype": {
+      "_Type_": "LootArchetypeV3",
+      "entries": [
+        {
+          "_Type_": "LootArchetypeV3Entry",
+          "name": "XSmall stack",
+          "weight": 28.0,
+          "selector": {
+            "_Type_": "LootArchetypeV3Selector_Tags",
+            "tags": {
+              "_Type_": "TagsDNFTerm",
+              "positiveTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.e40f5930-e039-4ccc-87d2-b21444eb49d3",
+                  "_RecordId_": "e40f5930-e039-4ccc-87d2-b21444eb49d3"}],
+              "negativeTags": []}},
+          "optionalData": []},
+        {
+          "_Type_": "LootArchetypeV3Entry",
+          "name": "Small stack",
+          "weight": 14.0,
+          "selector": {
+            "_Type_": "LootArchetypeV3Selector_Tags",
+            "tags": {
+              "_Type_": "TagsDNFTerm",
+              "positiveTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.e40f5930-e039-4ccc-87d2-b21444eb49d3",
+                  "_RecordId_": "e40f5930-e039-4ccc-87d2-b21444eb49d3"}],
+              "negativeTags": []}},
+          "optionalData": [
+            {
+              "_Type_": "ArchetypeOptionalDataV3_StackSize",
+              "stackSize": {
+                "_Type_": "QuantityRange_Linear",
+                "min": 4,
+                "max": 6}}]},
+        {
+          "_Type_": "LootArchetypeV3Entry",
+          "name": "Medium stack",
+          "weight": 3.0,
+          "selector": {
+            "_Type_": "LootArchetypeV3Selector_Tags",
+            "tags": {
+              "_Type_": "TagsDNFTerm",
+              "positiveTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.e40f5930-e039-4ccc-87d2-b21444eb49d3",
+                  "_RecordId_": "e40f5930-e039-4ccc-87d2-b21444eb49d3"}],
+              "negativeTags": []}},
+          "optionalData": [
+            {
+              "_Type_": "ArchetypeOptionalDataV3_StackSize",
+              "stackSize": {
+                "_Type_": "QuantityRange_Linear",
+                "min": 7,
+                "max": 11}}]},
+        {
+          "_Type_": "LootArchetypeV3Entry",
+          "name": "Large stack",
+          "weight": 1.0,
+          "selector": {
+            "_Type_": "LootArchetypeV3Selector_Tags",
+            "tags": {
+              "_Type_": "TagsDNFTerm",
+              "positiveTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.e40f5930-e039-4ccc-87d2-b21444eb49d3",
+                  "_RecordId_": "e40f5930-e039-4ccc-87d2-b21444eb49d3"}],
+              "negativeTags": []}},
+          "optionalData": [
+            {
+              "_Type_": "ArchetypeOptionalDataV3_StackSize",
+              "stackSize": {
+                "_Type_": "QuantityRange_Linear",
+                "min": 17,
+                "max": 23}}]},
+        {
+          "_Type_": "LootArchetypeV3Entry",
+          "name": "XLarge stack",
+          "weight": 0.2,
+          "selector": {
+            "_Type_": "LootArchetypeV3Selector_Tags",
+            "tags": {
+              "_Type_": "TagsDNFTerm",
+              "positiveTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.e40f5930-e039-4ccc-87d2-b21444eb49d3",
+                  "_RecordId_": "e40f5930-e039-4ccc-87d2-b21444eb49d3"}],
+              "negativeTags": []}},
+          "optionalData": [
+            {
+              "_Type_": "ArchetypeOptionalDataV3_StackSize",
+              "stackSize": {
+                "_Type_": "QuantityRange_Linear",
+                "min": 45,
+                "max": 55}}]},
+        {
+          "_Type_": "LootArchetypeV3Entry",
+          "name": "XXLarge stack",
+          "weight": 0.1,
+          "selector": {
+            "_Type_": "LootArchetypeV3Selector_Tags",
+            "tags": {
+              "_Type_": "TagsDNFTerm",
+              "positiveTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.e40f5930-e039-4ccc-87d2-b21444eb49d3",
+                  "_RecordId_": "e40f5930-e039-4ccc-87d2-b21444eb49d3"}],
+              "negativeTags": []}},
+          "optionalData": [
+            {
+              "_Type_": "ArchetypeOptionalDataV3_StackSize",
+              "stackSize": {
+                "_Type_": "QuantityRange_Linear",
+                "min": 100,
+                "max": 100}}]}]}}}

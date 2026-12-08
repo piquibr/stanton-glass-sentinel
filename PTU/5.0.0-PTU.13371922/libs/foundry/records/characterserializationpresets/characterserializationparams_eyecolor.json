@@ -1,0 +1,27 @@
+{
+  "_RecordName_": "CharacterSerializationSettingsPreset.CharacterSerializationParams_EyeColor",
+  "_RecordId_": "9f040cdf-eb59-4a29-9f37-e32cdcd7248f",
+  "_RecordTag_": "Character",
+  "_RecordValue_": {
+    "_Type_": "CharacterSerializationSettingsPreset",
+    "modelTag": false,
+    "voiceTag": false,
+    "dna": false,
+    "loadout": false,
+    "customizationLoadoutOnly": false,
+    "fullLoadout": false,
+    "specifyLoadoutPorts": false,
+    "materials": true,
+    "fullMaterials": false,
+    "decals": false,
+    "materialSettings": [
+      {
+        "_Type_": "SCharacterSerializationMaterialsSettingsPreset",
+        "attachmentName": "eyes_itemport_skinitemport",
+        "shaderParamsToExport": [
+          "IrisColor"],
+        "textureSlotsToExport": [],
+        "includeMaterialGUID": true,
+        "subMaterials": [
+          0]}],
+    "loadoutPorts": []}}

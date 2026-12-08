@@ -1,0 +1,50 @@
+{
+  "_RecordName_": "CharacterSerializationSettingsPreset.CharacterSerializationParams_Tattoos_HeadOnly",
+  "_RecordId_": "6b97328e-c1a5-4a50-aa5d-3f9fe937cd9c",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CharacterSerializationSettingsPreset",
+    "modelTag": false,
+    "voiceTag": false,
+    "dna": false,
+    "loadout": false,
+    "customizationLoadoutOnly": false,
+    "fullLoadout": false,
+    "specifyLoadoutPorts": false,
+    "materials": true,
+    "fullMaterials": false,
+    "decals": false,
+    "materialSettings": [
+      {
+        "_Type_": "SCharacterSerializationMaterialsSettingsPreset",
+        "attachmentName": "head_itemport_skinitemport",
+        "shaderParamsToExport": [
+          "TattooAge",
+          "TattooHueRotation",
+          "TattooNumTilesU",
+          "TattooNumTilesV",
+          "TattooOffsetU",
+          "TattooOffsetV"],
+        "textureSlotsToExport": [
+          {
+            "_Type_": "SCharacterSerializationTexture",
+            "debugName": "Tattoo",
+            "slot": 9}],
+        "includeMaterialGUID": false,
+        "subMaterials": [
+          0]},
+      {
+        "_Type_": "SCharacterSerializationMaterialsSettingsPreset",
+        "attachmentName": "body_itemport_skinitemport",
+        "shaderParamsToExport": [
+          "TattooAge",
+          "TattooHueRotation"],
+        "textureSlotsToExport": [
+          {
+            "_Type_": "SCharacterSerializationTexture",
+            "debugName": "Tattoo",
+            "slot": 9}],
+        "includeMaterialGUID": false,
+        "subMaterials": [
+          0]}],
+    "loadoutPorts": []}}

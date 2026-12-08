@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "LocationResourceSlot.AttackLocation",
+  "_RecordId_": "f835bb5d-4403-4117-8f40-0ced4f5c1a9c",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationResourceSlot",
+    "autoConsumeIfPlayerAtLocation": true,
+    "numberOfResourceSlotsPerEntity": 1}}

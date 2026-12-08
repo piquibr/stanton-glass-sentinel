@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "SOCInstanceRulesConfig.Battaglia_IRC",
+  "_RecordId_": "0363720a-d580-460b-9294-42ceed5170bd",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "SOCInstanceRulesConfig",
+    "locNameId": "@mg_battaglia_location_sign",
+    "cleanupStrategy": "Bury",
+    "instanceLocationType": "DungeonClosed",
+    "creationCooldown": 3.0,
+    "joinCooldown": 3.0,
+    "lifeTime": 300.0,
+    "maxCapacity": 1,
+    "ignoreCooldowns": false,
+    "ignoreCreationLimits": false,
+    "requiredPartySize": 0}}

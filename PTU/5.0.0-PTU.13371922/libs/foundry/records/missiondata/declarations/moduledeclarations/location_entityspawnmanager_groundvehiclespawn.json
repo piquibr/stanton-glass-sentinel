@@ -1,0 +1,67 @@
+{
+  "_RecordName_": "ModuleDeclaration.Location_EntitySpawnManager_GroundVehicleSpawn",
+  "_RecordId_": "b0ea6b75-3c01-4587-b0dd-e04e5edbda09",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "ModuleDeclaration",
+    "module": "Libs/Subsumption/Missions/PU/Modules/EntitySpawnManager.xml",
+    "moduleType": {
+      "_Type_": "ModuleDeclarationType_Location",
+      "isPersistent": false},
+    "locationEntities": [],
+    "properties": [
+      {
+        "_Type_": "MissionProperty",
+        "missionVariableName": "PreCareTags_BP",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": [
+              null]},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Type_": "MissionProperty",
+        "missionVariableName": "EntitiesToSpawn_BP",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_EntitySpawnDescriptions",
+          "spawnDescriptions": [
+            {
+              "_Type_": "SpawnDescription_EntityGroup",
+              "Name": "Name",
+              "entities": [
+                {
+                  "_Type_": "SpawnDescription_EntityOptions",
+                  "options": [
+                    {
+                      "_Type_": "SpawnDescription_Entity",
+                      "tags": {
+                        "_Type_": "TagList",
+                        "tags": [
+                          {
+                            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                            "_RecordName_": "Tag.f2032b7d-a766-4102-836a-804352dc7eb9",
+                            "_RecordId_": "f2032b7d-a766-4102-836a-804352dc7eb9"},
+                          {
+                            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                            "_RecordName_": "Tag.7131f390-96b2-4ea3-8a7a-78c7a3a12528",
+                            "_RecordId_": "7131f390-96b2-4ea3-8a7a-78c7a3a12528"}]},
+                      "negativeTags": {
+                        "_Type_": "TagList",
+                        "tags": []},
+                      "markupTags": {
+                        "_Type_": "TagList",
+                        "tags": []},
+                      "entityTags": {
+                        "_Type_": "TagList",
+                        "tags": []},
+                      "amount": 1,
+                      "weight": 1.0}]}]}]}}],
+    "spawnedEntities": [],
+    "declaredObjectives": [],
+    "declaredVariables": []}}

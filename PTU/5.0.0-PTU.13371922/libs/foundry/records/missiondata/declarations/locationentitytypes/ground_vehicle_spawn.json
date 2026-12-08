@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Ground_Vehicle_Spawn",
+  "_RecordId_": "6a15ead9-a8aa-435f-a0e6-b65c647b7c4b",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.4cd77e43-0ea5-4189-8090-bb776d20cacd",
+          "_RecordId_": "4cd77e43-0ea5-4189-8090-bb776d20cacd"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/spawnvehicle.json"}}

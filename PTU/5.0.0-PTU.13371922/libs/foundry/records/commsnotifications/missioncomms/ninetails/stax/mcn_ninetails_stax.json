@@ -1,0 +1,21 @@
+{
+  "_RecordName_": "CommsNotification.MCN_NineTails_Stax",
+  "_RecordId_": "8a0abfd2-5409-4492-bdde-ea02ea514b0c",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.743dbe70-30f5-4e67-b989-06ae6beac608",
+          "_RecordId_": "743dbe70-30f5-4e67-b989-06ae6beac608"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.1b58cc60-11e3-467b-bba8-faf308c8a659",
+          "_RecordId_": "1b58cc60-11e3-467b-bba8-faf308c8a659"}]},
+    "communicationName": "file://./../../../../../../../libs/foundry/records/communicationname/missioncommunications/soo/soo_stax_appears.json",
+    "characterEntityClass": null,
+    "fakeCommsAudioEntityClass": "file://./../../../../../../../libs/foundry/records/entities/audio/fakecommsaudioentity_ninetails_artkelvin.json",
+    "stage": null}}

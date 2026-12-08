@@ -1,0 +1,89 @@
+{
+  "_RecordName_": "SLoadoutAssortment.V2_Grenadier_HT_MW_HC",
+  "_RecordId_": "6844332b-e6d6-45dc-aafd-fb26086109df",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "SLoadoutAssortment",
+    "Requirement": null,
+    "GroupedLoadouts": [
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "PrimaryWeapon",
+        "Requirement": null,
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutManualParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "entries": [
+              {
+                "_Type_": "SItemPortLoadoutEntryParams",
+                "itemPortName": "Body_ItemPort",
+                "entityClassName": "",
+                "entityClassReference": null,
+                "inventoryContainer": null,
+                "loadout": {
+                  "_Type_": "SItemPortLoadoutManualParams",
+                  "WearRange": null,
+                  "DirtRange": null,
+                  "SkipInventoryItemsOnMissionEntities": false,
+                  "InventoryItems": [],
+                  "entries": [
+                    {
+                      "_Type_": "SItemPortLoadoutEntryParams",
+                      "itemPortName": "Armor_Undersuit",
+                      "entityClassName": "",
+                      "entityClassReference": null,
+                      "inventoryContainer": null,
+                      "loadout": {
+                        "_Type_": "SItemPortLoadoutManualParams",
+                        "WearRange": null,
+                        "DirtRange": null,
+                        "SkipInventoryItemsOnMissionEntities": false,
+                        "InventoryItems": [],
+                        "entries": [
+                          {
+                            "_Type_": "SItemPortLoadoutEntryParams",
+                            "itemPortName": "Armor_Torso",
+                            "entityClassName": "",
+                            "entityClassReference": null,
+                            "inventoryContainer": null,
+                            "loadout": {
+                              "_Type_": "SItemPortLoadoutManualParams",
+                              "WearRange": null,
+                              "DirtRange": null,
+                              "SkipInventoryItemsOnMissionEntities": false,
+                              "InventoryItems": [
+                                {
+                                  "_Type_": "SLoadoutInventoryItem",
+                                  "entityClassName": "",
+                                  "entityClassReference": "file://./../../../../../../libs/foundry/records/entities/scitem/weapons/magazines/behr_glauncher_ballistic_01_mag.json",
+                                  "amount": 2}],
+                              "entries": [
+                                {
+                                  "_Type_": "SItemPortLoadoutEntryParams",
+                                  "itemPortName": "wep_stocked_3",
+                                  "entityClassName": "",
+                                  "entityClassReference": "file://./../../../../../../libs/foundry/records/entities/scitem/weapons/fps_weapons/behr_glauncher_ballistic_01.json",
+                                  "inventoryContainer": null,
+                                  "loadout": null},
+                                {
+                                  "_Type_": "SItemPortLoadoutEntryParams",
+                                  "itemPortName": "backpack",
+                                  "entityClassName": "",
+                                  "entityClassReference": null,
+                                  "inventoryContainer": null,
+                                  "loadout": {
+                                    "_Type_": "SItemPortLoadoutManualParams",
+                                    "WearRange": null,
+                                    "DirtRange": null,
+                                    "SkipInventoryItemsOnMissionEntities": false,
+                                    "InventoryItems": [
+                                      {
+                                        "_Type_": "SLoadoutInventoryItem",
+                                        "entityClassName": "",
+                                        "entityClassReference": "file://./../../../../../../libs/foundry/records/entities/scitem/weapons/magazines/behr_glauncher_ballistic_01_mag.json",
+                                        "amount": 2}],
+                                    "entries": []}}]}}]}}]}}]}]}]}}
