@@ -1,0 +1,21 @@
+{
+  "_RecordName_": "CommsNotification.MCN_NineTails_Remy",
+  "_RecordId_": "39050645-b3b3-4ef2-b1fc-4f9e8bd72fcc",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.743dbe70-30f5-4e67-b989-06ae6beac608",
+          "_RecordId_": "743dbe70-30f5-4e67-b989-06ae6beac608"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.8bcb235d-65c8-4bf5-b6a2-188469f81bd8",
+          "_RecordId_": "8bcb235d-65c8-4bf5-b6a2-188469f81bd8"}]},
+    "communicationName": "file://./../../../../../../../libs/foundry/records/communicationname/missioncommunications/soo/soo_remy_appears.json",
+    "characterEntityClass": null,
+    "fakeCommsAudioEntityClass": "file://./../../../../../../../libs/foundry/records/entities/audio/fakecommsaudioentity_ninetails_remykettle.json",
+    "stage": null}}

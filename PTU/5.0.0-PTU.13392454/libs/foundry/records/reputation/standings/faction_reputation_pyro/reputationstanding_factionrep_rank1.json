@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "SReputationStandingParams.ReputationStanding_FactionRep_Rank1",
+  "_RecordId_": "fc15a087-8f8f-4cad-bc45-2e6617d7a363",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "SReputationStandingParams",
+    "name": "FactionRep_Allied_Rank1",
+    "description": "desc",
+    "displayName": "@RepScope_Contractor_Rank1",
+    "perkDescription": "@blank_space",
+    "icon": "UI/Textures/Vector/MobiGlas/App_ReputationManager/icon_reputation_generic_Rank1.svg",
+    "missionBoardIcon": "UI/Textures/Starchitect/Boards/Starchitect_FactionRank1.svg",
+    "minReputation": 350,
+    "driftReputation": 0,
+    "driftTimeHours": 0.0,
+    "gated": false}}

@@ -1,0 +1,25 @@
+{
+  "_RecordName_": "CommsNotification.MCN_Moraine_Isaac_RBM",
+  "_RecordId_": "d244c5d1-92df-4ed0-9d30-bd020e036699",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.aace25d4-979a-4b08-b525-bac961e6ee3d",
+          "_RecordId_": "aace25d4-979a-4b08-b525-bac961e6ee3d"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.cc387644-8bb3-43a7-bee5-68a1717c9de0",
+          "_RecordId_": "cc387644-8bb3-43a7-bee5-68a1717c9de0"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.8f3546e5-7c73-4498-9191-ffbd90cc4e1b",
+          "_RecordId_": "8f3546e5-7c73-4498-9191-ffbd90cc4e1b"}]},
+    "communicationName": "file://./../../../../../../libs/foundry/records/communicationname/missioncommunications/basedmissiontriggers/missionaccept.json",
+    "characterEntityClass": "file://./../../../../../../libs/foundry/records/actor/actors/npc_archetypes/male/human/missiongivers/npc_archetypes-male-human-missiongivers-isaackepler.json",
+    "fakeCommsAudioEntityClass": null,
+    "stage": "file://./../../../../../../libs/foundry/records/commsnotificationstages/cns_template.json"}}

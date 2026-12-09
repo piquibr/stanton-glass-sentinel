@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "LocationResourceSlot.PowerableExtractor",
+  "_RecordId_": "45656366-c4ca-4596-861a-cca6c2ec065c",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationResourceSlot",
+    "autoConsumeIfPlayerAtLocation": true,
+    "numberOfResourceSlotsPerEntity": 1}}

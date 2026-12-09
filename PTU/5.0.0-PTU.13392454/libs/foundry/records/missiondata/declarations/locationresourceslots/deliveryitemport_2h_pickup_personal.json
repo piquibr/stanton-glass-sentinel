@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "LocationResourceSlot.DeliveryItemPort_2H_Pickup_Personal",
+  "_RecordId_": "da509bfe-2bb6-4f9a-8db3-1b6c650d2407",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationResourceSlot",
+    "autoConsumeIfPlayerAtLocation": false,
+    "numberOfResourceSlotsPerEntity": 1}}

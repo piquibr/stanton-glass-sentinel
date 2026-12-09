@@ -1,0 +1,20 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Destroyable_Supplies",
+  "_RecordId_": "b3fcb424-f099-4158-841b-badfaae9dcbf",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.dc9f5bf0-bdee-4ec3-a41f-640ca61a7b92",
+          "_RecordId_": "dc9f5bf0-bdee-4ec3-a41f-640ca61a7b92"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.cdbd1a06-1f45-425f-8f33-140c152ecc83",
+          "_RecordId_": "cdbd1a06-1f45-425f-8f33-140c152ecc83"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/destroysupplies.json"}}

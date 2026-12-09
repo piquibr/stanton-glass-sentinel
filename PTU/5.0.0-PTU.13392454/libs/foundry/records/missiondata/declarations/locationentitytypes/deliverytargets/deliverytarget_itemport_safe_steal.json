@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.DeliveryTarget_ItemPort_Safe_Steal",
+  "_RecordId_": "06c7b1ab-f319-4030-aec0-ef2a4a217569",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.d86636f1-2cab-416e-91e9-e3f34a7fa7e6",
+          "_RecordId_": "d86636f1-2cab-416e-91e9-e3f34a7fa7e6"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.f5d773c5-9e69-4aca-8aba-aebb198533e4",
+          "_RecordId_": "f5d773c5-9e69-4aca-8aba-aebb198533e4"}]},
+    "type": {
+      "_Type_": "LocationEntityType_DeliveryTarget",
+      "type": "ItemPort_Entity",
+      "targetDescription": "@location_delivery_target_item_port"},
+    "resourceSlot": "file://./../../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/deliveryitemport_safe_steal.json"}}

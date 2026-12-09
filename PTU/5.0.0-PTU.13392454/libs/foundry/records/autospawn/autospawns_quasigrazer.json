@@ -1,0 +1,10 @@
+{
+  "_RecordName_": "AutoSpawns.AutoSpawns_QuasiGrazer",
+  "_RecordId_": "28385d9b-ee74-4c84-84a2-cf4c844fbf38",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawns",
+    "autoSpawnData": [
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_livestock_quasigrazer.json"}]}}

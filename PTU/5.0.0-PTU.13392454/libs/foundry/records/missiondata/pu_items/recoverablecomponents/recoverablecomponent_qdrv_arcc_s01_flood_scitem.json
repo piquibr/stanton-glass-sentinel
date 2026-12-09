@@ -1,0 +1,19 @@
+{
+  "_RecordName_": "MissionItem.RecoverableComponent_QDRV_ARCC_S01_Flood_SCItem",
+  "_RecordId_": "3f3f5516-3b33-4b12-bd4e-aab744cfd11f",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "MissionItem",
+    "tags": [],
+    "stringVariants": {
+      "_Type_": "MissionStringVariants",
+      "variants": [
+        {
+          "_Type_": "MissionStringVariant",
+          "tag": {
+            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.0130de18-97e2-4d4c-9bb1-3e7ef5fd0490",
+            "_RecordId_": "0130de18-97e2-4d4c-9bb1-3e7ef5fd0490"},
+          "string": "@item_TypeQuantumDrive"}]},
+    "weighting": 1.0,
+    "entityClass": "file://./../../../../../../libs/foundry/records/entities/scitem/ships/quantumdrive/qdrv_arcc_s01_flood_scitem.json"}}

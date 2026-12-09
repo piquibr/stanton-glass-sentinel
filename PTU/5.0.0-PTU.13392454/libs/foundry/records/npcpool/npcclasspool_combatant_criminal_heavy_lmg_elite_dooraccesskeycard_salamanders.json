@@ -1,0 +1,15 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Criminal_Heavy_LMG_Elite_DoorAccessKeycard_Salamanders",
+  "_RecordId_": "0891d087-b029-46d8-a521-bae6a2166b3b",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 50.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_heavy_lmg_elite_dooraccesskeycard_salamanders.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 35.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_heavy_lmg_elite_dooraccesskeycard_salamanders_mediumsec.json"}]}}

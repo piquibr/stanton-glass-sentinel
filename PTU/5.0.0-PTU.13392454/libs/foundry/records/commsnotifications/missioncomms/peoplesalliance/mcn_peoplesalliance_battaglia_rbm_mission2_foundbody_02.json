@@ -1,0 +1,41 @@
+{
+  "_RecordName_": "CommsNotification.MCN_PeoplesAlliance_Battaglia_RBM_Mission2_FoundBody_02",
+  "_RecordId_": "4a419cfc-90a4-47ad-bf49-9220540da073",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.693cad9b-33a2-4cea-bc9e-25c48d1c1116",
+          "_RecordId_": "693cad9b-33a2-4cea-bc9e-25c48d1c1116"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.111d40e6-1c8b-465b-ab5e-059ef8e86f31",
+          "_RecordId_": "111d40e6-1c8b-465b-ab5e-059ef8e86f31"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.8f3546e5-7c73-4498-9191-ffbd90cc4e1b",
+          "_RecordId_": "8f3546e5-7c73-4498-9191-ffbd90cc4e1b"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.2b913e05-33df-40ac-bfe2-4b431bdb408b",
+          "_RecordId_": "2b913e05-33df-40ac-bfe2-4b431bdb408b"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.bf250450-c0a3-49ba-b229-877a61f4d5ad",
+          "_RecordId_": "bf250450-c0a3-49ba-b229-877a61f4d5ad"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.ccdeca91-4752-460f-97d8-a947e16f4d1c",
+          "_RecordId_": "ccdeca91-4752-460f-97d8-a947e16f4d1c"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.047b8ff1-d974-40c7-9899-2cb7360c39ab",
+          "_RecordId_": "047b8ff1-d974-40c7-9899-2cb7360c39ab"}]},
+    "communicationName": "file://./../../../../../../libs/foundry/records/communicationname/missioncommunications/rbm/rbm_mission2_foundbody_02.json",
+    "characterEntityClass": "file://./../../../../../../libs/foundry/records/actor/actors/npc_archetypes/female/human/missiongivers/npc_archetypes-female-human-missiongivers-reccobattaglia-mc.json",
+    "fakeCommsAudioEntityClass": null,
+    "stage": "file://./../../../../../../libs/foundry/records/commsnotificationstages/cns_template.json"}}

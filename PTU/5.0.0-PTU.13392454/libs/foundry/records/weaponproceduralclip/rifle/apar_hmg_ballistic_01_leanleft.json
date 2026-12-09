@@ -1,0 +1,24 @@
+{
+  "_RecordName_": "WeaponProceduralClip.apar_hmg_ballistic_01_LeanLeft",
+  "_RecordId_": "314ee9b5-5c69-4288-9c3e-5ec7c3519a30",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "WeaponProceduralClip",
+    "weaponProceduralClipBase": {
+      "_Type_": "WeaponProceduralClipLean",
+      "blendTime": 0.2,
+      "weaponLean": {
+        "_Type_": "Ang3",
+        "x": 0.0,
+        "y": -20.0,
+        "z": 0.0},
+      "weaponLeanAxisOffset": {
+        "_Type_": "Vec3",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0},
+      "weaponShift": {
+        "_Type_": "Vec3",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0}}}}

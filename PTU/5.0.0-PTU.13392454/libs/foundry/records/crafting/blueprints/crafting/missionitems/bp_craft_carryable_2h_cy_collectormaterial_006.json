@@ -1,0 +1,86 @@
+{
+  "_RecordName_": "CraftingBlueprintRecord.BP_CRAFT_Carryable_2H_CY_CollectorMaterial_006",
+  "_RecordId_": "b4b94507-305b-4884-81dd-e3813b24c5e7",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "CraftingBlueprintRecord",
+    "blueprint": {
+      "_Type_": "CraftingBlueprint",
+      "category": {
+        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/crafting/blueprintcategories/blueprintcategorydatabase.json",
+        "_RecordName_": "BlueprintCategoryRecord.MissionItem",
+        "_RecordId_": "7a141fa2-f4cb-4ae9-83fb-74251f0ca718"},
+      "blueprintName": "@LOC_PLACEHOLDER",
+      "processSpecificData": {
+        "_Type_": "CraftingProcess_Creation",
+        "entityClass": "file://./../../../../../../../libs/foundry/records/entities/scitem/carryables/2h/carryable_2h_cy_collectormaterial_006.json"},
+      "tiers": [
+        {
+          "_Type_": "CraftingBlueprintTier",
+          "recipe": {
+            "_Type_": "CraftingRecipe",
+            "processSpecificData": null,
+            "costs": {
+              "_Type_": "CraftingRecipeCosts",
+              "craftTime": {
+                "_Type_": "TimeValue_Partitioned",
+                "days": 0,
+                "hours": 0,
+                "minutes": 1,
+                "seconds": 10.0},
+              "mandatoryCost": {
+                "_Type_": "CraftingCost_Select",
+                "context": [
+                  {
+                    "_Type_": "CraftingCostContext_ResultCompositionInclusion",
+                    "option": "Include"}],
+                "nameInfo": {
+                  "_Type_": "CraftingNameInfo",
+                  "debugName": "ASPECTS",
+                  "displayName": "@LOC_PLACEHOLDER"},
+                "count": 2,
+                "options": [
+                  {
+                    "_Type_": "CraftingCost_Select",
+                    "context": [],
+                    "nameInfo": {
+                      "_Type_": "CraftingNameInfo",
+                      "debugName": "SUBSTRATE",
+                      "displayName": "@crafting_ui_slotname_substrate"},
+                    "count": 1,
+                    "options": [
+                      {
+                        "_Type_": "CraftingCost_Item",
+                        "context": [],
+                        "entityClass": "file://./../../../../../../../libs/foundry/records/entities/scitem/carryables/1h/harvestable_mineral_1h_carinitepure.json",
+                        "quantity": 1,
+                        "minQuality": 0}]},
+                  {
+                    "_Type_": "CraftingCost_Select",
+                    "context": [],
+                    "nameInfo": {
+                      "_Type_": "CraftingNameInfo",
+                      "debugName": "LATTICE",
+                      "displayName": "@crafting_ui_slotname_lattice"},
+                    "count": 1,
+                    "options": [
+                      {
+                        "_Type_": "CraftingCost_Resource",
+                        "context": [],
+                        "resource": {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/resourcetypedatabase/resourcetypedatabase.json",
+                          "_RecordName_": "ResourceType.Elespo",
+                          "_RecordId_": "ca524406-0e3e-4d5e-baad-8a6c7b42054b"},
+                        "quantity": {
+                          "_Type_": "SStandardCargoUnit",
+                          "standardCargoUnits": 4.0},
+                        "minQuality": 0},
+                      {
+                        "_Type_": "CraftingCost_Item",
+                        "context": [],
+                        "entityClass": "file://./../../../../../../../libs/foundry/records/entities/scitem/carryables/tractorbeamonly/carryable_tbo_creature_trophy_vlkapexfang.json",
+                        "quantity": 4,
+                        "minQuality": 0}]}]},
+              "optionalCosts": []},
+            "results": null},
+          "research": null}]}}}

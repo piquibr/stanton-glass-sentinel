@@ -1,0 +1,23 @@
+{
+  "_RecordName_": "MissionItem.IASI_MissionItem",
+  "_RecordId_": "275acbd8-bc50-4475-ad6a-6e29c1a87f46",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "MissionItem",
+    "tags": [
+      {
+        "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.37ba7ad8-8553-45df-a84b-c49eb6ebb7a6",
+        "_RecordId_": "37ba7ad8-8553-45df-a84b-c49eb6ebb7a6"}],
+    "stringVariants": {
+      "_Type_": "MissionStringVariants",
+      "variants": [
+        {
+          "_Type_": "MissionStringVariant",
+          "tag": {
+            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.0130de18-97e2-4d4c-9bb1-3e7ef5fd0490",
+            "_RecordId_": "0130de18-97e2-4d4c-9bb1-3e7ef5fd0490"},
+          "string": "@iasi_bgoldbox_name"}]},
+    "weighting": 0.3,
+    "entityClass": "file://./../../../../../../libs/foundry/records/entities/scitem/carryables/2h/carryable_2h_fl_missionitem_iasi_box_gold.json"}}

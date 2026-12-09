@@ -1,0 +1,37 @@
+{
+  "_RecordName_": "CommsNotification.MCN_PeoplesAlliance_Battaglia_RBM_Mission2_MoraineBase_DownloadComplete",
+  "_RecordId_": "3198d0db-0bb5-4da2-8300-fae8d53cbb4d",
+  "_RecordTag_": "Content",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.693cad9b-33a2-4cea-bc9e-25c48d1c1116",
+          "_RecordId_": "693cad9b-33a2-4cea-bc9e-25c48d1c1116"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.111d40e6-1c8b-465b-ab5e-059ef8e86f31",
+          "_RecordId_": "111d40e6-1c8b-465b-ab5e-059ef8e86f31"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.8f3546e5-7c73-4498-9191-ffbd90cc4e1b",
+          "_RecordId_": "8f3546e5-7c73-4498-9191-ffbd90cc4e1b"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.2b913e05-33df-40ac-bfe2-4b431bdb408b",
+          "_RecordId_": "2b913e05-33df-40ac-bfe2-4b431bdb408b"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.adcade10-752e-4dbd-86b4-fbbf8861ad7d",
+          "_RecordId_": "adcade10-752e-4dbd-86b4-fbbf8861ad7d"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.32d96d63-6b93-49ce-b926-fd0d58e0ba40",
+          "_RecordId_": "32d96d63-6b93-49ce-b926-fd0d58e0ba40"}]},
+    "communicationName": "file://./../../../../../../libs/foundry/records/communicationname/missioncommunications/rbm/rbm_mission2_morainebase_downloadcomplete.json",
+    "characterEntityClass": "file://./../../../../../../libs/foundry/records/actor/actors/npc_archetypes/female/human/missiongivers/npc_archetypes-female-human-missiongivers-reccobattaglia-mc.json",
+    "fakeCommsAudioEntityClass": null,
+    "stage": "file://./../../../../../../libs/foundry/records/commsnotificationstages/cns_template.json"}}

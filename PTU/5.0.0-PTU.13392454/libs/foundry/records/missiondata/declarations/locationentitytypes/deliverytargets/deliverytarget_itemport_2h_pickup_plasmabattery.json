@@ -1,0 +1,26 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.DeliveryTarget_ItemPort_2H_Pickup_PlasmaBattery",
+  "_RecordId_": "de32eadb-0836-4042-bf87-d4c815ca7c47",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.37ba7ad8-8553-45df-a84b-c49eb6ebb7a6",
+          "_RecordId_": "37ba7ad8-8553-45df-a84b-c49eb6ebb7a6"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.082f46a9-10cc-443f-a9d7-cb15d3aaf143",
+          "_RecordId_": "082f46a9-10cc-443f-a9d7-cb15d3aaf143"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.87c444b4-e545-4c81-92dc-7c45c324ca8c",
+          "_RecordId_": "87c444b4-e545-4c81-92dc-7c45c324ca8c"}]},
+    "type": {
+      "_Type_": "LocationEntityType_DeliveryTarget",
+      "type": "ItemPort_Entity",
+      "targetDescription": "@location_delivery_target_item_port"},
+    "resourceSlot": "file://./../../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/deliveryitemport_2h_pickup_plasmabattery.json"}}

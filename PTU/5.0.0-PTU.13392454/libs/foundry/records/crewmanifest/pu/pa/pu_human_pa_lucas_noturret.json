@@ -1,0 +1,28 @@
+{
+  "_RecordName_": "CrewManifest.PU_Human_PA_Lucas_NoTurret",
+  "_RecordId_": "2d253d81-8f2e-47fc-9d83-a7ab20ebc029",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CrewManifest",
+    "descriptionTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.f36dbe78-d9bb-4f40-814e-cd6b1a106f27",
+          "_RecordId_": "f36dbe78-d9bb-4f40-814e-cd6b1a106f27"}]},
+    "crew": [
+      {
+        "_Type_": "CrewData",
+        "entityClassDefinition": "file://./../../../../../../libs/foundry/records/actor/actors/pu_pilots/human/civilian/pu_pilots-human-pa-pilot_lucas.json",
+        "npcArchetype": null,
+        "outfitTags": [],
+        "tags": [
+          {
+            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.275db83d-5b41-4ebc-bcd7-d325220af86a",
+            "_RecordId_": "275db83d-5b41-4ebc-bcd7-d325220af86a"}],
+        "dnfTags": {
+          "_Type_": "TagsDNF",
+          "terms": []},
+        "archetype": null}]}}

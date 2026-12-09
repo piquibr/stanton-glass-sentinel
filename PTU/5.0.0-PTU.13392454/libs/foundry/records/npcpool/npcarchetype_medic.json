@@ -1,0 +1,67 @@
+{
+  "_RecordName_": "NPCArchetype.NPCArchetype_Medic",
+  "_RecordId_": "8f7031e9-3e7d-4de1-b41f-ed8ce8705338",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCArchetype",
+    "identity": [
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_covalex.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_medic_midwealth_generic.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_foxwell.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_medic_midwealth_generic.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_genericlawful.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_medic_midwealth_generic.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_genericoutlaws.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_medic_lowwealth_generic.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_moraine.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_medic_lowwealth_generic.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_ninetails.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_medic_lowwealth_generic.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_peoplesalliance.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_medic_lowwealth_generic.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_rayari.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_medic_midwealth_generic.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_salamanders.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_medic_lowwealth_generic.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_shatteredblade.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_medic_lowwealth_generic.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_shubin.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_medic_midwealth_generic.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_firstlegion.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_medic_midwealth_generic.json"]}]}}

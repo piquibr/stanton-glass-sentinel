@@ -1,0 +1,23 @@
+{
+  "_RecordName_": "NPCClassPool.TestAutoSpawnClassPool",
+  "_RecordId_": "6e52e024-76b0-46e5-b3ae-d16295a077d9",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/npc_archetype_civilians_female_crusader_orisonbusiness_01.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/npc_archetype_civilians_female_crusader_orisonbusiness_02.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/npc_archetype_civilians_female_crusader_orisonbusiness_03.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/npc_archetype_civilians_female_crusader_orisonbusiness_04.json"}]}}

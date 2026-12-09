@@ -1,0 +1,11 @@
+{
+  "_RecordName_": "CommunicationConfig.MC_NineTails_MendoRen",
+  "_RecordId_": "e52106f6-732f-43a1-997b-cce7ebeaf08a",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommunicationConfig",
+    "name": "MC_NineTails_MendoRen",
+    "communications": [],
+    "subConfigs": [
+      "file://./../../../../../../libs/foundry/records/communicationconfig/communicationformissions/bespokeevents/mc_soo_set.json",
+      null]}}

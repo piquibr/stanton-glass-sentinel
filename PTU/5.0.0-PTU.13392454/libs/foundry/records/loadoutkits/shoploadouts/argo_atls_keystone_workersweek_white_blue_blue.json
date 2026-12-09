@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LoadoutKit.ARGO_ATLS_Keystone_WorkersWeek_White_Blue_Blue",
+  "_RecordId_": "95796074-b16f-4d8d-8a61-7649fc11d527",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LoadoutKit",
+    "name": "@item_NameATLS_Paint_WorkersWeek_White_Blue_Blue",
+    "description": "@item_DescATLS_Paint_WorkersWeek_White_Blue_Blue",
+    "loadout": {
+      "_Type_": "SItemPortLoadoutManualParams",
+      "WearRange": null,
+      "DirtRange": null,
+      "SkipInventoryItemsOnMissionEntities": false,
+      "InventoryItems": [],
+      "entries": [
+        {
+          "_Type_": "SItemPortLoadoutEntryParams",
+          "itemPortName": "hardpoint_paint",
+          "entityClassName": "",
+          "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/paints/paint_atls_workersweek_white_blue_blue.json",
+          "inventoryContainer": null,
+          "loadout": null}]}}}

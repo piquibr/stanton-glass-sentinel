@@ -1,0 +1,10 @@
+{
+  "_RecordName_": "AutoSpawns.AutoSpawns_Combat_Heavy_LMG_Single_EliteDoorAccessKeycard_Starchitect",
+  "_RecordId_": "439990be-7bf0-45b8-b0fb-5ef336b421a5",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawns",
+    "autoSpawnData": [
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_heavy_lmg_elite_dooraccesskeycard.json"}]}}

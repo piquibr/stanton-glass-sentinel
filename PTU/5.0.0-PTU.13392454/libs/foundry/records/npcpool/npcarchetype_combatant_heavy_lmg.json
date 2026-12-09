@@ -1,0 +1,67 @@
+{
+  "_RecordName_": "NPCArchetype.NPCArchetype_Combatant_Heavy_LMG",
+  "_RecordId_": "938c78f2-6e9f-4e49-aea9-f5fa607c0b29",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "NPCArchetype",
+    "identity": [
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_genericoutlaws.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_combatant_criminal_heavy_lmg_genericoutlaws.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_moraine.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_combatant_criminal_heavy_lmg_moraine.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_ninetails.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_combatant_criminal_heavy_lmg_ninetails.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_salamanders.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_combatant_criminal_heavy_lmg_salamanders.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_shatteredblade.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_combatant_criminal_heavy_lmg_shatteredblade.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_firstlegion.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_combatant_criminal_heavy_lmg_firstlegion.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_covalex.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_combatant_lawful_light_smg_covalex.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_foxwell.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_combatant_lawful_light_smg_foxwell.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_genericlawful.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_combatant_lawful_light_smg_genericlawful.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_peoplesalliance.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_combatant_lawful_light_smg_peoplesalliance.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_rayari.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_combatant_lawful_light_smg_rayari.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_shubin.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_combatant_lawful_light_smg_shubin.json"]}]}}

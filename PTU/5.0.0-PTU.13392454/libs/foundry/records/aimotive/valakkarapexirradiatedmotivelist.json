@@ -1,0 +1,17 @@
+{
+  "_RecordName_": "AIMotiveList.ValakkarApexIrradiatedMotiveList",
+  "_RecordId_": "1434d3c9-b64b-44dc-a233-6dc18706644f",
+  "_RecordTag_": "CoreAI",
+  "_RecordValue_": {
+    "_Type_": "AIMotiveList",
+    "motiveList": [
+      {
+        "_Type_": "AIMotive",
+        "id": "361fba9f-b1b2-4b91-aa95-86cb3427d394",
+        "actionDefs": [],
+        "triggerableActions": [],
+        "globalBehaviorParameters": [
+          {
+            "_Type_": "MotiveParameter_Bool",
+            "name": "EmergeImmediately",
+            "value": true}]}]}}

@@ -1,0 +1,24 @@
+{
+  "_RecordName_": "EncounterIndex.EncounterIndex_Kopion_Social_Single_Lawful_Starchitect",
+  "_RecordId_": "79521d2f-4099-41f4-a868-4d89785fad41",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "EncounterIndex",
+    "encounters": [
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatEasy",
+        "autoSpawns": []},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatMedium",
+        "autoSpawns": []},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatHard",
+        "autoSpawns": []},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "SocialEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_guarddog_kopion.json"]}]}}

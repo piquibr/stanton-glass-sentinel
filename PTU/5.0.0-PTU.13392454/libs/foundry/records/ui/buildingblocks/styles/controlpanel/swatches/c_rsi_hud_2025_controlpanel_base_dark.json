@@ -1,0 +1,14 @@
+{
+  "_RecordName_": "BuildingBlocks_ExternalColorReference.C_RSI_HUD_2025_ControlPanel_Base_Dark",
+  "_RecordId_": "cec7d2fb-b8a7-4a74-9b94-2878f53cbd88",
+  "_RecordTag_": "UI",
+  "_RecordValue_": {
+    "_Type_": "BuildingBlocks_ExternalColorReference",
+    "color": {
+      "_Type_": "BuildingBlocks_ColorSolid",
+      "color": {
+        "_Type_": "SRGBA8",
+        "r": 63,
+        "g": 62,
+        "b": 79,
+        "a": 255}}}}

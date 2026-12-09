@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "LocationResourceSlot.PowerableSprinkler",
+  "_RecordId_": "722eed19-2dce-4f3c-bc55-75e6231e8cc7",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationResourceSlot",
+    "autoConsumeIfPlayerAtLocation": true,
+    "numberOfResourceSlotsPerEntity": 1}}

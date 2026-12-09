@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Amenity_LandingPad_M",
+  "_RecordId_": "fb56d016-e499-41e6-8d77-a237db4ee84c",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.66040c3e-efca-4503-919b-118aa6a167a9",
+          "_RecordId_": "66040c3e-efca-4503-919b-118aa6a167a9"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": null}}

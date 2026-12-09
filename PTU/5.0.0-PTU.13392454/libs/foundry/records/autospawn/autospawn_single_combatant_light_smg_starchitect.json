@@ -1,0 +1,32 @@
+{
+  "_RecordName_": "AutoSpawn.AutoSpawn_Single_Combatant_Light_SMG_Starchitect",
+  "_RecordId_": "573d0079-3b26-408b-8486-d48fb9a1ad86",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawn",
+    "autoSpawnData": {
+      "_Type_": "AutoSpawnData",
+      "class": {
+        "_Type_": "AutoSpawnArchetype",
+        "archetype": [
+          {
+            "_Type_": "NPCArchetypeWeight",
+            "weight": 1.0,
+            "record": "file://./../../../../libs/foundry/records/npcpool/npcarchetype_combatant_light_smg.json"},
+          {
+            "_Type_": "NPCArchetypeWeight",
+            "weight": 0.1,
+            "record": "file://./../../../../libs/foundry/records/npcpool/npcarchetype_combatant_light_smg_elite_dooraccesskeycard.json"}]},
+      "identity": null,
+      "initialActivity": "Sentry",
+      "onSpawnAssignment": null,
+      "minGroupSize": 1,
+      "maxGroupSize": 1,
+      "maxConcurrentSpawns": 1,
+      "maxSpawns": -1,
+      "minSpawnDelay": 1200.0,
+      "maxSpawnDelay": 1200.0,
+      "inventoryItems": [],
+      "entityTags": {
+        "_Type_": "TagList",
+        "tags": []}}}}

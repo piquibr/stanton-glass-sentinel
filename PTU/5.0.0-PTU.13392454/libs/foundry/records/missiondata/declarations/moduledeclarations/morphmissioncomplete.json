@@ -1,0 +1,17 @@
+{
+  "_RecordName_": "ModuleDeclaration.MorphMissionComplete",
+  "_RecordId_": "509db36d-37f3-4f42-8f85-478fc7653643",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "ModuleDeclaration",
+    "module": "Libs/Subsumption/Missions/PU/Missions/MorphMissionComplete/MorphMissionComplete.xml",
+    "moduleType": {
+      "_Type_": "ModuleDeclarationType_Mission",
+      "requiredLocationModules": [],
+      "requiredResourceSlot": null,
+      "pausesLocationNPCAutospawns": false},
+    "locationEntities": [],
+    "properties": [],
+    "spawnedEntities": [],
+    "declaredObjectives": [],
+    "declaredVariables": []}}
