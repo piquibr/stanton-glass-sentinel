@@ -1,0 +1,28 @@
+{
+  "_RecordName_": "AutoSpawn.AutoSpawn_Single_TEMPLATE",
+  "_RecordId_": "1ce942d8-ed56-4d37-a64c-53744c744429",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawn",
+    "autoSpawnData": {
+      "_Type_": "AutoSpawnData",
+      "class": {
+        "_Type_": "AutoSpawnArchetype",
+        "archetype": [
+          {
+            "_Type_": "NPCArchetypeWeight",
+            "weight": 1.0,
+            "record": null}]},
+      "identity": null,
+      "initialActivity": "",
+      "onSpawnAssignment": null,
+      "minGroupSize": 1,
+      "maxGroupSize": 1,
+      "maxConcurrentSpawns": 1,
+      "maxSpawns": -1,
+      "minSpawnDelay": -1.0,
+      "maxSpawnDelay": -1.0,
+      "inventoryItems": [],
+      "entityTags": {
+        "_Type_": "TagList",
+        "tags": []}}}}

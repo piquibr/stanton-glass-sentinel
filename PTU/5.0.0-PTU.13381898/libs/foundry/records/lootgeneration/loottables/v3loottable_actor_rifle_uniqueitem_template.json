@@ -1,0 +1,61 @@
+{
+  "_RecordName_": "LootTableV3Record.V3LootTable_Actor_Rifle_UniqueItem_TEMPLATE",
+  "_RecordId_": "176fb7b1-d9f9-4092-a003-0cf2529f563a",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LootTableV3Record",
+    "lootTable": {
+      "_Type_": "LootTableV3",
+      "lootArchetypes": [
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Ammo",
+          "weight": 3.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3",
+            "entries": [
+              {
+                "_Type_": "LootArchetypeV3Entry",
+                "name": "Ammo",
+                "weight": 1.0,
+                "selector": {
+                  "_Type_": "LootArchetypeV3Selector_Tags",
+                  "tags": {
+                    "_Type_": "TagsDNFTerm",
+                    "positiveTags": [
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.6c6028af-fcc2-4205-b18c-8e344c629c10",
+                        "_RecordId_": "6c6028af-fcc2-4205-b18c-8e344c629c10"},
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.d4c86c2f-b66a-421e-8469-506b99be9e47",
+                        "_RecordId_": "d4c86c2f-b66a-421e-8469-506b99be9e47"}],
+                    "negativeTags": []}},
+                "optionalData": []}]},
+          "optionalData": [
+            {
+              "_Type_": "LootTableOptionalDataV3_DupeLimit",
+              "dupeLimit": 1}]},
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Medpens",
+          "weight": 1.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3_RecordRef",
+            "lootArchetypeRecord": "file://./../../../../../libs/foundry/records/lootgeneration/lootarchetypes/v3lootarchetype_medpen_healing.json"},
+          "optionalData": []},
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Unique item",
+          "weight": 1.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3",
+            "entries": []},
+          "optionalData": [
+            {
+              "_Type_": "LootTableOptionalDataV3_PriorityChoice",
+              "priorityCount": 1},
+            {
+              "_Type_": "LootTableOptionalDataV3_ChoiceLimit",
+              "choiceLimit": 1}]}]}}}

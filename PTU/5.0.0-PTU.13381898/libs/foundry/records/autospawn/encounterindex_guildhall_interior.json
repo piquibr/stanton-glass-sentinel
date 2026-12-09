@@ -1,0 +1,33 @@
+{
+  "_RecordName_": "EncounterIndex.EncounterIndex_Guildhall_Interior",
+  "_RecordId_": "49814fd3-5f76-4b35-8c1e-05f0b35bb318",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "EncounterIndex",
+    "encounters": [
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combat_light_smg_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_shotgun_single_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatMedium",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_shotgun_single_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatHard",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_shotgun_single_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "SocialEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_shotgun_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_shotgun_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_admin_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_admin_single.json"]}]}}

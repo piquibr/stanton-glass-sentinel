@@ -1,0 +1,15 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Lawful_Heavy_LMG_Elite_DoorAccessKeycard_GenericLawful",
+  "_RecordId_": "265b6b4b-199f-43c0-9383-4dc7f28a5448",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 50.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_lawful_heavy_lmg_elite_dooraccesskeycard_genericlawful.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 35.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_lawful_heavy_lmg_elite_dooraccesskeycard_genericlawful_mediumsec.json"}]}}

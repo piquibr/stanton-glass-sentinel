@@ -1,0 +1,31 @@
+{
+  "_RecordName_": "MeleeCombatConfig.HeavyHipMeleeCombat",
+  "_RecordId_": "8ee48fea-87bf-4717-b2d3-f39ca4c4a1dc",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "MeleeCombatConfig",
+    "attackNodes": [],
+    "attackNodesZeroG": [],
+    "meleeAttackCategoryInfo": [],
+    "attackCategoryParams": [
+      {
+        "_Type_": "AttackCategoryParams",
+        "damageInfo": {
+          "_Type_": "DamageInfo",
+          "DamagePhysical": 75.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 40.0},
+        "actionCategory": "MeleeArmed",
+        "cameraShakeParams": null,
+        "stunRecoveryModifier": 1.0,
+        "blockStunReductionModifier": 0.1,
+        "blockStunStaminaModifier": 0.00371,
+        "attackImpulse": 24.0,
+        "ignoreBodyPartImpulseScale": false,
+        "fullbodyAnimation": false,
+        "forceKnockdown": "None"}],
+    "zLockTriggerTime": 1.0,
+    "zLockStickyFilter": null}}

@@ -1,0 +1,20 @@
+{
+  "_RecordName_": "WeaponProceduralClip.HeavyHipRaiseCenter",
+  "_RecordId_": "f7a2f12a-756b-4b62-9fdb-4559d9e25c79",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "WeaponProceduralClip",
+    "weaponProceduralClipBase": {
+      "_Type_": "WeaponProceduralClipRaise",
+      "blendTime": 1.0,
+      "weaponRaise": {
+        "_Type_": "Ang3",
+        "x": -20.0,
+        "y": 0.0,
+        "z": 40.0},
+      "weaponShift": {
+        "_Type_": "Vec3",
+        "x": 0.3,
+        "y": 0.0,
+        "z": -0.5},
+      "raiseTime": 0.1}}}

@@ -1,0 +1,636 @@
+{
+  "_RecordName_": "SLoadoutAssortment.V2_LoadoutAssortment_Fallback_TEST",
+  "_RecordId_": "0d9e952f-ba12-410c-a744-5a2d4853d545",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "SLoadoutAssortment",
+    "Requirement": null,
+    "GroupedLoadouts": [
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "Body",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [],
+          "BannedTags": []},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutXMLParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "loadoutPath": "Scripts/Loadouts/Character/Human/Body/pu_base_body_protos_head.xml"}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "Outfit",
+        "Requirement": null,
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutXMLParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "loadoutPath": "Scripts/Loadouts/Starchitect/Human/Test/Fallback.xml"}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "TorsoAttachments",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementOR",
+          "Requirements": [
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.939a125b-4b2f-4a75-9d2b-456e95f1cb40",
+                  "_RecordId_": "939a125b-4b2f-4a75-9d2b-456e95f1cb40"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.2eeb8ac6-de8a-492b-a96b-a84e26c48639",
+                  "_RecordId_": "2eeb8ac6-de8a-492b-a96b-a84e26c48639"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.7df36316-fd74-4775-b23c-ab4782aa302e",
+                  "_RecordId_": "7df36316-fd74-4775-b23c-ab4782aa302e"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.59b67174-e786-4115-8ed9-54b2d41fb2d8",
+                  "_RecordId_": "59b67174-e786-4115-8ed9-54b2d41fb2d8"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.9e90f124-ee0b-4263-a84d-2db7e0c17755",
+                  "_RecordId_": "9e90f124-ee0b-4263-a84d-2db7e0c17755"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.591dc258-f860-400c-94b1-01340bae4cd6",
+                  "_RecordId_": "591dc258-f860-400c-94b1-01340bae4cd6"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.012f4732-245b-4969-8481-7161ee1cd56f",
+                  "_RecordId_": "012f4732-245b-4969-8481-7161ee1cd56f"}],
+              "BannedTags": []}]},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutManualParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "entries": [
+              {
+                "_Type_": "SItemPortLoadoutEntryParams",
+                "itemPortName": "Body_ItemPort",
+                "entityClassName": "",
+                "entityClassReference": null,
+                "inventoryContainer": null,
+                "loadout": {
+                  "_Type_": "SItemPortLoadoutManualParams",
+                  "WearRange": null,
+                  "DirtRange": null,
+                  "SkipInventoryItemsOnMissionEntities": false,
+                  "InventoryItems": [],
+                  "entries": [
+                    {
+                      "_Type_": "SItemPortLoadoutEntryParams",
+                      "itemPortName": "Armor_Undersuit",
+                      "entityClassName": "",
+                      "entityClassReference": null,
+                      "inventoryContainer": null,
+                      "loadout": {
+                        "_Type_": "SItemPortLoadoutManualParams",
+                        "WearRange": null,
+                        "DirtRange": null,
+                        "SkipInventoryItemsOnMissionEntities": false,
+                        "InventoryItems": [],
+                        "entries": [
+                          {
+                            "_Type_": "SItemPortLoadoutEntryParams",
+                            "itemPortName": "Armor_Torso",
+                            "entityClassName": "",
+                            "entityClassReference": null,
+                            "inventoryContainer": null,
+                            "loadout": {
+                              "_Type_": "SItemPortLoadoutManualParams",
+                              "WearRange": null,
+                              "DirtRange": null,
+                              "SkipInventoryItemsOnMissionEntities": false,
+                              "InventoryItems": [],
+                              "entries": [
+                                {
+                                  "_Type_": "SItemPortLoadoutEntryParams",
+                                  "itemPortName": "backpack",
+                                  "entityClassName": "",
+                                  "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/characters/human/armor/pu_armor/light/backpack/cds_combat_light_backpack_01_02_15.json",
+                                  "inventoryContainer": null,
+                                  "loadout": null}]}}]}}]}}]}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "PrimaryWeapon",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.5832063a-914b-45e9-9e20-f571f703b665",
+              "_RecordId_": "5832063a-914b-45e9-9e20-f571f703b665"}],
+          "BannedTags": []},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutRandomGeneratedParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "GenerationSeed": 0,
+            "LoadoutAssortments": [
+              "file://./../../../../../libs/foundry/records/loadoutkits/pu_loadoutbundles/weapon_loadoutbundles/pistols/ksar_pistol_loadoutbundle.json"]}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "PrimaryWeapon",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementOR",
+          "Requirements": [
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.6f3b4f96-81e4-4cc4-a0b4-6ad150a66561",
+                  "_RecordId_": "6f3b4f96-81e4-4cc4-a0b4-6ad150a66561"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.591dc258-f860-400c-94b1-01340bae4cd6",
+                  "_RecordId_": "591dc258-f860-400c-94b1-01340bae4cd6"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.63d84127-4358-46b4-b9f9-8e8ec4f30c38",
+                  "_RecordId_": "63d84127-4358-46b4-b9f9-8e8ec4f30c38"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.04365205-9e1b-4ed6-a38e-f257ddd43fd9",
+                  "_RecordId_": "04365205-9e1b-4ed6-a38e-f257ddd43fd9"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.b7e94cd5-28e0-416e-aaa7-513481e09cc1",
+                  "_RecordId_": "b7e94cd5-28e0-416e-aaa7-513481e09cc1"}],
+              "BannedTags": []}]},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutRandomGeneratedParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "GenerationSeed": 0,
+            "LoadoutAssortments": [
+              "file://./../../../../../libs/foundry/records/loadoutkits/pu_loadoutbundles/weapon_loadoutbundles/lmg/criminal_lmg_loadoutbundle.json"]}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "PrimaryWeapon",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementOR",
+          "Requirements": [
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.6c1e5b75-9d64-42ec-845b-f077f42c6f3c",
+                  "_RecordId_": "6c1e5b75-9d64-42ec-845b-f077f42c6f3c"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.59b67174-e786-4115-8ed9-54b2d41fb2d8",
+                  "_RecordId_": "59b67174-e786-4115-8ed9-54b2d41fb2d8"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.9a372cf9-3c86-4033-a460-af36d937b3f0",
+                  "_RecordId_": "9a372cf9-3c86-4033-a460-af36d937b3f0"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.3296b022-f10d-48d0-b8d7-8716443a3cf5",
+                  "_RecordId_": "3296b022-f10d-48d0-b8d7-8716443a3cf5"}],
+              "BannedTags": []}]},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutRandomGeneratedParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "GenerationSeed": 0,
+            "LoadoutAssortments": [
+              "file://./../../../../../libs/foundry/records/loadoutkits/pu_loadoutbundles/weapon_loadoutbundles/shotgun/criminal_shotgun_loadoutbundle.json"]}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "PrimaryWeapon",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementOR",
+          "Requirements": [
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.6197204c-93b5-4756-b858-08311d6a2823",
+                  "_RecordId_": "6197204c-93b5-4756-b858-08311d6a2823"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.193796e3-5e5e-4fbc-8785-a2613c6a5fb6",
+                  "_RecordId_": "193796e3-5e5e-4fbc-8785-a2613c6a5fb6"}],
+              "BannedTags": []}]},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutRandomGeneratedParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "GenerationSeed": 0,
+            "LoadoutAssortments": [
+              "file://./../../../../../libs/foundry/records/loadoutkits/pu_loadoutbundles/weapon_loadoutbundles/criminal_rifle_loadoutbundle.json"]}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "PrimaryWeapon",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementOR",
+          "Requirements": [
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.a30f1b4e-0cf9-45e8-9fd5-1c2645852b8f",
+                  "_RecordId_": "a30f1b4e-0cf9-45e8-9fd5-1c2645852b8f"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.9e90f124-ee0b-4263-a84d-2db7e0c17755",
+                  "_RecordId_": "9e90f124-ee0b-4263-a84d-2db7e0c17755"}],
+              "BannedTags": []}]},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutRandomGeneratedParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "GenerationSeed": 0,
+            "LoadoutAssortments": [
+              "file://./../../../../../libs/foundry/records/loadoutkits/pu_loadoutbundles/weapon_loadoutbundles/criminal_smg_loadoutbundle.json"]}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "PrimaryWeapon",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementOR",
+          "Requirements": [
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.4957d179-b61f-4cb0-af5a-5cd83d93b511",
+                  "_RecordId_": "4957d179-b61f-4cb0-af5a-5cd83d93b511"}],
+              "BannedTags": []},
+            {
+              "_Type_": "SLoadoutRequirementTags",
+              "RequiredTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.012f4732-245b-4969-8481-7161ee1cd56f",
+                  "_RecordId_": "012f4732-245b-4969-8481-7161ee1cd56f"}],
+              "BannedTags": []}]},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutRandomGeneratedParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "GenerationSeed": 0,
+            "LoadoutAssortments": [
+              "file://./../../../../../libs/foundry/records/loadoutkits/pu_loadoutbundles/weapon_loadoutbundles/snipers/criminal_sniper_loadoutbundle.json"]}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "PrimaryWeapon",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.21769544-054b-4451-bf72-5fc34d0858f0",
+              "_RecordId_": "21769544-054b-4451-bf72-5fc34d0858f0"}],
+          "BannedTags": []},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutRandomGeneratedParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "GenerationSeed": 0,
+            "LoadoutAssortments": [
+              "file://./../../../../../libs/foundry/records/loadoutkits/pu_loadoutbundles/weapon_loadoutbundles/shotgun/grenadelauncher_loadoutbundle.json"]}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "Item",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.939a125b-4b2f-4a75-9d2b-456e95f1cb40",
+              "_RecordId_": "939a125b-4b2f-4a75-9d2b-456e95f1cb40"}],
+          "BannedTags": []},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutManualParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "entries": [
+              {
+                "_Type_": "SItemPortLoadoutEntryParams",
+                "itemPortName": "Body_ItemPort",
+                "entityClassName": "",
+                "entityClassReference": null,
+                "inventoryContainer": null,
+                "loadout": {
+                  "_Type_": "SItemPortLoadoutManualParams",
+                  "WearRange": null,
+                  "DirtRange": null,
+                  "SkipInventoryItemsOnMissionEntities": false,
+                  "InventoryItems": [],
+                  "entries": [
+                    {
+                      "_Type_": "SItemPortLoadoutEntryParams",
+                      "itemPortName": "Armor_Undersuit",
+                      "entityClassName": "",
+                      "entityClassReference": null,
+                      "inventoryContainer": null,
+                      "loadout": {
+                        "_Type_": "SItemPortLoadoutManualParams",
+                        "WearRange": null,
+                        "DirtRange": null,
+                        "SkipInventoryItemsOnMissionEntities": false,
+                        "InventoryItems": [],
+                        "entries": [
+                          {
+                            "_Type_": "SItemPortLoadoutEntryParams",
+                            "itemPortName": "Armor_Torso",
+                            "entityClassName": "",
+                            "entityClassReference": null,
+                            "inventoryContainer": null,
+                            "loadout": {
+                              "_Type_": "SItemPortLoadoutManualParams",
+                              "WearRange": null,
+                              "DirtRange": null,
+                              "SkipInventoryItemsOnMissionEntities": false,
+                              "InventoryItems": [
+                                {
+                                  "_Type_": "SLoadoutInventoryItem",
+                                  "entityClassName": "",
+                                  "entityClassReference": null,
+                                  "amount": 1}],
+                              "entries": [
+                                {
+                                  "_Type_": "SItemPortLoadoutEntryParams",
+                                  "itemPortName": "backpack",
+                                  "entityClassName": "",
+                                  "entityClassReference": null,
+                                  "inventoryContainer": null,
+                                  "loadout": {
+                                    "_Type_": "SItemPortLoadoutManualParams",
+                                    "WearRange": null,
+                                    "DirtRange": null,
+                                    "SkipInventoryItemsOnMissionEntities": false,
+                                    "InventoryItems": [
+                                      {
+                                        "_Type_": "SLoadoutInventoryItem",
+                                        "entityClassName": "",
+                                        "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/gameplayinteractables/readablechips/gpi_readablechip_keycard_faction_a_lowsec.json",
+                                        "amount": 1}],
+                                    "entries": []}}]}}]}}]}}]}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "Item",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.2eeb8ac6-de8a-492b-a96b-a84e26c48639",
+              "_RecordId_": "2eeb8ac6-de8a-492b-a96b-a84e26c48639"}],
+          "BannedTags": []},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutManualParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "entries": [
+              {
+                "_Type_": "SItemPortLoadoutEntryParams",
+                "itemPortName": "Body_ItemPort",
+                "entityClassName": "",
+                "entityClassReference": null,
+                "inventoryContainer": null,
+                "loadout": {
+                  "_Type_": "SItemPortLoadoutManualParams",
+                  "WearRange": null,
+                  "DirtRange": null,
+                  "SkipInventoryItemsOnMissionEntities": false,
+                  "InventoryItems": [],
+                  "entries": [
+                    {
+                      "_Type_": "SItemPortLoadoutEntryParams",
+                      "itemPortName": "Armor_Undersuit",
+                      "entityClassName": "",
+                      "entityClassReference": null,
+                      "inventoryContainer": null,
+                      "loadout": {
+                        "_Type_": "SItemPortLoadoutManualParams",
+                        "WearRange": null,
+                        "DirtRange": null,
+                        "SkipInventoryItemsOnMissionEntities": false,
+                        "InventoryItems": [],
+                        "entries": [
+                          {
+                            "_Type_": "SItemPortLoadoutEntryParams",
+                            "itemPortName": "Armor_Torso",
+                            "entityClassName": "",
+                            "entityClassReference": null,
+                            "inventoryContainer": null,
+                            "loadout": {
+                              "_Type_": "SItemPortLoadoutManualParams",
+                              "WearRange": null,
+                              "DirtRange": null,
+                              "SkipInventoryItemsOnMissionEntities": false,
+                              "InventoryItems": [
+                                {
+                                  "_Type_": "SLoadoutInventoryItem",
+                                  "entityClassName": "",
+                                  "entityClassReference": null,
+                                  "amount": 1}],
+                              "entries": [
+                                {
+                                  "_Type_": "SItemPortLoadoutEntryParams",
+                                  "itemPortName": "backpack",
+                                  "entityClassName": "",
+                                  "entityClassReference": null,
+                                  "inventoryContainer": null,
+                                  "loadout": {
+                                    "_Type_": "SItemPortLoadoutManualParams",
+                                    "WearRange": null,
+                                    "DirtRange": null,
+                                    "SkipInventoryItemsOnMissionEntities": false,
+                                    "InventoryItems": [
+                                      {
+                                        "_Type_": "SLoadoutInventoryItem",
+                                        "entityClassName": "",
+                                        "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/gameplayinteractables/readablechips/gpi_readablechip_keycard_faction_a_medsec.json",
+                                        "amount": 1}],
+                                    "entries": []}}]}}]}}]}}]}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "Item",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.7df36316-fd74-4775-b23c-ab4782aa302e",
+              "_RecordId_": "7df36316-fd74-4775-b23c-ab4782aa302e"}],
+          "BannedTags": []},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutManualParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "entries": [
+              {
+                "_Type_": "SItemPortLoadoutEntryParams",
+                "itemPortName": "Body_ItemPort",
+                "entityClassName": "",
+                "entityClassReference": null,
+                "inventoryContainer": null,
+                "loadout": {
+                  "_Type_": "SItemPortLoadoutManualParams",
+                  "WearRange": null,
+                  "DirtRange": null,
+                  "SkipInventoryItemsOnMissionEntities": false,
+                  "InventoryItems": [],
+                  "entries": [
+                    {
+                      "_Type_": "SItemPortLoadoutEntryParams",
+                      "itemPortName": "Armor_Undersuit",
+                      "entityClassName": "",
+                      "entityClassReference": null,
+                      "inventoryContainer": null,
+                      "loadout": {
+                        "_Type_": "SItemPortLoadoutManualParams",
+                        "WearRange": null,
+                        "DirtRange": null,
+                        "SkipInventoryItemsOnMissionEntities": false,
+                        "InventoryItems": [],
+                        "entries": [
+                          {
+                            "_Type_": "SItemPortLoadoutEntryParams",
+                            "itemPortName": "Armor_Torso",
+                            "entityClassName": "",
+                            "entityClassReference": null,
+                            "inventoryContainer": null,
+                            "loadout": {
+                              "_Type_": "SItemPortLoadoutManualParams",
+                              "WearRange": null,
+                              "DirtRange": null,
+                              "SkipInventoryItemsOnMissionEntities": false,
+                              "InventoryItems": [
+                                {
+                                  "_Type_": "SLoadoutInventoryItem",
+                                  "entityClassName": "",
+                                  "entityClassReference": null,
+                                  "amount": 1}],
+                              "entries": [
+                                {
+                                  "_Type_": "SItemPortLoadoutEntryParams",
+                                  "itemPortName": "backpack",
+                                  "entityClassName": "",
+                                  "entityClassReference": null,
+                                  "inventoryContainer": null,
+                                  "loadout": {
+                                    "_Type_": "SItemPortLoadoutManualParams",
+                                    "WearRange": null,
+                                    "DirtRange": null,
+                                    "SkipInventoryItemsOnMissionEntities": false,
+                                    "InventoryItems": [
+                                      {
+                                        "_Type_": "SLoadoutInventoryItem",
+                                        "entityClassName": "",
+                                        "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/gameplayinteractables/readablechips/gpi_readablechip_keycard_faction_a_highsec.json",
+                                        "amount": 1}],
+                                    "entries": []}}]}}]}}]}}]}]}]}}

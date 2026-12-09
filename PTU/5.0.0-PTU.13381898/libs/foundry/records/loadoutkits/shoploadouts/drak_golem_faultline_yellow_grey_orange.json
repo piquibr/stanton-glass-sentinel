@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LoadoutKit.DRAK_Golem_Faultline_Yellow_Grey_Orange",
+  "_RecordId_": "aa9ca53a-7dbf-4c88-83fc-2784244fa46e",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LoadoutKit",
+    "name": "@item_NameGolem_Paint_Yellow_Grey_Orange",
+    "description": "@item_DescGolem_Paint_Yellow_Grey_Orange",
+    "loadout": {
+      "_Type_": "SItemPortLoadoutManualParams",
+      "WearRange": null,
+      "DirtRange": null,
+      "SkipInventoryItemsOnMissionEntities": false,
+      "InventoryItems": [],
+      "entries": [
+        {
+          "_Type_": "SItemPortLoadoutEntryParams",
+          "itemPortName": "hardpoint_paint",
+          "entityClassName": "",
+          "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/paints/paint_golem_yellow_grey_orange.json",
+          "inventoryContainer": null,
+          "loadout": null}]}}}

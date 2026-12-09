@@ -1,0 +1,35 @@
+{
+  "_RecordName_": "MissileLockReticle_Config.MissileLockReticleConfig",
+  "_RecordId_": "06139df5-b516-46de-b4a7-f4766f681a51",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "MissileLockReticle_Config",
+    "segments": [
+      {
+        "_Type_": "MissileLockReticleSegmentDef",
+        "widthRatio": 0.64,
+        "heightRatio": 0.23,
+        "anchorX": 0.5,
+        "anchorY": 0.11,
+        "geometryPath": "Objects/UI/3D_Icons/ui_hud_missile_lock_circle_extruded_top.cgf"},
+      {
+        "_Type_": "MissileLockReticleSegmentDef",
+        "widthRatio": 0.23,
+        "heightRatio": 0.64,
+        "anchorX": 0.9,
+        "anchorY": 0.505,
+        "geometryPath": "Objects/UI/3D_Icons/ui_hud_missile_lock_circle_extruded_right.cgf"},
+      {
+        "_Type_": "MissileLockReticleSegmentDef",
+        "widthRatio": 0.65,
+        "heightRatio": 0.23,
+        "anchorX": 0.5,
+        "anchorY": 0.895,
+        "geometryPath": "Objects/UI/3D_Icons/ui_hud_missile_lock_circle_extruded_bottom.cgf"},
+      {
+        "_Type_": "MissileLockReticleSegmentDef",
+        "widthRatio": 0.23,
+        "heightRatio": 0.67,
+        "anchorX": 0.123,
+        "anchorY": 0.52,
+        "geometryPath": "Objects/UI/3D_Icons/ui_hud_missile_lock_circle_extruded_left.cgf"}]}}

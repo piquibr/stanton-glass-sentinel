@@ -1,0 +1,21 @@
+{
+  "_RecordName_": "Faction.Faction_Unlawful_Salamanders_Civilian",
+  "_RecordId_": "d327f1e5-d222-4b29-88a9-056cf64449b3",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "Faction",
+    "name": "@Factions_ClawSalamander_DisplayName",
+    "description": "@Outlaw_RepUI_Description",
+    "defaultReaction": "Neutral",
+    "alliedFactions": [
+      "file://./../../../../libs/foundry/records/factions/faction_special_alliedtoall.json",
+      "file://./../../../../libs/foundry/records/factions/faction_creature_neutral_livestock.json",
+      "file://./../../../../libs/foundry/records/factions/faction_unlawful_salamanders.json"],
+    "enemyFactions": [],
+    "friendlyFireBehaviorOverrides": [],
+    "factionType": "Unlawful",
+    "ableToArrest": false,
+    "policesLawfulTrespass": false,
+    "policesCriminality": false,
+    "noLegalRights": false,
+    "factionReputationRef": null}}

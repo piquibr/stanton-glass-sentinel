@@ -1,0 +1,237 @@
+{
+  "_RecordName_": "SLoadoutAssortment.V2_LoadoutAssortment_NonCombatant_Admin_Covalex",
+  "_RecordId_": "8247e9bf-75de-407f-90c1-cd3980dd86eb",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "SLoadoutAssortment",
+    "Requirement": null,
+    "GroupedLoadouts": [
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "Body",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [],
+          "BannedTags": []},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutXMLParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "loadoutPath": "Scripts/Loadouts/Character/Human/Body/pu_base_body_protos_head.xml"}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "Helmet",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.50c6f616-62d0-4514-bf38-42daae190376",
+              "_RecordId_": "50c6f616-62d0-4514-bf38-42daae190376"},
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.3300ae4c-501b-4cda-9d37-1780e7fed84b",
+              "_RecordId_": "3300ae4c-501b-4cda-9d37-1780e7fed84b"}],
+          "BannedTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.5bf3b2ca-8ce8-4093-b574-f27d0687969c",
+              "_RecordId_": "5bf3b2ca-8ce8-4093-b574-f27d0687969c"}]},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutXMLParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "loadoutPath": "Scripts/Loadouts/Starchitect/Human/Civilians/civilianfrontier_midwealth_default_unbreathable.xml"}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "Outfit",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.50c6f616-62d0-4514-bf38-42daae190376",
+              "_RecordId_": "50c6f616-62d0-4514-bf38-42daae190376"}],
+          "BannedTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.5bf3b2ca-8ce8-4093-b574-f27d0687969c",
+              "_RecordId_": "5bf3b2ca-8ce8-4093-b574-f27d0687969c"}]},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutXMLParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "loadoutPath": "Scripts/Loadouts/Starchitect/Human/Civilians/covalex_worker_midwealth_default.xml"},
+          {
+            "_Type_": "SItemPortLoadoutXMLParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "loadoutPath": "Scripts/Loadouts/Starchitect/Human/Civilians/covalex_worker_midwealth_default_2.xml"}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "Helmet",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.b064de21-0961-4288-ac41-a87364683d9f",
+              "_RecordId_": "b064de21-0961-4288-ac41-a87364683d9f"},
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.3300ae4c-501b-4cda-9d37-1780e7fed84b",
+              "_RecordId_": "3300ae4c-501b-4cda-9d37-1780e7fed84b"}],
+          "BannedTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.5bf3b2ca-8ce8-4093-b574-f27d0687969c",
+              "_RecordId_": "5bf3b2ca-8ce8-4093-b574-f27d0687969c"}]},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutXMLParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "loadoutPath": "Scripts/Loadouts/Starchitect/Human/Civilians/civilianfrontier_lowwealth_default_unbreathable.xml"}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "Outfit",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.b064de21-0961-4288-ac41-a87364683d9f",
+              "_RecordId_": "b064de21-0961-4288-ac41-a87364683d9f"}],
+          "BannedTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.5bf3b2ca-8ce8-4093-b574-f27d0687969c",
+              "_RecordId_": "5bf3b2ca-8ce8-4093-b574-f27d0687969c"}]},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutXMLParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "loadoutPath": "Scripts/Loadouts/Starchitect/Human/Civilians/worker_lowwealth_default.xml"},
+          {
+            "_Type_": "SItemPortLoadoutXMLParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "loadoutPath": "Scripts/Loadouts/Starchitect/Human/Civilians/worker_lowwealth_default_2.xml"}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "Helmet",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.50c6f616-62d0-4514-bf38-42daae190376",
+              "_RecordId_": "50c6f616-62d0-4514-bf38-42daae190376"},
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.5bf3b2ca-8ce8-4093-b574-f27d0687969c",
+              "_RecordId_": "5bf3b2ca-8ce8-4093-b574-f27d0687969c"},
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.3300ae4c-501b-4cda-9d37-1780e7fed84b",
+              "_RecordId_": "3300ae4c-501b-4cda-9d37-1780e7fed84b"}],
+          "BannedTags": []},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutXMLParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "loadoutPath": "Scripts/Loadouts/Starchitect/Human/Civilians/civilianfrontier_midwealth_cold_unbreathable.xml"}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "Outfit",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.50c6f616-62d0-4514-bf38-42daae190376",
+              "_RecordId_": "50c6f616-62d0-4514-bf38-42daae190376"},
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.5bf3b2ca-8ce8-4093-b574-f27d0687969c",
+              "_RecordId_": "5bf3b2ca-8ce8-4093-b574-f27d0687969c"}],
+          "BannedTags": []},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutXMLParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "loadoutPath": "Scripts/Loadouts/Starchitect/Human/Civilians/civilianfrontier_midwealth_cold.xml"}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "Helmet",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.b064de21-0961-4288-ac41-a87364683d9f",
+              "_RecordId_": "b064de21-0961-4288-ac41-a87364683d9f"},
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.5bf3b2ca-8ce8-4093-b574-f27d0687969c",
+              "_RecordId_": "5bf3b2ca-8ce8-4093-b574-f27d0687969c"},
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.3300ae4c-501b-4cda-9d37-1780e7fed84b",
+              "_RecordId_": "3300ae4c-501b-4cda-9d37-1780e7fed84b"}],
+          "BannedTags": []},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutXMLParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "loadoutPath": "Scripts/Loadouts/Starchitect/Human/Civilians/civilianfrontier_lowwealth_cold_unbreathable.xml"}]},
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "Outfit",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.b064de21-0961-4288-ac41-a87364683d9f",
+              "_RecordId_": "b064de21-0961-4288-ac41-a87364683d9f"},
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.5bf3b2ca-8ce8-4093-b574-f27d0687969c",
+              "_RecordId_": "5bf3b2ca-8ce8-4093-b574-f27d0687969c"}],
+          "BannedTags": []},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutXMLParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "loadoutPath": "Scripts/Loadouts/Starchitect/Human/Civilians/civilianfrontier_lowwealth_cold.xml"}]}]}}

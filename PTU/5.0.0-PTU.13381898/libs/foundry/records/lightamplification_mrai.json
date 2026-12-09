@@ -1,0 +1,19 @@
+{
+  "_RecordName_": "SCItemLightAmplification.LightAmplification_MRAI",
+  "_RecordId_": "58910403-ade7-4ecd-8688-d3f2231bb9c0",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "SCItemLightAmplification",
+    "Tint": {
+      "_Type_": "SRGB8",
+      "r": 13,
+      "g": 74,
+      "b": 255},
+    "Saturation": 0.3,
+    "EVAmplification": 8.0,
+    "AmplificationOnAudioTrigger": {
+      "_Type_": "GlobalResourceAudio",
+      "audioTrigger": "Play_SSNV_Activate"},
+    "AmplificationOffAudioTrigger": {
+      "_Type_": "GlobalResourceAudio",
+      "audioTrigger": "Play_SSNV_Deactivate"}}}

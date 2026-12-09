@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "LocationResourceSlot.ReplaceComponent",
+  "_RecordId_": "f3f01e3f-d5d7-4bca-a748-be2c2bbca3c4",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "LocationResourceSlot",
+    "autoConsumeIfPlayerAtLocation": true,
+    "numberOfResourceSlotsPerEntity": 1}}

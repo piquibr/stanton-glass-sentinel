@@ -1,0 +1,19 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Criminal_Light_Sniper_Elite_DoorAccessKeycard_FirstLegion",
+  "_RecordId_": "c8799267-5ec1-447d-9477-da92171b7781",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 50.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_light_sniper_elite_dooraccesskeycard_firstlegion.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 35.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_light_sniper_elite_dooraccesskeycard_firstlegion_mediumsec.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 15.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_light_sniper_elite_dooraccesskeycard_firstlegion_highsec.json"}]}}

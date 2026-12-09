@@ -1,0 +1,62 @@
+{
+  "_RecordName_": "LoadoutKit.RSI_Meteor_Shimmer_VIP_Black_Black_Gold_MainCannons",
+  "_RecordId_": "18d279ba-6034-4d5f-8924-75e22c6c4229",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LoadoutKit",
+    "name": "@item_NameMeteor_Paint_VIP_Black_Black_Gold",
+    "description": "@item_DescMeteor_Paint_VIP_Black_Black_Gold",
+    "loadout": {
+      "_Type_": "SItemPortLoadoutManualParams",
+      "WearRange": null,
+      "DirtRange": null,
+      "SkipInventoryItemsOnMissionEntities": false,
+      "InventoryItems": [],
+      "entries": [
+        {
+          "_Type_": "SItemPortLoadoutEntryParams",
+          "itemPortName": "hardpoint_paint",
+          "entityClassName": "",
+          "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/paints/paint_meteor_vip_black_black_gold.json",
+          "inventoryContainer": null,
+          "loadout": null},
+        {
+          "_Type_": "SItemPortLoadoutEntryParams",
+          "itemPortName": "hardpoint_weapon_main_cannon_left",
+          "entityClassName": "",
+          "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/weapon_mounts/gimbal/mount_gimbal_s5_rsi_meteor.json",
+          "inventoryContainer": null,
+          "loadout": {
+            "_Type_": "SItemPortLoadoutManualParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "entries": [
+              {
+                "_Type_": "SItemPortLoadoutEntryParams",
+                "itemPortName": "hardpoint_class_2",
+                "entityClassName": "",
+                "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/weapons/rsi_meteor_laserrepeater_s5.json",
+                "inventoryContainer": null,
+                "loadout": null}]}},
+        {
+          "_Type_": "SItemPortLoadoutEntryParams",
+          "itemPortName": "hardpoint_weapon_main_cannon_right",
+          "entityClassName": "",
+          "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/weapon_mounts/gimbal/mount_gimbal_s5_rsi_meteor.json",
+          "inventoryContainer": null,
+          "loadout": {
+            "_Type_": "SItemPortLoadoutManualParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "entries": [
+              {
+                "_Type_": "SItemPortLoadoutEntryParams",
+                "itemPortName": "hardpoint_class_2",
+                "entityClassName": "",
+                "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/weapons/rsi_meteor_laserrepeater_s5.json",
+                "inventoryContainer": null,
+                "loadout": null}]}}]}}}

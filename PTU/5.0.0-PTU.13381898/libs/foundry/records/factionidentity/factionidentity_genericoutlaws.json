@@ -1,0 +1,20 @@
+{
+  "_RecordName_": "FactionIdentity.FactionIdentity_GenericOutlaws",
+  "_RecordId_": "a10f5e78-b5aa-4d1b-aa14-ad83ebee27c4",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "FactionIdentity",
+    "name": "@LOC_UNINITIALIZED",
+    "description": "@LOC_EMPTY",
+    "factionTag": {
+      "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+      "_RecordName_": "Tag.b9c1c102-dcdc-40fe-9b8d-d621c52dd345",
+      "_RecordId_": "b9c1c102-dcdc-40fe-9b8d-d621c52dd345"},
+    "factionRef": "file://./../../../../libs/foundry/records/factions/faction_unlawful_genericoutlaws.json",
+    "securityNetworkRef": "file://./../../../../libs/foundry/records/lawsystem/securitynetwork/manifests/snm_faction_unlawful_genericunlawful.json",
+    "encounterPresetWeights": [
+      {
+        "_Type_": "EncounterPresetWeight",
+        "encounterPreset": "CombatEasy",
+        "weight": 1.0}],
+    "lootPoolThemeTags": []}}

@@ -1,0 +1,35 @@
+{
+  "_RecordName_": "CharacterSerializationSettingsPreset.CharacterSerializationParams_HairColor_Hair",
+  "_RecordId_": "5f339ea6-d03c-4fe4-aff2-d4d66efb7d39",
+  "_RecordTag_": "Character",
+  "_RecordValue_": {
+    "_Type_": "CharacterSerializationSettingsPreset",
+    "modelTag": false,
+    "voiceTag": false,
+    "dna": false,
+    "loadout": false,
+    "customizationLoadoutOnly": false,
+    "fullLoadout": false,
+    "specifyLoadoutPorts": false,
+    "materials": true,
+    "fullMaterials": false,
+    "decals": false,
+    "materialSettings": [
+      {
+        "_Type_": "SCharacterSerializationMaterialsSettingsPreset",
+        "attachmentName": "hair_itemport_skinitemport",
+        "shaderParamsToExport": [
+          "BaseTintColor",
+          "DyeColor",
+          "DyeAmount",
+          "DyeFadeout",
+          "BaseMelanin",
+          "BaseMelaninRedness",
+          "DyePigmentVariation",
+          "BaseMelaninVariation",
+          "DyeShift"],
+        "textureSlotsToExport": [],
+        "includeMaterialGUID": false,
+        "subMaterials": [
+          0]}],
+    "loadoutPorts": []}}

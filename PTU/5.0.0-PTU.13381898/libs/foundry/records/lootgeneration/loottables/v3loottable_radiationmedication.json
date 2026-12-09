@@ -1,0 +1,95 @@
+{
+  "_RecordName_": "LootTableV3Record.V3LootTable_RadiationMedication",
+  "_RecordId_": "d40edbf2-1cd5-4f54-b26e-89e59c560ad1",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LootTableV3Record",
+    "lootTable": {
+      "_Type_": "LootTableV3",
+      "lootArchetypes": [
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Medpen healing",
+          "weight": 10.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3",
+            "entries": [
+              {
+                "_Type_": "LootArchetypeV3Entry",
+                "name": "Medpens",
+                "weight": 1.0,
+                "selector": {
+                  "_Type_": "LootArchetypeV3Selector_EntityClasses",
+                  "entityClasses": {
+                    "_Type_": "EntityClassList_Manual",
+                    "entityClasses": [
+                      "file://./../../../../../libs/foundry/records/entities/scitem/consumables/crlf_consumable_healing_01.json"]}},
+                "optionalData": [
+                  {
+                    "_Type_": "ArchetypeOptionalDataV3_StackSize",
+                    "stackSize": {
+                      "_Type_": "QuantityRange_Linear",
+                      "min": 2,
+                      "max": 5}}]}]},
+          "optionalData": [
+            {
+              "_Type_": "LootTableOptionalDataV3_ChoiceLimit",
+              "choiceLimit": 1}]},
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Radpens",
+          "weight": 10.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3",
+            "entries": [
+              {
+                "_Type_": "LootArchetypeV3Entry",
+                "name": "Radpens",
+                "weight": 1.0,
+                "selector": {
+                  "_Type_": "LootArchetypeV3Selector_EntityClasses",
+                  "entityClasses": {
+                    "_Type_": "EntityClassList_Manual",
+                    "entityClasses": [
+                      "file://./../../../../../libs/foundry/records/entities/scitem/consumables/crlf_consumable_radiation_01.json"]}},
+                "optionalData": [
+                  {
+                    "_Type_": "ArchetypeOptionalDataV3_StackSize",
+                    "stackSize": {
+                      "_Type_": "QuantityRange_Linear",
+                      "min": 2,
+                      "max": 4}}]}]},
+          "optionalData": [
+            {
+              "_Type_": "LootTableOptionalDataV3_ChoiceLimit",
+              "choiceLimit": 1}]},
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Medgun ammo",
+          "weight": 1.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3",
+            "entries": [
+              {
+                "_Type_": "LootArchetypeV3Entry",
+                "name": "Medgun ammo",
+                "weight": 1.0,
+                "selector": {
+                  "_Type_": "LootArchetypeV3Selector_Tags",
+                  "tags": {
+                    "_Type_": "TagsDNFTerm",
+                    "positiveTags": [
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.c84643a2-1c82-4ada-bcff-3e271b82016b",
+                        "_RecordId_": "c84643a2-1c82-4ada-bcff-3e271b82016b"},
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.6c6028af-fcc2-4205-b18c-8e344c629c10",
+                        "_RecordId_": "6c6028af-fcc2-4205-b18c-8e344c629c10"}],
+                    "negativeTags": []}},
+                "optionalData": []}]},
+          "optionalData": [
+            {
+              "_Type_": "LootTableOptionalDataV3_ChoiceLimit",
+              "choiceLimit": 1}]}]}}}

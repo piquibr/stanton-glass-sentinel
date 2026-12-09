@@ -1,0 +1,18 @@
+{
+  "_RecordName_": "CharacterSerializationSettingsPreset.CharacterSerializationParams_DNA_Only",
+  "_RecordId_": "21b86e89-2990-4a99-ab03-4d503c35b480",
+  "_RecordTag_": "Character",
+  "_RecordValue_": {
+    "_Type_": "CharacterSerializationSettingsPreset",
+    "modelTag": false,
+    "voiceTag": false,
+    "dna": true,
+    "loadout": false,
+    "customizationLoadoutOnly": false,
+    "fullLoadout": false,
+    "specifyLoadoutPorts": false,
+    "materials": false,
+    "fullMaterials": false,
+    "decals": false,
+    "materialSettings": [],
+    "loadoutPorts": []}}

@@ -1,0 +1,20 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Powerable_Sprinkler",
+  "_RecordId_": "42f24347-1983-4c5a-80d8-9ad778a9de15",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.872b6ba4-ce91-461a-a66d-c739f7f5dd3d",
+          "_RecordId_": "872b6ba4-ce91-461a-a66d-c739f7f5dd3d"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.25969ef1-cf5f-4b99-b9d9-b6e491578f9f",
+          "_RecordId_": "25969ef1-cf5f-4b99-b9d9-b6e491578f9f"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/powerablesprinkler.json"}}
