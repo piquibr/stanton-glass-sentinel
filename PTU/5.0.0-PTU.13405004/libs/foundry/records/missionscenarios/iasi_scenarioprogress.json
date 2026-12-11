@@ -1,0 +1,182 @@
+{
+  "_RecordName_": "ScenarioProgress.Iasi_ScenarioProgress",
+  "_RecordId_": "dbb7f59e-523a-4fb4-ac73-cf1fe8971c98",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "ScenarioProgress",
+    "multiplierRewards": [],
+    "factionRewardTiers": [
+      {
+        "_Type_": "SScenarioProgressRewardsTiers",
+        "faction": "file://./../../../../libs/foundry/records/factions/faction_iasi.json",
+        "convertTiersPointsToPercent": true,
+        "tierProgressions": [
+          {
+            "_Type_": "STierProgressions",
+            "progressionText": "@iasi_Journal_PlayerTotal",
+            "minMultiplierThreshold": 1.0,
+            "showAsEqualPartsOnProgression": false,
+            "lastTierDisplayOnProgression": false,
+            "progressionColor": "",
+            "completionType": {
+              "_Type_": "CompletionType_GlobalProgression"},
+            "periodMissionScenario": null,
+            "tierRewards": [
+              {
+                "_Type_": "STierReward",
+                "minPoints": 4500,
+                "badgeToAward": "R_PU_IASI_OP_1",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 9900,
+                "badgeToAward": "R_PU_IASI_OP_2",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 24000,
+                "badgeToAward": "R_PU_IASI_OP_3",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 30000,
+                "badgeToAward": "R_PU_IASI_OP_4",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []}]},
+          {
+            "_Type_": "STierProgressions",
+            "progressionText": "@iasi_Journal_Transport",
+            "minMultiplierThreshold": 1.0,
+            "showAsEqualPartsOnProgression": false,
+            "lastTierDisplayOnProgression": false,
+            "progressionColor": "#125b7f",
+            "completionType": {
+              "_Type_": "CompletionType_CompletionTag",
+              "completionTags": {
+                "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                "_RecordName_": "Tag.d26f3e42-d9b4-41dc-a52b-174833256dac",
+                "_RecordId_": "d26f3e42-d9b4-41dc-a52b-174833256dac"}},
+            "periodMissionScenario": null,
+            "tierRewards": [
+              {
+                "_Type_": "STierReward",
+                "minPoints": 2000,
+                "badgeToAward": "R_PU_IASI_TRANSPORT_1",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 4000,
+                "badgeToAward": "R_PU_IASI_TRANSPORT_2",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 6500,
+                "badgeToAward": "R_PU_IASI_TRANSPORT_3",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 10000,
+                "badgeToAward": "R_PU_IASI_TRANSPORT_4",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []}]},
+          {
+            "_Type_": "STierProgressions",
+            "progressionText": "@iasi_Journal_Collection",
+            "minMultiplierThreshold": 1.0,
+            "showAsEqualPartsOnProgression": false,
+            "lastTierDisplayOnProgression": false,
+            "progressionColor": "#125b7f",
+            "completionType": {
+              "_Type_": "CompletionType_CompletionTag",
+              "completionTags": {
+                "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                "_RecordName_": "Tag.6574be32-ca50-4e95-9403-c2e707e87c8b",
+                "_RecordId_": "6574be32-ca50-4e95-9403-c2e707e87c8b"}},
+            "periodMissionScenario": null,
+            "tierRewards": [
+              {
+                "_Type_": "STierReward",
+                "minPoints": 2000,
+                "badgeToAward": "R_PU_IASI_COLLECTION_1",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 4000,
+                "badgeToAward": "R_PU_IASI_COLLECTION_2",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 6500,
+                "badgeToAward": "R_PU_IASI_COLLECTION_3",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 10000,
+                "badgeToAward": "R_PU_IASI_COLLECTION_4",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []}]},
+          {
+            "_Type_": "STierProgressions",
+            "progressionText": "@iasi_Journal_Defense",
+            "minMultiplierThreshold": 1.0,
+            "showAsEqualPartsOnProgression": false,
+            "lastTierDisplayOnProgression": false,
+            "progressionColor": "#125b7f",
+            "completionType": {
+              "_Type_": "CompletionType_CompletionTag",
+              "completionTags": {
+                "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                "_RecordName_": "Tag.0cfd698b-a4c5-4139-b175-56157424d5c9",
+                "_RecordId_": "0cfd698b-a4c5-4139-b175-56157424d5c9"}},
+            "periodMissionScenario": null,
+            "tierRewards": [
+              {
+                "_Type_": "STierReward",
+                "minPoints": 2000,
+                "badgeToAward": "R_PU_IASI_DEFENSE_1",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 4000,
+                "badgeToAward": "R_PU_IASI_DEFENSE_2",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 6500,
+                "badgeToAward": "R_PU_IASI_DEFENSE_3",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 10000,
+                "badgeToAward": "R_PU_IASI_DEFENSE_4",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []}]}],
+        "rewardPeriodical": []}]}}

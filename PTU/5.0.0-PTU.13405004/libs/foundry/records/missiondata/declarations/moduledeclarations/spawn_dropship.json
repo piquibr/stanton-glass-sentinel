@@ -1,0 +1,40 @@
+{
+  "_RecordName_": "ModuleDeclaration.Spawn_Dropship",
+  "_RecordId_": "95e97a4b-09c6-4583-a59b-f3e6127b3aa1",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "ModuleDeclaration",
+    "module": "Libs/Subsumption/Missions/PU/PU_MissionModules/LocationManager/Dropship/Spawn_Dropship.xml",
+    "moduleType": {
+      "_Type_": "ModuleDeclarationType_Mission",
+      "requiredLocationModules": [],
+      "requiredResourceSlot": null,
+      "pausesLocationNPCAutospawns": false},
+    "locationEntities": [
+      {
+        "_Pointer_": "ptr:1",
+        "_Type_": "ModuleLocationEntities_Static",
+        "debugName": "Landing_Tagpoint",
+        "requiredForInit": true,
+        "optional": false,
+        "acquiringStrategy": {
+          "_Type_": "ModuleLocationEntitiesAcquiringStrategy_ExactCount",
+          "count": 1},
+        "entityDeclarations": [
+          "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationentitytypes/spawn_dropship.json"]}],
+    "properties": [
+      {
+        "_Type_": "MissionProperty",
+        "missionVariableName": "SpawnOnRun_B",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Boolean",
+          "value": true}}],
+    "spawnedEntities": [],
+    "declaredObjectives": [],
+    "declaredVariables": [
+      {
+        "_Type_": "VariableDeclaration_LocationEntities",
+        "subsumptionVariableName": "DropshipLandingPoint_O",
+        "locationEntities": [
+          "_PointsTo_:ptr:1"]}]}}

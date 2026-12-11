@@ -1,0 +1,38 @@
+{
+  "_RecordName_": "InventoryContainer.backpack_utility_medium",
+  "_RecordId_": "936a645c-bc77-469d-8066-a7e882e100a6",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "InventoryContainer",
+    "excludedItemSubTypes": [
+      {
+        "_Type_": "InventoryContainerItemTypeFilter",
+        "itemType": "Char_Armor_Backpack",
+        "itemSubTypes": []},
+      {
+        "_Type_": "InventoryContainerItemTypeFilter",
+        "itemType": "Char_Clothing_Backpack",
+        "itemSubTypes": []},
+      {
+        "_Type_": "InventoryContainerItemTypeFilter",
+        "itemType": "Cargo",
+        "itemSubTypes": []},
+      {
+        "_Type_": "InventoryContainerItemTypeFilter",
+        "itemType": "Container",
+        "itemSubTypes": []},
+      {
+        "_Type_": "InventoryContainerItemTypeFilter",
+        "itemType": "Misc",
+        "itemSubTypes": [
+          "Mission"]}],
+    "interiorDimensions": {
+      "_Type_": "Vec3",
+      "x": 0.69,
+      "y": 0.93,
+      "z": 0.49},
+    "inventoryType": {
+      "_Type_": "InventoryClosedContainerType",
+      "capacity": {
+        "_Type_": "SMicroCargoUnit",
+        "microSCU": 127500}}}}

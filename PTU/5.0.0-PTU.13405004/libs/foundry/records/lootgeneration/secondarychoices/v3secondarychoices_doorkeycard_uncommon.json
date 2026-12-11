@@ -1,0 +1,43 @@
+{
+  "_RecordName_": "LootV3SecondaryChoicesSingleLayerRecord.V3SecondaryChoices_DoorKeycard_Uncommon",
+  "_RecordId_": "413e982a-b14a-45e0-8c58-83d8d99fe369",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "LootV3SecondaryChoicesSingleLayerRecord",
+    "choices": [
+      {
+        "_Type_": "LootV3SecondaryChoiceEntry",
+        "name": "Low",
+        "weight": 1.0,
+        "selector": {
+          "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+          "tags": {
+            "_Type_": "TagsDNFTerm",
+            "positiveTags": [
+              null],
+            "negativeTags": []}},
+        "subThemeModifier": null},
+      {
+        "_Type_": "LootV3SecondaryChoiceEntry",
+        "name": "Medium",
+        "weight": 1.0,
+        "selector": {
+          "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+          "tags": {
+            "_Type_": "TagsDNFTerm",
+            "positiveTags": [
+              null],
+            "negativeTags": []}},
+        "subThemeModifier": null},
+      {
+        "_Type_": "LootV3SecondaryChoiceEntry",
+        "name": "High",
+        "weight": 1.0,
+        "selector": {
+          "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+          "tags": {
+            "_Type_": "TagsDNFTerm",
+            "positiveTags": [
+              null],
+            "negativeTags": []}},
+        "subThemeModifier": null}]}}

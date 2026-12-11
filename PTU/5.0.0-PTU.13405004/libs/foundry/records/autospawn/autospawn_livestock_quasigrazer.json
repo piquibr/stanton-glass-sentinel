@@ -1,0 +1,24 @@
+{
+  "_RecordName_": "AutoSpawn.AutoSpawn_Livestock_QuasiGrazer",
+  "_RecordId_": "83ee9033-f69c-48c7-b646-d669663ebeec",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawn",
+    "autoSpawnData": {
+      "_Type_": "AutoSpawnData",
+      "class": {
+        "_Type_": "AutoSpawnTargetClass",
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/quasigrazer_livestock.json"},
+      "identity": null,
+      "initialActivity": "",
+      "onSpawnAssignment": null,
+      "minGroupSize": 1,
+      "maxGroupSize": 1,
+      "maxConcurrentSpawns": 1,
+      "maxSpawns": -1,
+      "minSpawnDelay": 1200.0,
+      "maxSpawnDelay": 1200.0,
+      "inventoryItems": [],
+      "entityTags": {
+        "_Type_": "TagList",
+        "tags": []}}}}

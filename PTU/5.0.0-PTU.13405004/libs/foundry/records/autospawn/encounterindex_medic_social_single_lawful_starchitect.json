@@ -1,0 +1,24 @@
+{
+  "_RecordName_": "EncounterIndex.EncounterIndex_Medic_Social_Single_Lawful_Starchitect",
+  "_RecordId_": "4d5394da-15ef-4a18-9726-25b9978d3e3d",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "EncounterIndex",
+    "encounters": [
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatEasy",
+        "autoSpawns": []},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatMedium",
+        "autoSpawns": []},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatHard",
+        "autoSpawns": []},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "SocialEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_medic_single.json"]}]}}

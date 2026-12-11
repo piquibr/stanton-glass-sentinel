@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "LocationResourceSlot.DataSabotage",
+  "_RecordId_": "243b7974-0860-4db0-aa08-735d94a9a1c2",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationResourceSlot",
+    "autoConsumeIfPlayerAtLocation": true,
+    "numberOfResourceSlotsPerEntity": 1}}

@@ -1,0 +1,24 @@
+{
+  "_RecordName_": "AutoSpawn.AutoSpawn_Templates",
+  "_RecordId_": "75c5308a-d447-46fd-b0a8-99f6ecb702ae",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawn",
+    "autoSpawnData": {
+      "_Type_": "AutoSpawnData",
+      "class": {
+        "_Type_": "AutoSpawnArchetype",
+        "archetype": []},
+      "identity": null,
+      "initialActivity": "",
+      "onSpawnAssignment": null,
+      "minGroupSize": -1,
+      "maxGroupSize": -1,
+      "maxConcurrentSpawns": 1,
+      "maxSpawns": -1,
+      "minSpawnDelay": -1.0,
+      "maxSpawnDelay": -1.0,
+      "inventoryItems": [],
+      "entityTags": {
+        "_Type_": "TagList",
+        "tags": []}}}}

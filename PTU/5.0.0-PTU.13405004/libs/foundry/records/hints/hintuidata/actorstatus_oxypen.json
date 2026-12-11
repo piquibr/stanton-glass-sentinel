@@ -1,0 +1,12 @@
+{
+  "_RecordName_": "HintUIData.ActorStatus_OxyPen",
+  "_RecordId_": "75adc424-b006-4d90-b956-5acd3507bf3d",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "HintUIData",
+    "TitleText": "@Hints_ActorStatusOxyPen_Title",
+    "BodyText": "@Hints_ActorStatusOxypenConsumeNoUndersuit",
+    "BodyTextGamePad": "@Hints_ActorStatusOxypenConsumeNoUndersuit",
+    "BodyTextJoystick": "@Hints_ActorStatusOxypenConsumeNoUndersuit",
+    "TitleImagePath": "",
+    "BodyImagePath": ""}}

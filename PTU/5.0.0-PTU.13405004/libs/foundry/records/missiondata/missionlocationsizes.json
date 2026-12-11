@@ -1,0 +1,27 @@
+{
+  "_RecordName_": "MissionLocationSizes.MissionLocationSizes",
+  "_RecordId_": "e5f47c85-f6c9-4cb9-969d-9f8a94b1095d",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "MissionLocationSizes",
+    "locationSizes": [
+      {
+        "_RecordId_": "45c4eca7-181f-4f67-9231-2c42e56c4246",
+        "_RecordName_": "MissionLocationSize.ExtraLarge",
+        "_Type_": "MissionLocationSize"},
+      {
+        "_RecordId_": "c5caa85f-a436-4613-98a1-f530c6b08371",
+        "_RecordName_": "MissionLocationSize.Large",
+        "_Type_": "MissionLocationSize"},
+      {
+        "_RecordId_": "9122a3a9-b4e1-44d9-85bb-a07eb2d8d478",
+        "_RecordName_": "MissionLocationSize.Medium",
+        "_Type_": "MissionLocationSize"},
+      {
+        "_RecordId_": "9aad4178-2716-49b3-ac6a-57ed24f8e5a3",
+        "_RecordName_": "MissionLocationSize.Small",
+        "_Type_": "MissionLocationSize"},
+      {
+        "_RecordId_": "7526273a-c04e-4822-94f9-a807671234f5",
+        "_RecordName_": "MissionLocationSize.ExtraSmall",
+        "_Type_": "MissionLocationSize"}]}}

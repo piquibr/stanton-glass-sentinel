@@ -1,0 +1,41 @@
+{
+  "_RecordName_": "CommsNotification.MCN_NineTails_MendoRen_Radiation_Taunt",
+  "_RecordId_": "038625ee-d1dd-41e3-9a11-7231fb31464f",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.743dbe70-30f5-4e67-b989-06ae6beac608",
+          "_RecordId_": "743dbe70-30f5-4e67-b989-06ae6beac608"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.1679444d-66d7-4d58-a712-0121e9df54c9",
+          "_RecordId_": "1679444d-66d7-4d58-a712-0121e9df54c9"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.4c856dbc-cd67-46cd-89bd-10d600e24b12",
+          "_RecordId_": "4c856dbc-cd67-46cd-89bd-10d600e24b12"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.4d48e667-3e89-4e91-a90b-5dcbb4e945a8",
+          "_RecordId_": "4d48e667-3e89-4e91-a90b-5dcbb4e945a8"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.016e2011-25c3-4a96-979d-8def1ab62003",
+          "_RecordId_": "016e2011-25c3-4a96-979d-8def1ab62003"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.baa1a7de-a6c9-4162-8b67-1906f649f120",
+          "_RecordId_": "baa1a7de-a6c9-4162-8b67-1906f649f120"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.5fc1d2aa-7987-4068-bd83-9135c8f1c081",
+          "_RecordId_": "5fc1d2aa-7987-4068-bd83-9135c8f1c081"}]},
+    "communicationName": "file://./../../../../../../../libs/foundry/records/communicationname/missioncommunications/soo/soo_mendoren_radiationtaunt.json",
+    "characterEntityClass": "file://./../../../../../../../libs/foundry/records/actor/actors/ninetails/pu_human-ninetails-superboss-male-mendoren.json",
+    "fakeCommsAudioEntityClass": null,
+    "stage": "file://./../../../../../../../libs/foundry/records/commsnotificationstages/cns_test.json"}}

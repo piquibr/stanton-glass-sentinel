@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "FactionIdentity.TestAutoSpawnFactionIdentity",
+  "_RecordId_": "4189474d-43cb-43e5-88ea-1a0a7d627637",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "FactionIdentity",
+    "name": "@LOC_UNINITIALIZED",
+    "description": "@LOC_EMPTY",
+    "factionTag": {
+      "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+      "_RecordName_": "Tag.a45f6533-982c-45dc-97ea-0166a3560617",
+      "_RecordId_": "a45f6533-982c-45dc-97ea-0166a3560617"},
+    "factionRef": "file://./../../../../libs/foundry/records/factions/faction_unlawful_genericoutlaws.json",
+    "securityNetworkRef": "file://./../../../../libs/foundry/records/lawsystem/securitynetwork/manifests/generic/snm_wholelocation_shootonsight.json",
+    "encounterPresetWeights": [],
+    "lootPoolThemeTags": []}}

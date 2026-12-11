@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.SurveyLocation_POI",
+  "_RecordId_": "1011d3a5-3a3a-473c-a1f9-a43e30467ba5",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.a4bf4e30-35b1-41b2-a9bb-91724933f3d0",
+          "_RecordId_": "a4bf4e30-35b1-41b2-a9bb-91724933f3d0"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": null}}

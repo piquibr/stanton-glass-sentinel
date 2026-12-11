@@ -1,0 +1,19 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Criminal_Medium_Shotgun_Elite_DoorAccessKeycard_FirstLegion",
+  "_RecordId_": "a109022d-4bea-4840-ad64-a24d3e0330fc",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 50.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_medium_shotgun_elite_dooraccesskeycard_firstlegion.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 35.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_medium_shotgun_elite_dooraccesskeycard_firstlegion_mediumsec.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 15.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_medium_shotgun_elite_dooraccesskeycard_firstlegion_highsec.json"}]}}

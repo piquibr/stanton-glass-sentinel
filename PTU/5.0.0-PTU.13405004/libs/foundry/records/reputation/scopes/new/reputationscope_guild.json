@@ -1,0 +1,20 @@
+{
+  "_RecordName_": "SReputationScopeParams.ReputationScope_Guild",
+  "_RecordId_": "2388f501-10f0-4d99-87be-1d949fd62236",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "SReputationScopeParams",
+    "scopeName": "Guild",
+    "displayName": "@mobiGlas_Reputation_Standing",
+    "description": "@LOC_PLACEHOLDER",
+    "icon": "",
+    "standingMap": {
+      "_Type_": "SReputationStandingMapParams",
+      "reputationCeiling": 5051,
+      "initialReputation": 0,
+      "standings": [
+        "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_00.json",
+        "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_01.json",
+        "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_02.json",
+        "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_03.json",
+        "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_04.json"]}}}
