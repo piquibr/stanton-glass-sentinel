@@ -1,0 +1,4222 @@
+{
+  "esquema": 1,
+  "canal": "PTU",
+  "de": {
+    "versao": "5.0.0-PTU.13350365",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13350365",
+      "pasta": "PTU/5.0.0-PTU.13350365",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.203.46557",
+        "BuildDateStamp": "Thu Dec 03 2026",
+        "BuildId": "b359baba-436e-4d74-aedb-be1b3c6a8b70",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": "13189109"
+      },
+      "data_p4k": {
+        "bytes": 165192331264,
+        "modificado": "2026-12-04 14:54 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-04",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66399,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3404792719
+      }
+    }
+  },
+  "para": {
+    "versao": "5.0.0-PTU.13359551",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13359551",
+      "pasta": "PTU/5.0.0-PTU.13359551",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.203.55743",
+        "BuildDateStamp": "Fri Dec 04 2026",
+        "BuildId": "4e7b04db-04e6-4e66-9e19-36c0727b9eb1",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": "13189109"
+      },
+      "data_p4k": {
+        "bytes": 168131932160,
+        "modificado": "2026-12-05 09:42 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-05",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66438,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3405074291
+      }
+    }
+  },
+  "gerado": "2026-12-12T15:57:00Z",
+  "totais": {
+    "novos": 40,
+    "removidos": 1,
+    "alterados": 454,
+    "mudancas_comuns": 30,
+    "registros_com_mudanca_propria": 137,
+    "arquivos_git": 497
+  },
+  "categorias": [
+    {
+      "categoria": "actor/actors",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 324
+    },
+    {
+      "categoria": "entities/scitem",
+      "novos": 3,
+      "removidos": 0,
+      "alterados": 45
+    },
+    {
+      "categoria": "aiprofile/skills",
+      "novos": 32,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "reputation/standings",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 25
+    },
+    {
+      "categoria": "loadoutkits/pu_loadoutbundles",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 24
+    },
+    {
+      "categoria": "contracts/contracttemplates",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 8
+    },
+    {
+      "categoria": "tintpalettes/locations",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 7
+    },
+    {
+      "categoria": "aiprofile",
+      "novos": 5,
+      "removidos": 1,
+      "alterados": 0
+    },
+    {
+      "categoria": "reputation/rewards",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 6
+    },
+    {
+      "categoria": "reputation/scopes",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 6
+    },
+    {
+      "categoria": "ammoparams/fps",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 4
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 2
+    },
+    {
+      "categoria": "entities/groundvehicles",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 2
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    }
+  ],
+  "novos": [
+    {
+      "arquivo": "aiprofile_inexperienced",
+      "categoria": "aiprofile"
+    },
+    {
+      "arquivo": "aiprofile_seasoned",
+      "categoria": "aiprofile"
+    },
+    {
+      "arquivo": "aiprofile_specops",
+      "categoria": "aiprofile"
+    },
+    {
+      "arquivo": "aiprofile_template",
+      "categoria": "aiprofile"
+    },
+    {
+      "arquivo": "aiprofile_veteran",
+      "categoria": "aiprofile"
+    },
+    {
+      "arquivo": "v2_captain_inexperienced",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_captain_seasoned",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_captain_specops",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_captain_veteran",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_clothing_pistol_inexperienced",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_clothing_pistol_seasoned",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_clothing_pistol_specops",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_clothing_pistol_veteran",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_heavy_lmg_inexperienced",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_heavy_lmg_seasoned",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_heavy_lmg_specops",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_heavy_lmg_veteran",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_light_smg_inexperienced",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_light_smg_seasoned",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_light_smg_specops",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_light_smg_veteran",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_light_sniper_inexperienced",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_light_sniper_seasoned",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_light_sniper_specops",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_light_sniper_veteran",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_medium_glauncher_inexperienced",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_medium_glauncher_seasoned",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_medium_glauncher_specops",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_medium_glauncher_veteran",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_medium_rifle_inexperienced",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_medium_rifle_seasoned",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_medium_rifle_specops",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_medium_rifle_veteran",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_medium_shotgun_inexperienced",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_medium_shotgun_seasoned",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_medium_shotgun_specops",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "v2_medium_shotgun_veteran",
+      "categoria": "aiprofile/skills"
+    },
+    {
+      "arquivo": "controlpanel_ship_doorcontrol_rsi_constellation_16x9",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "controlpanel_ship_doorcontrol_rsi_constellation_16x9_longrange",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "controlpanel_ship_doorcontrol_rsi_constellation_9x16",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    }
+  ],
+  "removidos": [
+    {
+      "arquivo": "baseaiprofile_elite",
+      "categoria": "aiprofile"
+    }
+  ],
+  "comuns": [
+    {
+      "categoria": "actor/actors",
+      "n": 112,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].profile",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/baseaiprofile.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/aiprofile_seasoned.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 100,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].profile",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/baseaiprofile.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/aiprofile_veteran.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 84,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].profile",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/baseaiprofile.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/aiprofile_inexperienced.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 35,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityComponentCarryableParams].carryableStatesParams.equippedToSuitState",
+        "t": "~",
+        "de": "_PointsTo_:ptr:9",
+        "para": null
+      },
+      "exemplos": [
+        "ASD Data Drive",
+        "ASD Secure Drive",
+        "ASD Memory Drive",
+        "Data Drive",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "QV Airlock Access Card",
+        "Decryption Key",
+        "OLP Storage Keycard",
+        "Laser Activation Keycard",
+        "OLP Supervisor Keycard",
+        "PAF Maintenance Keycard",
+        "PAF Security Keycard",
+        "QV Secure Storage Keycard",
+        "<= PLACEHOLDER =>",
+        "Solanki Inverter Code",
+        "Hartmoore Inverter Code",
+        "Cargo Barge Inverter Code",
+        "Storage Container Access Card",
+        "Specimen Cache Access: Lazarus Complex",
+        "Maintenance Access: Farro Data Center",
+        "Infirmary Access: Lazarus Complex",
+        "Data Processing Access: Farro Data Center",
+        "<= PLACEHOLDER =>",
+        "Carry",
+        "ASD Access Card: Excavation",
+        "Security Pass Lvl. 03",
+        "Security Pass Lvl. 01",
+        "Security Pass Lvl. 02",
+        "Data Drive",
+        "Virus Blade"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 35,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.InteractionPoints[SInteractionPointParams].Interactions[]",
+        "t": "-",
+        "de": "{\"_Type_\":\"SInteractionParams\"}"
+      },
+      "exemplos": [
+        "ASD Data Drive",
+        "ASD Secure Drive",
+        "ASD Memory Drive",
+        "Data Drive",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "QV Airlock Access Card",
+        "Decryption Key",
+        "OLP Storage Keycard",
+        "Laser Activation Keycard",
+        "OLP Supervisor Keycard",
+        "PAF Maintenance Keycard",
+        "PAF Security Keycard",
+        "QV Secure Storage Keycard",
+        "<= PLACEHOLDER =>",
+        "Solanki Inverter Code",
+        "Hartmoore Inverter Code",
+        "Cargo Barge Inverter Code",
+        "Storage Container Access Card",
+        "Specimen Cache Access: Lazarus Complex",
+        "Maintenance Access: Farro Data Center",
+        "Infirmary Access: Lazarus Complex",
+        "Data Processing Access: Farro Data Center",
+        "<= PLACEHOLDER =>",
+        "Carry",
+        "ASD Access Card: Excavation",
+        "Security Pass Lvl. 03",
+        "Security Pass Lvl. 01",
+        "Security Pass Lvl. 02",
+        "Data Drive",
+        "Virus Blade"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 35,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SInteractionStateMachineParams].StateTypes[SInteractionStateType].States[]",
+        "t": "-",
+        "de": "{\"_Type_\":\"SInteractionState\"}"
+      },
+      "exemplos": [
+        "ASD Data Drive",
+        "ASD Secure Drive",
+        "ASD Memory Drive",
+        "Data Drive",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "QV Airlock Access Card",
+        "Decryption Key",
+        "OLP Storage Keycard",
+        "Laser Activation Keycard",
+        "OLP Supervisor Keycard",
+        "PAF Maintenance Keycard",
+        "PAF Security Keycard",
+        "QV Secure Storage Keycard",
+        "<= PLACEHOLDER =>",
+        "Solanki Inverter Code",
+        "Hartmoore Inverter Code",
+        "Cargo Barge Inverter Code",
+        "Storage Container Access Card",
+        "Specimen Cache Access: Lazarus Complex",
+        "Maintenance Access: Farro Data Center",
+        "Infirmary Access: Lazarus Complex",
+        "Data Processing Access: Farro Data Center",
+        "<= PLACEHOLDER =>",
+        "Carry",
+        "ASD Access Card: Excavation",
+        "Security Pass Lvl. 03",
+        "Security Pass Lvl. 01",
+        "Security Pass Lvl. 02",
+        "Data Drive",
+        "Virus Blade"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 35,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SInteractionStateMachineParams].StateTypes[SInteractionStateType].States[]",
+        "t": "+",
+        "para": "{\"_Type_\":\"SInteractionState\"}"
+      },
+      "exemplos": [
+        "ASD Data Drive",
+        "ASD Secure Drive",
+        "ASD Memory Drive",
+        "Data Drive",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "QV Airlock Access Card",
+        "Decryption Key",
+        "OLP Storage Keycard",
+        "Laser Activation Keycard",
+        "OLP Supervisor Keycard",
+        "PAF Maintenance Keycard",
+        "PAF Security Keycard",
+        "QV Secure Storage Keycard",
+        "<= PLACEHOLDER =>",
+        "Solanki Inverter Code",
+        "Hartmoore Inverter Code",
+        "Cargo Barge Inverter Code",
+        "Storage Container Access Card",
+        "Specimen Cache Access: Lazarus Complex",
+        "Maintenance Access: Farro Data Center",
+        "Infirmary Access: Lazarus Complex",
+        "Data Processing Access: Farro Data Center",
+        "<= PLACEHOLDER =>",
+        "Carry",
+        "ASD Access Card: Excavation",
+        "Security Pass Lvl. 03",
+        "Security Pass Lvl. 01",
+        "Security Pass Lvl. 02",
+        "Data Drive",
+        "Virus Blade"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 28,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].profile",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/baseaiprofile.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/aiprofile_specops.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 27,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityComponentCarryableParams].equipToItemportInteraction",
+        "t": "~",
+        "de": "_PointsTo_:ptr:4",
+        "para": null
+      },
+      "exemplos": [
+        "Data Drive",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "QV Airlock Access Card",
+        "Decryption Key",
+        "OLP Storage Keycard",
+        "Laser Activation Keycard",
+        "OLP Supervisor Keycard",
+        "PAF Maintenance Keycard",
+        "PAF Security Keycard",
+        "QV Secure Storage Keycard",
+        "<= PLACEHOLDER =>",
+        "Specimen Cache Access: Lazarus Complex",
+        "Maintenance Access: Farro Data Center",
+        "Infirmary Access: Lazarus Complex",
+        "Data Processing Access: Farro Data Center",
+        "<= PLACEHOLDER =>",
+        "Carry",
+        "ASD Access Card: Excavation",
+        "Security Pass Lvl. 03",
+        "Security Pass Lvl. 01",
+        "Security Pass Lvl. 02",
+        "Data Drive",
+        "Virus Blade"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 27,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityComponentCarryableParams].offHandEquipToItemportInteraction",
+        "t": "~",
+        "de": "_PointsTo_:ptr:5",
+        "para": null
+      },
+      "exemplos": [
+        "Data Drive",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "QV Airlock Access Card",
+        "Decryption Key",
+        "OLP Storage Keycard",
+        "Laser Activation Keycard",
+        "OLP Supervisor Keycard",
+        "PAF Maintenance Keycard",
+        "PAF Security Keycard",
+        "QV Secure Storage Keycard",
+        "<= PLACEHOLDER =>",
+        "Specimen Cache Access: Lazarus Complex",
+        "Maintenance Access: Farro Data Center",
+        "Infirmary Access: Lazarus Complex",
+        "Data Processing Access: Farro Data Center",
+        "<= PLACEHOLDER =>",
+        "Carry",
+        "ASD Access Card: Excavation",
+        "Security Pass Lvl. 03",
+        "Security Pass Lvl. 01",
+        "Security Pass Lvl. 02",
+        "Data Drive",
+        "Virus Blade"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 27,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.SharedInteractions[]",
+        "t": "-",
+        "de": "{\"_Type_\":\"SSharedInteractionParams\",\"Name\":\"Equip\"}"
+      },
+      "exemplos": [
+        "Data Drive",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "QV Airlock Access Card",
+        "Decryption Key",
+        "OLP Storage Keycard",
+        "Laser Activation Keycard",
+        "OLP Supervisor Keycard",
+        "PAF Maintenance Keycard",
+        "PAF Security Keycard",
+        "QV Secure Storage Keycard",
+        "<= PLACEHOLDER =>",
+        "Specimen Cache Access: Lazarus Complex",
+        "Maintenance Access: Farro Data Center",
+        "Infirmary Access: Lazarus Complex",
+        "Data Processing Access: Farro Data Center",
+        "<= PLACEHOLDER =>",
+        "Carry",
+        "ASD Access Card: Excavation",
+        "Security Pass Lvl. 03",
+        "Security Pass Lvl. 01",
+        "Security Pass Lvl. 02",
+        "Data Drive",
+        "Virus Blade"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 27,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.SharedInteractions[]",
+        "t": "-",
+        "de": "{\"_Type_\":\"SSharedInteractionParams\",\"Name\":\"OffHandEquip\"}"
+      },
+      "exemplos": [
+        "Data Drive",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "QV Airlock Access Card",
+        "Decryption Key",
+        "OLP Storage Keycard",
+        "Laser Activation Keycard",
+        "OLP Supervisor Keycard",
+        "PAF Maintenance Keycard",
+        "PAF Security Keycard",
+        "QV Secure Storage Keycard",
+        "<= PLACEHOLDER =>",
+        "Specimen Cache Access: Lazarus Complex",
+        "Maintenance Access: Farro Data Center",
+        "Infirmary Access: Lazarus Complex",
+        "Data Processing Access: Farro Data Center",
+        "<= PLACEHOLDER =>",
+        "Carry",
+        "ASD Access Card: Excavation",
+        "Security Pass Lvl. 03",
+        "Security Pass Lvl. 01",
+        "Security Pass Lvl. 02",
+        "Data Drive",
+        "Virus Blade"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 24,
+      "mudanca": {
+        "c": "_RecordTag_",
+        "t": "~",
+        "de": "Unknown",
+        "para": "TechDesign"
+      },
+      "exemplos": [
+        "ASD Data Drive",
+        "ASD Secure Drive",
+        "ASD Memory Drive",
+        "Data Drive",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "QV Airlock Access Card",
+        "Decryption Key",
+        "OLP Storage Keycard",
+        "Laser Activation Keycard",
+        "OLP Supervisor Keycard",
+        "PAF Maintenance Keycard",
+        "PAF Security Keycard",
+        "<= PLACEHOLDER =>",
+        "Specimen Cache Access: Lazarus Complex",
+        "Maintenance Access: Farro Data Center",
+        "Infirmary Access: Lazarus Complex",
+        "Data Processing Access: Farro Data Center",
+        "<= PLACEHOLDER =>",
+        "Carry",
+        "ASD Access Card: Excavation"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 20,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/aggressive.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_smg_seasoned.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 20,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/generic_sentry.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_sniper_seasoned.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 20,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/juggernaut.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_heavy_lmg_seasoned.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 20,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/pusheroveride_reckless.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_shotgun_seasoned.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 20,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_rifle_seasoned.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 17,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/generic_sentry.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_sniper_veteran.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 17,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/juggernaut.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_heavy_lmg_veteran.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 17,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_rifle_veteran.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 16,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/aggressive.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_smg_veteran.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 16,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/pusheroveride_reckless.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_shotgun_veteran.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/aggressive.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_smg_inexperienced.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/generic_sentry.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_sniper_inexperienced.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/juggernaut.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_heavy_lmg_inexperienced.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/pusheroveride_reckless.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_shotgun_inexperienced.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+        "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_rifle_inexperienced.json"
+      },
+      "exemplos": [
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human",
+        "Human"
+      ]
+    },
+    {
+      "categoria": "loadoutkits/pu_loadoutbundles",
+      "n": 12,
+      "mudanca": {
+        "c": "_RecordValue_.GroupedLoadouts[]",
+        "t": "-",
+        "de": "{\"_Type_\":\"SGroupedLoadouts\"}"
+      },
+      "exemplos": [
+        "v2_loadoutassortment_light_criminal_firstlegion",
+        "v2_loadoutassortment_light_criminal_genericoutlaws",
+        "v2_loadoutassortment_light_criminal_moraine",
+        "v2_loadoutassortment_light_criminal_ninetails",
+        "v2_loadoutassortment_light_criminal_salamanders",
+        "v2_loadoutassortment_light_criminal_shatteredblade",
+        "v2_loadoutassortment_light_genericlawful",
+        "v2_loadoutassortment_light_lawful_covalex",
+        "v2_loadoutassortment_light_lawful_foxwell",
+        "v2_loadoutassortment_light_lawful_peoplesalliance",
+        "v2_loadoutassortment_light_lawful_rayari",
+        "v2_loadoutassortment_light_lawful_shubin"
+      ]
+    },
+    {
+      "categoria": "loadoutkits/pu_loadoutbundles",
+      "n": 12,
+      "mudanca": {
+        "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Requirement",
+        "t": "~",
+        "de": null,
+        "para": "{\"_Type_\":\"SLoadoutRequirementTags\"}"
+      },
+      "exemplos": [
+        "v2_loadoutassortment_medium_criminal_firstlegion",
+        "v2_loadoutassortment_medium_criminal_genericoutlaws",
+        "v2_loadoutassortment_medium_criminal_moraine",
+        "v2_loadoutassortment_medium_criminal_ninetails",
+        "v2_loadoutassortment_medium_criminal_salamanders",
+        "v2_loadoutassortment_medium_criminal_shatteredblade",
+        "v2_loadoutassortment_medium_genericlawful",
+        "v2_loadoutassortment_medium_lawful_covalex",
+        "v2_loadoutassortment_medium_lawful_foxwell",
+        "v2_loadoutassortment_medium_lawful_peoplesalliance",
+        "v2_loadoutassortment_medium_lawful_rayari",
+        "v2_loadoutassortment_medium_lawful_shubin"
+      ]
+    }
+  ],
+  "registros": [
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_captain_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_captain_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_captain_genericoutlaws",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_captain_inexperienced.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_captain_moraine",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_captain_seasoned.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_captain_ninetails",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_captain_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_captain_ninetails_soocachekeycard",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_captain_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_captain_salamanders",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_captain_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_captain_salamanders_rcdsecurestoragekeycard",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_captain_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_captain_shatteredblade",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/juggernaut_pusher.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_captain_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_captain_shatteredblade_wtndecryptionkeycard",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/juggernaut_pusher.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_captain_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_clothing_pistol_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_clothing_pistol_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_clothing_pistol_genericoutlaws",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_clothing_pistol_inexperienced.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_clothing_pistol_moraine",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_clothing_pistol_seasoned.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_clothing_pistol_ninetails",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_clothing_pistol_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_clothing_pistol_salamanders",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_clothing_pistol_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_clothing_pistol_shatteredblade",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_clothing_pistol_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_heavy_lmg_elite_dooraccesskeycard_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/juggernaut.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_heavy_lmg_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_heavy_lmg_elite_dooraccesskeycard_firstlegion_highsec",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/juggernaut.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_heavy_lmg_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_heavy_lmg_elite_dooraccesskeycard_firstlegion_mediumsec",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/juggernaut.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_heavy_lmg_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_heavy_lmg_elite_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/juggernaut.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_heavy_lmg_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_heavy_lmg_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/juggernaut.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_heavy_lmg_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_light_smg_elite_dooraccesskeycard_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/aggressive.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_smg_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_light_smg_elite_dooraccesskeycard_firstlegion_highsec",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/aggressive.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_smg_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_light_smg_elite_dooraccesskeycard_firstlegion_mediumsec",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/aggressive.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_smg_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_light_smg_elite_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/aggressive.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_smg_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_light_smg_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/aggressive.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_smg_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_light_smg_salamanders",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/techie.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_smg_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_light_sniper_elite_dooraccesskeycard_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/generic_sentry.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_sniper_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_light_sniper_elite_dooraccesskeycard_firstlegion_highsec",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/generic_sentry.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_sniper_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_light_sniper_elite_dooraccesskeycard_firstlegion_mediumsec",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/generic_sentry.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_sniper_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_light_sniper_elite_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/generic_sentry.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_sniper_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_light_sniper_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/generic_sentry.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_light_sniper_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_glauncher_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_glauncher_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_glauncher_genericoutlaws",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_glauncher_inexperienced.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_glauncher_moraine",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_glauncher_seasoned.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_glauncher_ninetails",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_glauncher_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_glauncher_salamanders",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_glauncher_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_glauncher_shatteredblade",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_glauncher_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_rifle_elite_dooraccesskeycard_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_rifle_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_rifle_elite_dooraccesskeycard_firstlegion_highsec",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_rifle_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_rifle_elite_dooraccesskeycard_firstlegion_mediumsec",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_rifle_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_rifle_elite_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_rifle_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_rifle_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_rifle_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_shotgun_elite_dooraccesskeycard_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/pusheroveride_reckless.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_shotgun_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_shotgun_elite_dooraccesskeycard_firstlegion_highsec",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/pusheroveride_reckless.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_shotgun_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_shotgun_elite_dooraccesskeycard_firstlegion_mediumsec",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/pusheroveride_reckless.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_shotgun_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_shotgun_elite_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/pusheroveride_reckless.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_shotgun_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_shotgun_firstlegion",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/pusheroveride_reckless.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_shotgun_specops.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_criminal_medium_shotgun_salamanders",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/cqc.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_shotgun_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_captain_covalex",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_captain_seasoned.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_captain_foxwell",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_captain_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_captain_genericlawful",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_captain_inexperienced.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_captain_peoplesalliance",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_captain_inexperienced.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_captain_rayari",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_captain_seasoned.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_captain_shubin",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/soldier.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_captain_seasoned.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_clothing_pistol_covalex",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_clothing_pistol_seasoned.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_clothing_pistol_foxwell",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_clothing_pistol_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_clothing_pistol_genericlawful",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_clothing_pistol_inexperienced.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_clothing_pistol_peoplesalliance",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_clothing_pistol_inexperienced.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_clothing_pistol_rayari",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_clothing_pistol_seasoned.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_clothing_pistol_shubin",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_clothing_pistol_seasoned.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_medium_glauncher_covalex",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_glauncher_seasoned.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_medium_glauncher_foxwell",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_glauncher_veteran.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_medium_glauncher_genericlawful",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_glauncher_inexperienced.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_medium_glauncher_peoplesalliance",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_glauncher_inexperienced.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_medium_glauncher_rayari",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_glauncher_seasoned.json"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "v2_combatant_lawful_medium_glauncher_shubin",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAISkillsComponentParams].skills",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/aiprofile/skills/defaultskillslist.json",
+          "para": "file://./../../../../../libs/foundry/records/aiprofile/skills/v2_medium_glauncher_seasoned.json"
+        }
+      ]
+    },
+    {
+      "categoria": "ammoparams/fps",
+      "arquivo": "apar_special_ballistic_01_ammo_20mm",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.projectileParams.detonationParams.explosionParams.effect.path",
+          "t": "~",
+          "de": "14263f7e-cb75-f03d-17e1-f05dd54e5306|Environments/Generic/Generic_Explosions.LT_EXPLOSIONS.lt_explosion_single_1m3_once_1",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.projectileParams.detonationParams.explosionParams.customMaterialEffect",
+          "t": "~",
+          "de": "",
+          "para": "ammo_fps_ballistic_20mm_special"
+        }
+      ]
+    },
+    {
+      "categoria": "ammoparams/fps",
+      "arquivo": "behr_glauncher_ballistic_ammo_01_40mm",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.projectileParams.detonationParams.explosionParams.customMaterialEffect",
+          "t": "~",
+          "de": "glauncher_ballistic",
+          "para": "ammo_fps_behr_ballistic_glauncher"
+        },
+        {
+          "c": "_RecordValue_.projectileParams.visualParams.hitEffect",
+          "t": "~",
+          "de": "",
+          "para": "ammo_fps_behr_ballistic_glauncher"
+        }
+      ]
+    },
+    {
+      "categoria": "ammoparams/fps",
+      "arquivo": "ksar_pistol_energy_01_ammo_plasma",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.projectileParams.detonationParams.explosionParams.effect.path",
+          "t": "~",
+          "de": "2bed05d4-71d7-95a6-7f79-4082f6ea9d48|FPS_Weapons/Ammo/weapons_grenade_ksar_plasma.grenade_ksar_plasma",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.projectileParams.detonationParams.explosionParams.failedEffect.path",
+          "t": "~",
+          "de": "2bed05d4-71d7-95a6-7f79-4082f6ea9d48|FPS_Weapons/Ammo/weapons_grenade_ksar_plasma.grenade_ksar_plasma",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.projectileParams.detonationParams.explosionParams.customMaterialEffect",
+          "t": "~",
+          "de": "",
+          "para": "ammo_fps_ksar_plasma_grenade_01"
+        },
+        {
+          "c": "_RecordValue_.projectileParams.visualParams.hitEffect",
+          "t": "~",
+          "de": "",
+          "para": "ammo_fps_ksar_plasma_grenade_01"
+        }
+      ]
+    },
+    {
+      "categoria": "ammoparams/fps",
+      "arquivo": "none_special_ballistic_01_ammo_fps",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.projectileParams.detonationParams.explosionParams.effect.path",
+          "t": "~",
+          "de": "cce0d7b1-a94a-f002-3656-124946761f09|FPS_Weapons/Ammo/weapons_ammo_none_special_rlauncher_01.none_special_rocket_explosion",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.projectileParams.detonationParams.explosionParams.failedEffect.path",
+          "t": "~",
+          "de": "f959c12c-e4a2-f4a1-6331-fa66a8483681|FPS_Weapons/Ammo/weapons_ammo_none_special_rlauncher_01.fail.fail_explosion",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.projectileParams.detonationParams.explosionParams.customMaterialEffect",
+          "t": "~",
+          "de": "",
+          "para": "ammo_fps_none_ballistic_special"
+        },
+        {
+          "c": "_RecordValue_.projectileParams.visualParams.hitEffect",
+          "t": "~",
+          "de": "ammo_none_special_ballistic",
+          "para": "ammo_fps_none_ballistic_special"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "cornerstone_developments_careerboard",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "eckhartsecurity_careerboard",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reward",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_veryeasy.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_easy.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reward",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_easy.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_veryeasy.json"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contracttemplates",
+      "arquivo": "defenddestructibleentities",
+      "nome": "<= UNINITIALIZED =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contracttemplates",
+      "arquivo": "defendentitesandescort_1phase_from",
+      "nome": "<= UNINITIALIZED =>",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contracttemplates",
+      "arquivo": "defendentitesandescort_1phase_to",
+      "nome": "<= UNINITIALIZED =>",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contracttemplates",
+      "arquivo": "defendentitesandescort_2phases",
+      "nome": "<= UNINITIALIZED =>",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contracttemplates",
+      "arquivo": "defendentitesandescort_3phases",
+      "nome": "<= UNINITIALIZED =>",
+      "total_mudancas": 5,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contracttemplates",
+      "arquivo": "defendentitesandescort_4phases",
+      "nome": "<= UNINITIALIZED =>",
+      "total_mudancas": 6,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].childMissionPhases[ChildMissionPhase].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contracttemplates",
+      "arquivo": "defendlocationspace",
+      "nome": "Distress Beacon",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contracttemplates",
+      "arquivo": "defendlocationspace_hangar",
+      "nome": "Distress Beacon",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].objectiveHandler.allPlayersLeftGracePeriod",
+          "t": "~",
+          "de": 0.2,
+          "para": 180.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/groundvehicles",
+      "arquivo": "grin_mdc",
+      "nome": "Greycat MDC",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_extinguisher].AttachmentImplementation.Helper.Helper.Offset.Position.y",
+          "t": "~",
+          "de": 0.0,
+          "para": -0.038
+        }
+      ]
+    },
+    {
+      "categoria": "entities/groundvehicles",
+      "arquivo": "grin_mtc",
+      "nome": "Greycat MTC",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_extinguisher].AttachmentImplementation.Helper.Helper.Offset.Position.y",
+          "t": "~",
+          "de": 0.0,
+          "para": -0.038
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "apar_special_ballistic_02_missile",
+      "nome": "Animus Missile",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.effect.path",
+          "t": "~",
+          "de": "c4aa7067-c27d-cc1a-688f-2a573aa73a54|FPS_Weapons/Ammo/Weapons_Ammo_APAR_Animus_Rocket.Impact",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.failedEffect.path",
+          "t": "~",
+          "de": "c4aa7067-c27d-cc1a-688f-2a573aa73a54|FPS_Weapons/Ammo/Weapons_Ammo_APAR_Animus_Rocket.Impact",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.customMaterialEffect",
+          "t": "~",
+          "de": "",
+          "para": "ammo_fps_apar_ballistic_special_02"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "behr_gren_frag_01",
+      "nome": "MK-4 Frag Grenade",
+      "total_mudancas": 6,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[EntityComponentTriggerableDevicesParams].triggers[Pre explosion].behavior.explosionParams.effect.path",
+          "t": "~",
+          "de": "92908653-105b-0f26-70d4-8ea9c0887e52|FPS_Weapons/Ammo/Weapons_Grenade_MK4_Frag.Explosions.Frag_Grenade1",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[EntityComponentTriggerableDevicesParams].triggers[Pre explosion].behavior.explosionParams.failedEffect.path",
+          "t": "~",
+          "de": "92908653-105b-0f26-70d4-8ea9c0887e52|FPS_Weapons/Ammo/Weapons_Grenade_MK4_Frag.Explosions.Frag_Grenade1",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[EntityComponentTriggerableDevicesParams].triggers[Pre explosion].behavior.explosionParams.customMaterialEffect",
+          "t": "~",
+          "de": "",
+          "para": "ammo_fps_behr_gren_frag_01"
+        },
+        {
+          "c": "_RecordValue_.Components[EntityComponentTriggerableDevicesParams].aiTriggers[Explosion Timer].behavior.explosionParams.effect.path",
+          "t": "~",
+          "de": "92908653-105b-0f26-70d4-8ea9c0887e52|FPS_Weapons/Ammo/Weapons_Grenade_MK4_Frag.Explosions.Frag_Grenade1",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[EntityComponentTriggerableDevicesParams].aiTriggers[Explosion Timer].behavior.explosionParams.failedEffect.path",
+          "t": "~",
+          "de": "92908653-105b-0f26-70d4-8ea9c0887e52|FPS_Weapons/Ammo/Weapons_Grenade_MK4_Frag.Explosions.Frag_Grenade1",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[EntityComponentTriggerableDevicesParams].aiTriggers[Explosion Timer].behavior.explosionParams.customMaterialEffect",
+          "t": "~",
+          "de": "",
+          "para": "ammo_fps_behr_gren_frag_01"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_rdt_vlk_egg",
+      "nome": "Irradiated Valakkar Egg",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SDegradationParams].accumulators[SWearAccumulatorParams].MaxLifetimeHours",
+          "t": "~",
+          "de": 0.25,
+          "para": 1.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_rn_noroomconnector_breachable_openclose_constellation_mk5_personnel",
+      "nome": "Door",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../../libs/foundry/records/entities/scitem/doors/controlpanel_screen_doorcontrol_9x16_elevator_updown.json",
+          "para": "file://./../../../../../../libs/foundry/records/entities/scitem/controlpanels/controlpanel_ship_doorcontrol_rsi_constellation_9x16.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../../libs/foundry/records/entities/scitem/doors/controlpanel_screen_doorcontrol_9x16_elevator_updown.json",
+          "para": "file://./../../../../../../libs/foundry/records/entities/scitem/controlpanels/controlpanel_ship_doorcontrol_rsi_constellation_9x16.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../../libs/foundry/records/entities/scitem/doors/controlpanel_screen_doorcontrol_16x9_elevator_longrange.json",
+          "para": "file://./../../../../../../libs/foundry/records/entities/scitem/controlpanels/controlpanel_ship_doorcontrol_rsi_constellation_16x9_longrange.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_rn_roomconnector_breachable_openclose_constellation_mk5_cargo_lift",
+      "nome": "Door",
+      "total_mudancas": 10,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../../libs/foundry/records/entities/scitem/doors/controlpanel_screen_doorcontrol_9x16_elevator_updown.json",
+          "para": "file://./../../../../../../libs/foundry/records/entities/scitem/controlpanels/controlpanel_ship_doorcontrol_rsi_constellation_9x16.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../../libs/foundry/records/entities/scitem/doors/controlpanel_screen_doorcontrol_16x9_elevator_updown.json",
+          "para": "file://./../../../../../../libs/foundry/records/entities/scitem/controlpanels/controlpanel_ship_doorcontrol_rsi_constellation_16x9.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../../libs/foundry/records/entities/scitem/doors/controlpanel_screen_doorcontrol_16x9_elevator_longrange.json",
+          "para": "file://./../../../../../../libs/foundry/records/entities/scitem/controlpanels/controlpanel_ship_doorcontrol_rsi_constellation_16x9.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../../libs/foundry/records/entities/scitem/doors/controlpanel_screen_doorcontrol_16x9_elevator_longrange.json",
+          "para": "file://./../../../../../../libs/foundry/records/entities/scitem/controlpanels/controlpanel_ship_doorcontrol_rsi_constellation_16x9_longrange.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../../libs/foundry/records/entities/scitem/doors/controlpanel_screen_doorcontrol_16x9_elevator_longrange.json",
+          "para": "file://./../../../../../../libs/foundry/records/entities/scitem/controlpanels/controlpanel_ship_doorcontrol_rsi_constellation_16x9_longrange.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../../libs/foundry/records/entities/scitem/doors/controlpanel_screen_doorcontrol_16x9_elevator_longrange.json",
+          "para": "file://./../../../../../../libs/foundry/records/entities/scitem/controlpanels/controlpanel_ship_doorcontrol_rsi_constellation_16x9_longrange.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../../libs/foundry/records/entities/scitem/doors/controlpanel_screen_doorcontrol_16x9_elevator_longrange.json",
+          "para": "file://./../../../../../../libs/foundry/records/entities/scitem/controlpanels/controlpanel_ship_doorcontrol_rsi_constellation_16x9_longrange.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../../libs/foundry/records/entities/scitem/doors/controlpanel_screen_doorcontrol_9x16_elevator_updown.json",
+          "para": "file://./../../../../../../libs/foundry/records/entities/scitem/controlpanels/controlpanel_ship_doorcontrol_rsi_constellation_9x16.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../../libs/foundry/records/entities/scitem/doors/controlpanel_screen_doorcontrol_9x16_elevator_updown.json",
+          "para": "file://./../../../../../../libs/foundry/records/entities/scitem/controlpanels/controlpanel_ship_doorcontrol_rsi_constellation_9x16.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../../libs/foundry/records/entities/scitem/doors/controlpanel_screen_doorcontrol_9x16_elevator_updown.json",
+          "para": "file://./../../../../../../libs/foundry/records/entities/scitem/controlpanels/controlpanel_ship_doorcontrol_rsi_constellation_9x16.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_rn_roomconnector_breachable_openclose_rsi_constellation_mk5_airlock",
+      "nome": "Door",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../../libs/foundry/records/entities/scitem/doors/controlpanel_screen_doorcontrol_16x9_rsi_exterior_airlock.json",
+          "para": "file://./../../../../../../libs/foundry/records/entities/scitem/controlpanels/controlpanel_ship_doorcontrol_rsi_constellation_16x9.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../../libs/foundry/records/entities/scitem/doors/controlpanel_screen_doorcontrol_16x9_rsi_exterior_airlock.json",
+          "para": "file://./../../../../../../libs/foundry/records/entities/scitem/controlpanels/controlpanel_ship_doorcontrol_rsi_constellation_16x9.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "ksar_gren_frag_01",
+      "nome": "Scorch Plasma Grenade",
+      "total_mudancas": 7,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[EntityComponentTriggerableDevicesParams].triggers[Pre explosion].behavior.explosionParams.effect.path",
+          "t": "~",
+          "de": "2bed05d4-71d7-95a6-7f79-4082f6ea9d48|FPS_Weapons/Ammo/weapons_grenade_ksar_plasma.grenade_ksar_plasma",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[EntityComponentTriggerableDevicesParams].triggers[Pre explosion].behavior.explosionParams.failedEffect.path",
+          "t": "~",
+          "de": "2bed05d4-71d7-95a6-7f79-4082f6ea9d48|FPS_Weapons/Ammo/weapons_grenade_ksar_plasma.grenade_ksar_plasma",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[EntityComponentTriggerableDevicesParams].triggers[Pre explosion].behavior.explosionParams.customMaterialEffect",
+          "t": "~",
+          "de": "",
+          "para": "ammo_fps_ksar_plasma_grenade_01"
+        },
+        {
+          "c": "_RecordValue_.Components[EntityComponentTriggerableDevicesParams].triggers[Pre explosion].ignoreWaterCollision",
+          "t": "~",
+          "de": true,
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[EntityComponentTriggerableDevicesParams].aiTriggers[Explosion Timer].behavior.explosionParams.effect.path",
+          "t": "~",
+          "de": "92908653-105b-0f26-70d4-8ea9c0887e52|FPS_Weapons/Ammo/Weapons_Grenade_MK4_Frag.Explosions.Frag_Grenade1",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[EntityComponentTriggerableDevicesParams].aiTriggers[Explosion Timer].behavior.explosionParams.failedEffect.path",
+          "t": "~",
+          "de": "92908653-105b-0f26-70d4-8ea9c0887e52|FPS_Weapons/Ammo/Weapons_Grenade_MK4_Frag.Explosions.Frag_Grenade1",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[EntityComponentTriggerableDevicesParams].aiTriggers[Explosion Timer].behavior.explosionParams.customMaterialEffect",
+          "t": "~",
+          "de": "",
+          "para": "ammo_fps_behr_gren_frag_01"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "mining_laser_drak_golem_s1",
+      "nome": "Pitman Mining Laser",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAttachableComponentParams].AttachDef.Tags",
+          "t": "~",
+          "de": "flightReady weaponMountUsable miningMount DRAK_Golem",
+          "para": "flightReady weaponMountUsable miningMount $DRAK_Golem"
+        },
+        {
+          "c": "_RecordValue_.Components[SAttachableComponentParams].AttachDef.RequiredTags",
+          "t": "~",
+          "de": "DRAK_Golem miningMount",
+          "para": "miningMount"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "mount_gimbal_mining_golem",
+      "nome": "Slot",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAttachableComponentParams].AttachDef.Tags",
+          "t": "~",
+          "de": "flightReady miningMount DRAK_Golem",
+          "para": "flightReady miningMount $DRAK_Golem"
+        },
+        {
+          "c": "_RecordValue_.Components[SAttachableComponentParams].AttachDef.RequiredTags",
+          "t": "~",
+          "de": "miningMount DRAK_Golem",
+          "para": "miningMount $DRAK_Golem"
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_mining_laser].RequiredPortTags",
+          "t": "~",
+          "de": "$miningMount DRAK_Golem",
+          "para": "$miningMount $DRAK_Golem"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "none_special_ballistic_01_rocket",
+      "nome": "Boomtube Rocket",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.effect.path",
+          "t": "~",
+          "de": "cce0d7b1-a94a-f002-3656-124946761f09|FPS_Weapons/Ammo/weapons_ammo_none_special_rlauncher_01.none_special_rocket_explosion",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.failedEffect.path",
+          "t": "~",
+          "de": "cce0d7b1-a94a-f002-3656-124946761f09|FPS_Weapons/Ammo/weapons_ammo_none_special_rlauncher_01.none_special_rocket_explosion",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.customMaterialEffect",
+          "t": "~",
+          "de": "",
+          "para": "ammo_fps_none_ballistic_special"
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/rewards",
+      "arquivo": "factionrepreward_hard",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.reputationAmount",
+          "t": "~",
+          "de": 200,
+          "para": 400
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/rewards",
+      "arquivo": "factionrepreward_medium",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.reputationAmount",
+          "t": "~",
+          "de": 150,
+          "para": 175
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/rewards",
+      "arquivo": "factionrepreward_super",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.reputationAmount",
+          "t": "~",
+          "de": 300,
+          "para": 425
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/rewards",
+      "arquivo": "factionrepreward_veryeasy",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.reputationAmount",
+          "t": "~",
+          "de": 100,
+          "para": 50
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/rewards",
+      "arquivo": "factionrepreward_veryhard",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.reputationAmount",
+          "t": "~",
+          "de": 250,
+          "para": 425
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/rewards",
+      "arquivo": "guildrepreward_veryeasy",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.reputationAmount",
+          "t": "~",
+          "de": 100,
+          "para": 50
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/scopes",
+      "arquivo": "factionreputationscope",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.standingMap.reputationCeiling",
+          "t": "~",
+          "de": 238000,
+          "para": 21151
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/scopes",
+      "arquivo": "reputationscope_bounty_bountyhuntersguild",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.standingMap.reputationCeiling",
+          "t": "~",
+          "de": 480001,
+          "para": 128551
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/scopes",
+      "arquivo": "reputationscope_delivery_citizensforpyro",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.standingMap.reputationCeiling",
+          "t": "~",
+          "de": 367601,
+          "para": 16601
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/scopes",
+      "arquivo": "reputationscope_delivery_roughandready",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.standingMap.reputationCeiling",
+          "t": "~",
+          "de": 367601,
+          "para": 16601
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/scopes",
+      "arquivo": "reputationscope_guild",
+      "total_mudancas": 45,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.standingMap.reputationCeiling",
+          "t": "~",
+          "de": 18461,
+          "para": 5051
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_07.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_08.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_09.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_10.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_11.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_12.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_13.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_14.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_15.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_16.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_17.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_18.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_19.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_20.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_21.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_22.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_23.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_24.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_25.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_26.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_27.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_28.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_29.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_30.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_31.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_32.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_33.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_34.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_35.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_36.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_37.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_38.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_39.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_40.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_41.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_42.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_43.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_44.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_45.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_46.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_47.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_48.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_49.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_50.json"
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/scopes",
+      "arquivo": "reputationscope_hauling",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.standingMap.reputationCeiling",
+          "t": "~",
+          "de": 367601,
+          "para": 16601
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_bounty_agent_bountyhuntersguild",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 10000,
+          "para": 2100
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_bounty_junior_bountyhuntersguild",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 3000,
+          "para": 1050
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_bounty_masteragent_bountyhuntersguild",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 480000,
+          "para": 128550
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_bounty_probation_bountyhuntersguild",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 1,
+          "para": 500
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_bounty_senior_bountyhuntersguild",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 40000,
+          "para": 17200
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_bounty_veteranagent_bountyhuntersguild",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 200000,
+          "para": 53750
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_delivery_rank1_citizensforpyro",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 50,
+          "para": 200
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_delivery_rank1_roughandready",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 50,
+          "para": 200
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_factionrep_rank1",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 800,
+          "para": 350
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_factionrep_rank2",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 2200,
+          "para": 750
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_factionrep_rank3",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 5800,
+          "para": 1650
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_factionrep_rank4",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 15000,
+          "para": 4800
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_factionrep_rank5",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 38000,
+          "para": 10250
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_factionrep_rank6",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 95250,
+          "para": 21150
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_guild_01",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 513,
+          "para": 650
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_guild_02",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 2051,
+          "para": 1550
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_guild_03",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 4615,
+          "para": 2600
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_guild_04",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 8205,
+          "para": 3750
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_guild_05",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 12820,
+          "para": 5050
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_hauling_rank1",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 50,
+          "para": 200
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_hauling_rank2",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 250,
+          "para": 500
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_hauling_rank3",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 5250,
+          "para": 950
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_hauling_rank4",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 27750,
+          "para": 2650
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_hauling_rank5",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 77750,
+          "para": 7400
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/standings",
+      "arquivo": "reputationstanding_hauling_rank6",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.minReputation",
+          "t": "~",
+          "de": 237750,
+          "para": 16600
+        }
+      ]
+    },
+    {
+      "categoria": "tintpalettes/locations",
+      "arquivo": "ht_a_outpost_civilian_a",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.root.children[brand].children[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TintPalette\",\"name\":\"nav_sign_screen_font_a\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "tintpalettes/locations",
+      "arquivo": "ht_a_outpost_criminal_a",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.root.children[brand].children[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TintPalette\",\"name\":\"nav_sign_screen_font_a\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "tintpalettes/locations",
+      "arquivo": "ht_a_outpost_default_a",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.root.children[brand].children[nav_sign_exit_a].decalColorR.r",
+          "t": "~",
+          "de": 126,
+          "para": 161
+        },
+        {
+          "c": "_RecordValue_.root.children[brand].children[nav_sign_exit_a].decalColorR.g",
+          "t": "~",
+          "de": 126,
+          "para": 161
+        },
+        {
+          "c": "_RecordValue_.root.children[brand].children[nav_sign_exit_a].decalColorR.b",
+          "t": "~",
+          "de": 126,
+          "para": 161
+        }
+      ]
+    },
+    {
+      "categoria": "tintpalettes/locations",
+      "arquivo": "ht_a_outpost_moraine_gang_a",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.root.children[brand].children[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TintPalette\",\"name\":\"nav_sign_screen_font_a\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "tintpalettes/locations",
+      "arquivo": "ht_a_outpost_peoples_alliance_a",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.root.children[brand].children[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TintPalette\",\"name\":\"nav_sign_screen_font_a\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "tintpalettes/locations",
+      "arquivo": "ht_a_outpost_rayari_a",
+      "total_mudancas": 159,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.root.children[freight_elevator].children[int].children[pipe_a].entryA.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 45
+        },
+        {
+          "c": "_RecordValue_.root.children[freight_elevator].children[int].children[pipe_a].entryA.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 49
+        },
+        {
+          "c": "_RecordValue_.root.children[freight_elevator].children[int].children[pipe_a].entryA.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 54
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[corridor_a].children[wall_a].entryC.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 89
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[corridor_a].children[wall_a].entryC.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 57
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[corridor_a].children[wall_a].entryC.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 56
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[lobby_a].children[wall_a].entryC.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 89
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[lobby_a].children[wall_a].entryC.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 57
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[lobby_a].children[wall_a].entryC.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 56
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[restroom_a].children[wall_a].entryC.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 89
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[restroom_a].children[wall_a].entryC.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 57
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[restroom_a].children[wall_a].entryC.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 56
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[office_a].children[wall_a].entryC.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 89
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[office_a].children[wall_a].entryC.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 57
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[office_a].children[wall_a].entryC.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 56
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[maintenance_a].children[wall_a].entryC.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 89
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[maintenance_a].children[wall_a].entryC.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 57
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[maintenance_a].children[wall_a].entryC.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 56
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[storage_a].children[wall_a].entryC.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 89
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[storage_a].children[wall_a].entryC.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 57
+        },
+        {
+          "c": "_RecordValue_.root.children[generic].children[int].children[storage_a].children[wall_a].entryC.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 56
+        },
+        {
+          "c": "_RecordValue_.root.children[maintenance].children[int].children[pipe_a].entryA.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 45
+        },
+        {
+          "c": "_RecordValue_.root.children[maintenance].children[int].children[pipe_a].entryA.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 49
+        },
+        {
+          "c": "_RecordValue_.root.children[maintenance].children[int].children[pipe_a].entryA.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 54
+        },
+        {
+          "c": "_RecordValue_.root.children[agriculture].children[int].children[pipe_a].entryA.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 45
+        },
+        {
+          "c": "_RecordValue_.root.children[agriculture].children[int].children[pipe_a].entryA.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 49
+        },
+        {
+          "c": "_RecordValue_.root.children[agriculture].children[int].children[pipe_a].entryA.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 54
+        },
+        {
+          "c": "_RecordValue_.root.children[communications].children[int].children[pipe_a].entryA.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 45
+        },
+        {
+          "c": "_RecordValue_.root.children[communications].children[int].children[pipe_a].entryA.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 49
+        },
+        {
+          "c": "_RecordValue_.root.children[communications].children[int].children[pipe_a].entryA.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 54
+        },
+        {
+          "c": "_RecordValue_.root.children[depot].children[int].children[pipe_a].entryA.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 45
+        },
+        {
+          "c": "_RecordValue_.root.children[depot].children[int].children[pipe_a].entryA.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 49
+        },
+        {
+          "c": "_RecordValue_.root.children[depot].children[int].children[pipe_a].entryA.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 54
+        },
+        {
+          "c": "_RecordValue_.root.children[garage].children[int].children[corridor_a].children[pipe_a].entryA.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 45
+        },
+        {
+          "c": "_RecordValue_.root.children[garage].children[int].children[corridor_a].children[pipe_a].entryA.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 49
+        },
+        {
+          "c": "_RecordValue_.root.children[garage].children[int].children[corridor_a].children[pipe_a].entryA.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 54
+        },
+        {
+          "c": "_RecordValue_.root.children[garage].children[int].children[maintenance_a].children[pipe_a].entryA.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 45
+        },
+        {
+          "c": "_RecordValue_.root.children[garage].children[int].children[maintenance_a].children[pipe_a].entryA.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 49
+        },
+        {
+          "c": "_RecordValue_.root.children[garage].children[int].children[maintenance_a].children[pipe_a].entryA.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 54
+        },
+        {
+          "c": "_RecordValue_.root.children[garage].children[int].children[storage_a].children[pipe_a].entryA.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 45
+        },
+        {
+          "c": "_RecordValue_.root.children[garage].children[int].children[storage_a].children[pipe_a].entryA.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 49
+        },
+        {
+          "c": "_RecordValue_.root.children[garage].children[int].children[storage_a].children[pipe_a].entryA.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 54
+        },
+        {
+          "c": "_RecordValue_.root.children[garage].children[int].children[vehicle_bay_a].children[pipe_a].entryA.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 45
+        },
+        {
+          "c": "_RecordValue_.root.children[garage].children[int].children[vehicle_bay_a].children[pipe_a].entryA.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 49
+        },
+        {
+          "c": "_RecordValue_.root.children[garage].children[int].children[vehicle_bay_a].children[pipe_a].entryA.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 54
+        },
+        {
+          "c": "_RecordValue_.root.children[habitation].children[int].children[corridor_a].children[pipe_a].entryA.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 45
+        },
+        {
+          "c": "_RecordValue_.root.children[habitation].children[int].children[corridor_a].children[pipe_a].entryA.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 49
+        },
+        {
+          "c": "_RecordValue_.root.children[habitation].children[int].children[corridor_a].children[pipe_a].entryA.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 54
+        },
+        {
+          "c": "_RecordValue_.root.children[habitation].children[int].children[restroom_a].children[pipe_a].entryA.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 45
+        },
+        {
+          "c": "_RecordValue_.root.children[habitation].children[int].children[restroom_a].children[pipe_a].entryA.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 49
+        },
+        {
+          "c": "_RecordValue_.root.children[habitation].children[int].children[restroom_a].children[pipe_a].entryA.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 54
+        },
+        {
+          "c": "_RecordValue_.root.children[habitation].children[int].children[storage_a].children[pipe_a].entryA.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 45
+        },
+        {
+          "c": "_RecordValue_.root.children[habitation].children[int].children[storage_a].children[pipe_a].entryA.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 49
+        },
+        {
+          "c": "_RecordValue_.root.children[habitation].children[int].children[storage_a].children[pipe_a].entryA.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 54
+        },
+        {
+          "c": "_RecordValue_.root.children[habitation].children[int].children[kitchen_a].children[pipe_a].entryA.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 45
+        },
+        {
+          "c": "_RecordValue_.root.children[habitation].children[int].children[kitchen_a].children[pipe_a].entryA.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 49
+        },
+        {
+          "c": "_RecordValue_.root.children[habitation].children[int].children[kitchen_a].children[pipe_a].entryA.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 54
+        },
+        {
+          "c": "_RecordValue_.root.children[habitation].children[int].children[bedroom_a].children[pipe_a].entryA.tintColor.r",
+          "t": "~",
+          "de": 33,
+          "para": 45
+        },
+        {
+          "c": "_RecordValue_.root.children[habitation].children[int].children[bedroom_a].children[pipe_a].entryA.tintColor.g",
+          "t": "~",
+          "de": 36,
+          "para": 49
+        },
+        {
+          "c": "_RecordValue_.root.children[habitation].children[int].children[bedroom_a].children[pipe_a].entryA.tintColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 54
+        }
+      ]
+    },
+    {
+      "categoria": "tintpalettes/locations",
+      "arquivo": "ht_a_outpost_shattered_blade_a",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.root.children[brand].children[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TintPalette\",\"name\":\"nav_sign_screen_font_a\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "hc_hud_notifications_b",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.operations[BindingsOperations_AudioEvent].soundTag._RecordName_",
+          "t": "~",
+          "de": "Tag.714291ca-dfef-4fed-8376-ec7799e90cf1",
+          "para": "Tag.4b19eb67-de70-4729-90b8-a12c9aef2fe3"
+        },
+        {
+          "c": "_RecordValue_.operations[BindingsOperations_AudioEvent].soundTag._RecordId_",
+          "t": "~",
+          "de": "714291ca-dfef-4fed-8376-ec7799e90cf1",
+          "para": "4b19eb67-de70-4729-90b8-a12c9aef2fe3"
+        }
+      ]
+    }
+  ],
+  "textos": {
+    "en": {
+      "novos": [
+        {
+          "chave": "FreightElevator_Degraded",
+          "texto": "Degraded"
+        },
+        {
+          "chave": "FreightElevator_Stolen",
+          "texto": "Stolen"
+        },
+        {
+          "chave": "pause_OptionsGameTelemetryPassphrase,P",
+          "texto": "Game Telemetry Passphrase"
+        },
+        {
+          "chave": "pause_OptionsGameTelemetryPassphraseDesc,P",
+          "texto": "Apps must send this passphrase to connect. Select it to copy it to the clipboard, then paste it into the app."
+        },
+        {
+          "chave": "pause_OptionsGameTelemetryRegeneratePassphrase,P",
+          "texto": "New Game Telemetry Passphrase"
+        },
+        {
+          "chave": "pause_OptionsGameTelemetryRegeneratePassphraseButton,P",
+          "texto": "Regenerate"
+        },
+        {
+          "chave": "pause_OptionsGameTelemetryRegeneratePassphraseDesc,P",
+          "texto": "Makes a new random passphrase. Connected apps disconnect and need the new passphrase to connect again."
+        }
+      ],
+      "removidos": [],
+      "alterados": []
+    },
+    "pt": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    },
+    "es": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    }
+  }
+}

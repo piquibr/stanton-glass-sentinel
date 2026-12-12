@@ -1,0 +1,6469 @@
+{
+  "esquema": 1,
+  "canal": "PTU",
+  "de": {
+    "versao": "5.0.0-PTU.13392454",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13392454",
+      "pasta": "PTU/5.0.0-PTU.13392454",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.204.23110",
+        "BuildDateStamp": "Wed Dec 09 2026",
+        "BuildId": "eec59ee0-cf07-41b4-b57c-0bb38a826091",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": "13189109"
+      },
+      "data_p4k": {
+        "bytes": 168151912448,
+        "modificado": "2026-12-10 00:06 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-10",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66595,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3409113233
+      }
+    }
+  },
+  "para": {
+    "versao": "5.0.0-PTU.13405004",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13405004",
+      "pasta": "PTU/5.0.0-PTU.13405004",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.204.35660",
+        "BuildDateStamp": "Thu Dec 10 2026",
+        "BuildId": "4ebffb3d-c583-4903-92bf-26445fe2a597",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": "13189109"
+      },
+      "data_p4k": {
+        "bytes": 168158724096,
+        "modificado": "2026-12-11 09:05 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-11",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66643,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3412666331
+      }
+    }
+  },
+  "gerado": "2026-12-12T15:59:22Z",
+  "totais": {
+    "novos": 49,
+    "removidos": 1,
+    "alterados": 1163,
+    "mudancas_comuns": 98,
+    "registros_com_mudanca_propria": 52,
+    "arquivos_git": 1215
+  },
+  "categorias": [
+    {
+      "categoria": "entities/spaceships",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1072
+    },
+    {
+      "categoria": "entities/scitem",
+      "novos": 17,
+      "removidos": 1,
+      "alterados": 74
+    },
+    {
+      "categoria": "audio/particles",
+      "novos": 12,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "crafting/blueprints",
+      "novos": 8,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 6
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "novos": 2,
+      "removidos": 0,
+      "alterados": 4
+    },
+    {
+      "categoria": "ammoparams/fps",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 2
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 2
+    },
+    {
+      "categoria": "entities/groundvehicles",
+      "novos": 2,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "inventorycontainers/ships",
+      "novos": 2,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "tintpalettes/brand",
+      "novos": 2,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "audio/wheelaudiosurfacemaps",
+      "novos": 1,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "contracts/contracttemplates",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "mining",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "missiondata/declarations",
+      "novos": 1,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "tagdatabase",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "ui/vehicleentrance",
+      "novos": 1,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "vehicle/roles",
+      "novos": 1,
+      "removidos": 0,
+      "alterados": 0
+    }
+  ],
+  "novos": [
+    {
+      "arquivo": "vfx_gen_groundwash_dust_large",
+      "categoria": "audio/particles"
+    },
+    {
+      "arquivo": "vfx_gen_groundwash_dust_medium",
+      "categoria": "audio/particles"
+    },
+    {
+      "arquivo": "vfx_gen_groundwash_dust_small",
+      "categoria": "audio/particles"
+    },
+    {
+      "arquivo": "vfx_gen_groundwash_vegetation_large",
+      "categoria": "audio/particles"
+    },
+    {
+      "arquivo": "vfx_gen_groundwash_vegetation_medium",
+      "categoria": "audio/particles"
+    },
+    {
+      "arquivo": "vfx_gen_groundwash_vegetation_small",
+      "categoria": "audio/particles"
+    },
+    {
+      "arquivo": "vfx_gen_groundwash_water_large",
+      "categoria": "audio/particles"
+    },
+    {
+      "arquivo": "vfx_gen_groundwash_water_medium",
+      "categoria": "audio/particles"
+    },
+    {
+      "arquivo": "vfx_gen_groundwash_water_small",
+      "categoria": "audio/particles"
+    },
+    {
+      "arquivo": "vfx_gen_groundwash_water_spray",
+      "categoria": "audio/particles"
+    },
+    {
+      "arquivo": "vfx_gen_groundwash_water_tiny",
+      "categoria": "audio/particles"
+    },
+    {
+      "arquivo": "vfx_gen_groundwash_water_wake",
+      "categoria": "audio/particles"
+    },
+    {
+      "arquivo": "misc_raptor",
+      "categoria": "audio/wheelaudiosurfacemaps"
+    },
+    {
+      "arquivo": "bp_craft_ksar_pistol_energy_01_lr01",
+      "categoria": "crafting/blueprints"
+    },
+    {
+      "arquivo": "bp_craft_ksar_pistol_energy_01_lr02",
+      "categoria": "crafting/blueprints"
+    },
+    {
+      "arquivo": "bp_craft_ksar_pistol_energy_01_lr03",
+      "categoria": "crafting/blueprints"
+    },
+    {
+      "arquivo": "bp_craft_ksar_pistol_energy_01_lr04",
+      "categoria": "crafting/blueprints"
+    },
+    {
+      "arquivo": "bp_craft_asad_rifle_energy_01_lr01",
+      "categoria": "crafting/blueprints"
+    },
+    {
+      "arquivo": "bp_craft_asad_rifle_energy_01_lr02",
+      "categoria": "crafting/blueprints"
+    },
+    {
+      "arquivo": "bp_craft_asad_rifle_energy_01_lr03",
+      "categoria": "crafting/blueprints"
+    },
+    {
+      "arquivo": "bp_craft_asad_rifle_energy_01_lr04",
+      "categoria": "crafting/blueprints"
+    },
+    {
+      "arquivo": "misc_raptor",
+      "nome": "MISC RAPTOR",
+      "categoria": "entities/groundvehicles"
+    },
+    {
+      "arquivo": "misc_raptor_cargo",
+      "nome": "MISC RAPTOR",
+      "categoria": "entities/groundvehicles"
+    },
+    {
+      "arquivo": "door_rn_noroomconnector_misc_raptor_fuelport",
+      "nome": "Door",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "armr_misc_raptor",
+      "nome": "Hull Armor",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "misc_raptor_cargo_grid_main",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "controller_wheel_misc_raptor",
+      "nome": "Drivetrain",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "aegs_idris_m_cml_chaff",
+      "nome": "Aegis Hammerhead - Noise Launcher",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "aegs_idris_m_cml_flare",
+      "nome": "Aegis Hammerhead - Decoy Launcher",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "htnk_misc_raptor",
+      "nome": "Internal Tank",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "misc_raptor_brush",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "misc_raptor_brush_alt",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "personalstorage_misc_raptor",
+      "nome": "Personal Storage",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "weapon_rack_misc_raptor",
+      "nome": "Weapon Rack",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "misc_raptor_cargo_module",
+      "nome": "PELICAN Cargo Bed",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "misc_raptor_cargogrid_main",
+      "nome": "RAPTOR Rubbish Pod",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "misc_raptor_dashboard",
+      "nome": "Engage Systems",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "misc_raptor_dashboard_nobrushes",
+      "nome": "Engage Systems",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "misc_raptor_seat_driver",
+      "nome": "TRGT. STATUS",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "misc_raptor_driver_seataccess",
+      "nome": "Seat",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "misc_raptor_cargogrid",
+      "categoria": "inventorycontainers/ships"
+    },
+    {
+      "arquivo": "misc_raptor_cargogrid_template",
+      "categoria": "inventorycontainers/ships"
+    },
+    {
+      "arquivo": "deliverytarget_locker_teaches",
+      "categoria": "missiondata/declarations"
+    },
+    {
+      "arquivo": "misc_raptor_cargo",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "misc_raptor_default",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "h_hud_misc_raptor_speedometer",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "h_hud_misc_speedometer",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "misc_raptor",
+      "categoria": "ui/vehicleentrance"
+    },
+    {
+      "arquivo": "cleaning",
+      "categoria": "vehicle/roles"
+    }
+  ],
+  "removidos": [
+    {
+      "arquivo": "controller_flight_argo_mpuv",
+      "nome": "MPUV-1C Standard Flight Blade",
+      "categoria": "entities/scitem"
+    }
+  ],
+  "comuns": [
+    {
+      "categoria": "entities/spaceships",
+      "n": 1060,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SInteractionStateMachineParams].StateTypes[SInteractionStateType].StateModifiers[SAttachableStateModifier]",
+        "t": "~",
+        "de": "{\"_Type_\":\"SAttachableStateModifier\"}",
+        "para": null
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 1035,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityComponentEffects].entityEffects.soundEffects.tagEffects[]",
+        "t": "+",
+        "para": "{\"_Type_\":\"SEntityEffectSystem_SoundTagEffect\",\"name\":\"Atmospheric Entry\"}"
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 41,
+      "mudanca": {
+        "c": "_RecordValue_.Components[]",
+        "t": "-",
+        "de": "{\"_Type_\":\"EntityPhysicalAudioParams\"}"
+      },
+      "exemplos": [
+        "CK13-GID Seed Blend",
+        "Agricultural Supplies",
+        "Distilled Spirits",
+        "HLX99 Hyperprocessors",
+        "AcryliPlex Composite",
+        "AcryliPlex Composite",
+        "Diluthermex",
+        "Diluthermex",
+        "Zeta-Prolanide",
+        "Zeta-Prolanide",
+        "Zeta-Prolanide",
+        "Diluthermex",
+        "Redfin Energy Modulators",
+        "Stims",
+        "<= PLACEHOLDER =>",
+        "LifeCure Medsticks",
+        "mobyGlass Personal Computers",
+        "RS1 Odysey Spacesuits",
+        "Human Food Bars",
+        "Processed Food",
+        "Fresh Food",
+        "Medical Supplies",
+        "Agricium",
+        "Aluminum",
+        "Copper",
+        "Gold",
+        "Carry",
+        "Titanium",
+        "Tungsten",
+        "Aphorite",
+        "Beryl",
+        "Corundum",
+        "Diamond",
+        "Dolivine",
+        "Hadanite",
+        "Laranite",
+        "Quartz",
+        "<= PLACEHOLDER =>",
+        "Scrap",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 41,
+      "mudanca": {
+        "c": "_RecordValue_.Components[]",
+        "t": "+",
+        "para": "{\"_Type_\":\"EntityPhysicalAudioParams\"}"
+      },
+      "exemplos": [
+        "CK13-GID Seed Blend",
+        "Agricultural Supplies",
+        "Distilled Spirits",
+        "HLX99 Hyperprocessors",
+        "AcryliPlex Composite",
+        "AcryliPlex Composite",
+        "Diluthermex",
+        "Diluthermex",
+        "Zeta-Prolanide",
+        "Zeta-Prolanide",
+        "Zeta-Prolanide",
+        "Diluthermex",
+        "Redfin Energy Modulators",
+        "Stims",
+        "<= PLACEHOLDER =>",
+        "LifeCure Medsticks",
+        "mobyGlass Personal Computers",
+        "RS1 Odysey Spacesuits",
+        "Human Food Bars",
+        "Processed Food",
+        "Fresh Food",
+        "Medical Supplies",
+        "Agricium",
+        "Aluminum",
+        "Copper",
+        "Gold",
+        "Carry",
+        "Titanium",
+        "Tungsten",
+        "Aphorite",
+        "Beryl",
+        "Corundum",
+        "Diamond",
+        "Dolivine",
+        "Hadanite",
+        "Laranite",
+        "Quartz",
+        "<= PLACEHOLDER =>",
+        "Scrap",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 41,
+      "mudanca": {
+        "c": "_RecordValue_.Components[]",
+        "t": "+",
+        "para": "{\"_Type_\":\"SAudioProxyParams\"}"
+      },
+      "exemplos": [
+        "CK13-GID Seed Blend",
+        "Agricultural Supplies",
+        "Distilled Spirits",
+        "HLX99 Hyperprocessors",
+        "AcryliPlex Composite",
+        "AcryliPlex Composite",
+        "Diluthermex",
+        "Diluthermex",
+        "Zeta-Prolanide",
+        "Zeta-Prolanide",
+        "Zeta-Prolanide",
+        "Diluthermex",
+        "Redfin Energy Modulators",
+        "Stims",
+        "<= PLACEHOLDER =>",
+        "LifeCure Medsticks",
+        "mobyGlass Personal Computers",
+        "RS1 Odysey Spacesuits",
+        "Human Food Bars",
+        "Processed Food",
+        "Fresh Food",
+        "Medical Supplies",
+        "Agricium",
+        "Aluminum",
+        "Copper",
+        "Gold",
+        "Carry",
+        "Titanium",
+        "Tungsten",
+        "Aphorite",
+        "Beryl",
+        "Corundum",
+        "Diamond",
+        "Dolivine",
+        "Hadanite",
+        "Laranite",
+        "Quartz",
+        "<= PLACEHOLDER =>",
+        "Scrap",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 41,
+      "mudanca": {
+        "c": "_RecordValue_.Components[]",
+        "t": "+",
+        "para": "{\"_Type_\":\"SEntityAudioControllerParams\"}"
+      },
+      "exemplos": [
+        "CK13-GID Seed Blend",
+        "Agricultural Supplies",
+        "Distilled Spirits",
+        "HLX99 Hyperprocessors",
+        "AcryliPlex Composite",
+        "AcryliPlex Composite",
+        "Diluthermex",
+        "Diluthermex",
+        "Zeta-Prolanide",
+        "Zeta-Prolanide",
+        "Zeta-Prolanide",
+        "Diluthermex",
+        "Redfin Energy Modulators",
+        "Stims",
+        "<= PLACEHOLDER =>",
+        "LifeCure Medsticks",
+        "mobyGlass Personal Computers",
+        "RS1 Odysey Spacesuits",
+        "Human Food Bars",
+        "Processed Food",
+        "Fresh Food",
+        "Medical Supplies",
+        "Agricium",
+        "Aluminum",
+        "Copper",
+        "Gold",
+        "Carry",
+        "Titanium",
+        "Tungsten",
+        "Aphorite",
+        "Beryl",
+        "Corundum",
+        "Diamond",
+        "Dolivine",
+        "Hadanite",
+        "Laranite",
+        "Quartz",
+        "<= PLACEHOLDER =>",
+        "Scrap",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 37,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityComponentEffects].entityEffects.soundEffects.tagEffects[Atmospheric Entry].name",
+        "t": "~",
+        "de": "",
+        "para": "Atmospheric Entry"
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 37,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityComponentEffects].entityEffects.soundEffects.tagEffects[Atmospheric Entry].propertyLinks[]",
+        "t": "+",
+        "para": "{\"_Type_\":\"SEntityEffectSystem_SoundPropertyLink\"}"
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 37,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityComponentEffects].entityEffects.soundEffects.tagEffects[Atmospheric Entry].soundEffect.audioTrigger",
+        "t": "~",
+        "de": "",
+        "para": "Play_SSAT_Atmos_Entry_LP"
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 37,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityComponentEffects].entityEffects.soundEffects.tagEffects[Atmospheric Entry].tag",
+        "t": "~",
+        "de": null,
+        "para": "{\"_RecordName_\":\"Tag.ba91ec38-d173-4672-bfa0-de6ec45096dc\"}"
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 37,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityComponentEffects].entityEffects.soundEffects.tagEffects[Atmospheric Entry].useDefaultProxy",
+        "t": "~",
+        "de": false,
+        "para": true
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 17,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/entities/scitem/ships/countermeasures/aegs_idris_cml_chaff.json",
+        "para": "file://./../../../../../libs/foundry/records/entities/scitem/ships/countermeasures/aegs_idris_m_cml_chaff.json"
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 17,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+        "t": "~",
+        "de": "file://./../../../../../libs/foundry/records/entities/scitem/ships/countermeasures/aegs_idris_cml_flare.json",
+        "para": "file://./../../../../../libs/foundry/records/entities/scitem/ships/countermeasures/aegs_idris_m_cml_flare.json"
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 16,
+      "mudanca": {
+        "c": "_RecordValue_.Components[EntityPhysicalAudioParams].collisionTriggers[]",
+        "t": "+",
+        "para": "{\"_Type_\":\"PhysicalAudioCollisionTrigger\"}"
+      },
+      "exemplos": [
+        "Osoian Hides",
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 16,
+      "mudanca": {
+        "c": "_RecordValue_.Components[EntityPhysicalAudioParams].dropTrigger.audioTrigger",
+        "t": "~",
+        "de": "",
+        "para": "Play_PHOB_Physics_Objects_Generic_Inherited_Impact_01"
+      },
+      "exemplos": [
+        "Osoian Hides",
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 16,
+      "mudanca": {
+        "c": "_RecordValue_.Components[EntityPhysicalAudioParams].minimumImpulseTransient",
+        "t": "~",
+        "de": 20.0,
+        "para": 0.5
+      },
+      "exemplos": [
+        "Osoian Hides",
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 16,
+      "mudanca": {
+        "c": "_RecordValue_.Components[EntityPhysicalAudioParams].pickupTrigger.audioTrigger",
+        "t": "~",
+        "de": "",
+        "para": "Play_PHOB_Med_Cargo_Package_Plastic_a_Pickup"
+      },
+      "exemplos": [
+        "Osoian Hides",
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 16,
+      "mudanca": {
+        "c": "_RecordValue_.Components[EntityPhysicalAudioParams].placeTrigger.audioTrigger",
+        "t": "~",
+        "de": "",
+        "para": "Play_PHOB_Med_Cargo_Package_Plastic_a_Place"
+      },
+      "exemplos": [
+        "Osoian Hides",
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 16,
+      "mudanca": {
+        "c": "_RecordValue_.Components[EntityPhysicalAudioParams].slideStartTrigger.audioTrigger",
+        "t": "~",
+        "de": "",
+        "para": "Play_PHOB_Med_Cargo_Package_Plastic_a_Sliding"
+      },
+      "exemplos": [
+        "Osoian Hides",
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 16,
+      "mudanca": {
+        "c": "_RecordValue_.Components[EntityPhysicalAudioParams].slideStopTrigger.audioTrigger",
+        "t": "~",
+        "de": "",
+        "para": "Stop_PHOB_Med_Cargo_Package_Plastic_a_Sliding"
+      },
+      "exemplos": [
+        "Osoian Hides",
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 16,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].tagActions",
+        "t": "+",
+        "para": "[0 itens]"
+      },
+      "exemplos": [
+        "Osoian Hides",
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams]._Type_",
+        "t": "~",
+        "de": "SHealthComponentParams",
+        "para": "SAudioProxyParams"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].alwaysPropagateHitToParent",
+        "t": "-",
+        "de": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].applyExplosionFalloffFromOrigin",
+        "t": "-",
+        "de": true
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].ClientOnly",
+        "t": "-",
+        "de": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].DamageCap",
+        "t": "-",
+        "de": 0.0
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].DamageResistances",
+        "t": "-",
+        "de": "{\"_Type_\":\"DamageResistance\"}"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].DeathExplosionParams",
+        "t": "-",
+        "de": "{\"_Type_\":\"ExplosionParams\"}"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].DeathGasComposition",
+        "t": "-",
+        "de": "[0 itens]"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].DebrisGeometryTag",
+        "t": "-",
+        "de": ""
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].DestroyChildrenOnDeath",
+        "t": "-",
+        "de": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromItemPortOnDeath",
+        "t": "-",
+        "de": true
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].DisableMaterialDamage",
+        "t": "-",
+        "de": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].duplicateHitToParent",
+        "t": "-",
+        "de": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].ExplosionBone",
+        "t": "-",
+        "de": ""
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].ExplosionDelayTime",
+        "t": "-",
+        "de": 0.0
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].ExplosionRandomDelayRange",
+        "t": "-",
+        "de": 0.0
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].HealthLevelStates",
+        "t": "-",
+        "de": "[0 itens]"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].hitManipulationParams",
+        "t": "-",
+        "de": null
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].InitialDamage",
+        "t": "-",
+        "de": null
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].IsRepairable",
+        "t": "-",
+        "de": true
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].IsSalvagable",
+        "t": "-",
+        "de": true
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].maelstromEvents",
+        "t": "-",
+        "de": "[0 itens]"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].MirrorSalvageHit",
+        "t": "-",
+        "de": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].PropagateExplosionDamageToChildren",
+        "t": "-",
+        "de": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].PushDamageUpPartsHeirarchyWhenDead",
+        "t": "-",
+        "de": true
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].SalvageDamageModifier",
+        "t": "-",
+        "de": 1.0
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].sendOnDestructionEventToMasterRootContainer",
+        "t": "-",
+        "de": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].sequencerTasks",
+        "t": "-",
+        "de": "[0 itens]"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].SerializedDamageMapPath",
+        "t": "-",
+        "de": ""
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].UnlockInteractionsOnDeath",
+        "t": "-",
+        "de": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].UpdateObservableStatus",
+        "t": "-",
+        "de": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].alwaysPropagateHitToParent",
+        "t": "+",
+        "para": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].applyExplosionFalloffFromOrigin",
+        "t": "+",
+        "para": true
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].ClientOnly",
+        "t": "+",
+        "para": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].DamageCap",
+        "t": "+",
+        "para": 0.0
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].DamageResistances",
+        "t": "+",
+        "para": "{\"_Type_\":\"DamageResistance\"}"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].DeathExplosionParams",
+        "t": "+",
+        "para": "{\"_Type_\":\"ExplosionParams\"}"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].DeathGasComposition",
+        "t": "+",
+        "para": "[0 itens]"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].DebrisGeometryTag",
+        "t": "+",
+        "para": ""
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].DestroyChildrenOnDeath",
+        "t": "+",
+        "para": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromItemPortOnDeath",
+        "t": "+",
+        "para": true
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].DisableMaterialDamage",
+        "t": "+",
+        "para": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].duplicateHitToParent",
+        "t": "+",
+        "para": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].ExplosionBone",
+        "t": "+",
+        "para": ""
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].ExplosionDelayTime",
+        "t": "+",
+        "para": 0.0
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].ExplosionRandomDelayRange",
+        "t": "+",
+        "para": 0.0
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].HealthLevelStates",
+        "t": "+",
+        "para": "[0 itens]"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].hitManipulationParams",
+        "t": "+",
+        "para": null
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].InitialDamage",
+        "t": "+",
+        "para": null
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].IsRepairable",
+        "t": "+",
+        "para": true
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].IsSalvagable",
+        "t": "+",
+        "para": true
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].maelstromEvents",
+        "t": "+",
+        "para": "[0 itens]"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].MirrorSalvageHit",
+        "t": "+",
+        "para": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].PropagateExplosionDamageToChildren",
+        "t": "+",
+        "para": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].PushDamageUpPartsHeirarchyWhenDead",
+        "t": "+",
+        "para": true
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].SalvageDamageModifier",
+        "t": "+",
+        "para": 1.0
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].sendOnDestructionEventToMasterRootContainer",
+        "t": "+",
+        "para": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].sequencerTasks",
+        "t": "+",
+        "para": "[0 itens]"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].SerializedDamageMapPath",
+        "t": "+",
+        "para": ""
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].UnlockInteractionsOnDeath",
+        "t": "+",
+        "para": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 15,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].UpdateObservableStatus",
+        "t": "+",
+        "para": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "Hydrogen",
+        "Astatine",
+        "<= PLACEHOLDER =>",
+        "Fluorine",
+        "Iodine",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].DestroyedGeometryTag",
+        "t": "-",
+        "de": "Destroyed"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].ExplodedGeometryTag",
+        "t": "-",
+        "de": ""
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].Health",
+        "t": "-",
+        "de": 4.0
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].InteractionLocks",
+        "t": "-",
+        "de": "[0 itens]"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAudioProxyParams].UseDirtShaderForDamage",
+        "t": "-",
+        "de": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityAudioControllerParams].fullLODDistance",
+        "t": "~",
+        "de": 50.0,
+        "para": 9000.0
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityAudioControllerParams].fullToLowLODDistance",
+        "t": "~",
+        "de": 55.0,
+        "para": 9050.0
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityAudioControllerParams].offLODDistance",
+        "t": "~",
+        "de": 150.0,
+        "para": 10050.0
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityAudioControllerParams].offToLowLODDistance",
+        "t": "~",
+        "de": 145.0,
+        "para": 10000.0
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams]._Type_",
+        "t": "~",
+        "de": "SAudioProxyParams",
+        "para": "SHealthComponentParams"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].DestroyedGeometryTag",
+        "t": "+",
+        "para": "Destroyed"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].ExplodedGeometryTag",
+        "t": "+",
+        "para": ""
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+        "t": "+",
+        "para": 4.0
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].InteractionLocks",
+        "t": "+",
+        "para": "[0 itens]"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].tagActions",
+        "t": "-",
+        "de": "[0 itens]"
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].UseDirtShaderForDamage",
+        "t": "+",
+        "para": false
+      },
+      "exemplos": [
+        "Altruciatoxin",
+        "Revenant Tree Pollen",
+        "E'tam",
+        "Maze",
+        "Neon",
+        "Uncut SLAM",
+        "DCSR2",
+        "WiDoW",
+        "Gasping Weevil Eggs",
+        "WiDoW"
+      ]
+    }
+  ],
+  "registros": [
+    {
+      "categoria": "ammoparams/fps",
+      "arquivo": "apar_special_ballistic_01_ammo_20mm",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.projectileParams.detonationParams.explosionParams.effect.path",
+          "t": "~",
+          "de": "",
+          "para": "14263f7e-cb75-f03d-17e1-f05dd54e5306|Environments/Generic/Generic_Explosions.LT_EXPLOSIONS.lt_explosion_single_1m3_once_1"
+        },
+        {
+          "c": "_RecordValue_.projectileParams.detonationParams.explosionParams.customMaterialEffect",
+          "t": "~",
+          "de": "ammo_fps_ballistic_20mm_special",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.projectileParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 20.0,
+          "para": 49.0
+        }
+      ]
+    },
+    {
+      "categoria": "ammoparams/fps",
+      "arquivo": "none_special_ballistic_01_ammo_fps",
+      "total_mudancas": 5,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.projectileParams.detonationParams.explosionParams.effect.path",
+          "t": "~",
+          "de": "",
+          "para": "cce0d7b1-a94a-f002-3656-124946761f09|FPS_Weapons/Ammo/weapons_ammo_none_special_rlauncher_01.none_special_rocket_explosion"
+        },
+        {
+          "c": "_RecordValue_.projectileParams.detonationParams.explosionParams.failedEffect.path",
+          "t": "~",
+          "de": "",
+          "para": "f959c12c-e4a2-f4a1-6331-fa66a8483681|FPS_Weapons/Ammo/weapons_ammo_none_special_rlauncher_01.fail.fail_explosion"
+        },
+        {
+          "c": "_RecordValue_.projectileParams.detonationParams.explosionParams.customMaterialEffect",
+          "t": "~",
+          "de": "ammo_fps_none_ballistic_special",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.projectileParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 20.0,
+          "para": 49.0
+        },
+        {
+          "c": "_RecordValue_.projectileParams.visualParams.hitEffect",
+          "t": "~",
+          "de": "ammo_fps_none_ballistic_special",
+          "para": "ammo_none_special_ballistic"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "bountyhuntersguild_careerboard",
+      "total_mudancas": 8,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "bountyhuntersguild_killship",
+      "total_mudancas": 17,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "hockrowagency_careerboard",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": true,
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_Item].entityClass",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/entities/spaceships/drak_golem_btala.json",
+          "para": "file://./../../../../../../../libs/foundry/records/entities/groundvehicles/misc_raptor_cargo.json"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "rayari_careerboard",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.boolParamOverrides[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractBoolParam\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].additionalPrerequisites[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractPrerequisite_Locality\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "rayari_recoveritem",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].additionalPrerequisites[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractPrerequisite_Locality\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "unitedwayfarersclub",
+      "total_mudancas": 5,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contracttemplates",
+      "arquivo": "courier_retrieve_teachvehicle",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].objectiveHandler.objectiveSettings.itemDeliverObjective.shortDescription",
+          "t": "~",
+          "de": "@delivery_dropoff_short",
+          "para": "@Hockrow_RecoverItem_Teachs_Obj_Short_001"
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].objectiveHandler.objectiveSettings.itemDeliverObjective.longDescription",
+          "t": "~",
+          "de": "@delivery_dropoff_long",
+          "para": "@Hockrow_RecoverItem_Teachs_Obj_Long_001"
+        },
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].objectiveHandler.haulingOrders[HaulingOrder_Property].dropOffTargetTypes[0]",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/missiondata/declarations/locationentitytypes/deliverytargets/deliverytarget_locker_any.json",
+          "para": "file://./../../../../../libs/foundry/records/missiondata/declarations/locationentitytypes/deliverytargets/deliverytarget_locker_teaches.json"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_36",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintRewards[BlueprintReward].blueprintRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/pistol/bp_craft_ksar_pistol_energy_01_lr01.json"
+        },
+        {
+          "c": "_RecordValue_.blueprintRewards[BlueprintReward].blueprintRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/pistol/bp_craft_ksar_pistol_energy_01_lr02.json"
+        },
+        {
+          "c": "_RecordValue_.blueprintRewards[BlueprintReward].blueprintRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/pistol/bp_craft_ksar_pistol_energy_01_lr03.json"
+        },
+        {
+          "c": "_RecordValue_.blueprintRewards[BlueprintReward].blueprintRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/pistol/bp_craft_ksar_pistol_energy_01_lr04.json"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_37",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintRewards[BlueprintReward].blueprintRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/rifle/bp_craft_asad_rifle_energy_01_lr01.json"
+        },
+        {
+          "c": "_RecordValue_.blueprintRewards[BlueprintReward].blueprintRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/rifle/bp_craft_asad_rifle_energy_01_lr02.json"
+        },
+        {
+          "c": "_RecordValue_.blueprintRewards[BlueprintReward].blueprintRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/rifle/bp_craft_asad_rifle_energy_01_lr03.json"
+        },
+        {
+          "c": "_RecordValue_.blueprintRewards[BlueprintReward].blueprintRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/rifle/bp_craft_asad_rifle_energy_01_lr04.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "aegs_idris_cml_chaff",
+      "nome": "Aegis Hammerhead - Noise Launcher",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAmmoContainerComponentParams].initialAmmoCount",
+          "t": "~",
+          "de": 300,
+          "para": 15
+        },
+        {
+          "c": "_RecordValue_.Components[SAmmoContainerComponentParams].maxAmmoCount",
+          "t": "~",
+          "de": 300,
+          "para": 15
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "aegs_idris_cml_flare",
+      "nome": "Aegis Hammerhead - Decoy Launcher",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAmmoContainerComponentParams].initialAmmoCount",
+          "t": "~",
+          "de": 600,
+          "para": 60
+        },
+        {
+          "c": "_RecordValue_.Components[SAmmoContainerComponentParams].maxAmmoCount",
+          "t": "~",
+          "de": 600,
+          "para": 60
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "apar_special_ballistic_02_missile",
+      "nome": "Animus Missile",
+      "total_mudancas": 5,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 300.0,
+          "para": 735.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamageEnergy",
+          "t": "~",
+          "de": 800.0,
+          "para": 1960.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.effect.path",
+          "t": "~",
+          "de": "",
+          "para": "c4aa7067-c27d-cc1a-688f-2a573aa73a54|FPS_Weapons/Ammo/Weapons_Ammo_APAR_Animus_Rocket.Impact"
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.failedEffect.path",
+          "t": "~",
+          "de": "",
+          "para": "c4aa7067-c27d-cc1a-688f-2a573aa73a54|FPS_Weapons/Ammo/Weapons_Ammo_APAR_Animus_Rocket.Impact"
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.customMaterialEffect",
+          "t": "~",
+          "de": "ammo_fps_apar_ballistic_special_02",
+          "para": ""
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "argo_mpuv_1c_oc",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.dd9c9c8b-6bbb-43fd-b8c4-656346e07985\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_door_left].Flags",
+          "t": "~",
+          "de": "",
+          "para": "uneditable"
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_door_right].Flags",
+          "t": "~",
+          "de": "",
+          "para": "uneditable"
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_door_rear].Flags",
+          "t": "~",
+          "de": "",
+          "para": "uneditable"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "argo_mpuv_1p_oc",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.dd9c9c8b-6bbb-43fd-b8c4-656346e07985\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_door_rear].Flags",
+          "t": "~",
+          "de": "",
+          "para": "uneditable"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "argo_mpuv_module_1c_cargopod",
+      "nome": "MPUV-1C Module",
+      "total_mudancas": 5,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_module_oc].Flags",
+          "t": "~",
+          "de": "",
+          "para": "uneditable"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SItemPortLoadoutEntryParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SItemPortLoadoutEntryParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SItemPortLoadoutEntryParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SItemPortLoadoutEntryParams\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "argo_mpuv_module_1p_passengerpod",
+      "nome": "MPUV-1P Module",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SItemPortDef\",\"Name\":\"hardpoint_module_oc\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SItemPortDef\",\"Name\":\"hardpoint_door_rear\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SItemPortDef\",\"Name\":\"hardpoint_module_oc\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SItemPortLoadoutEntryParams\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_consumer_goods_osoianhides",
+      "nome": "Osoian Hides",
+      "total_mudancas": 21,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams]._Type_",
+          "t": "~",
+          "de": "SEntityAudioControllerParams",
+          "para": "SAudioProxyParams"
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].audioControllerEntityType",
+          "t": "-",
+          "de": "None"
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].randomSeedCount",
+          "t": "-",
+          "de": 0
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].fullLODDistance",
+          "t": "-",
+          "de": 50.0
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].fullToLowLODDistance",
+          "t": "-",
+          "de": 55.0
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].offToLowLODDistance",
+          "t": "-",
+          "de": 145.0
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].offLODDistance",
+          "t": "-",
+          "de": 150.0
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].occlusionAttenuationScaler",
+          "t": "-",
+          "de": 0.5
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].tags",
+          "t": "-",
+          "de": "{\"_Type_\":\"TagList\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].tagTriggers",
+          "t": "-",
+          "de": "[0 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityAudioControllerParams]._Type_",
+          "t": "~",
+          "de": "SAudioProxyParams",
+          "para": "SEntityAudioControllerParams"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityAudioControllerParams].tagActions",
+          "t": "-",
+          "de": "[0 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityAudioControllerParams].audioControllerEntityType",
+          "t": "+",
+          "para": "None"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityAudioControllerParams].randomSeedCount",
+          "t": "+",
+          "para": 0
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityAudioControllerParams].fullLODDistance",
+          "t": "+",
+          "para": 9000.0
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityAudioControllerParams].fullToLowLODDistance",
+          "t": "+",
+          "para": 9050.0
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityAudioControllerParams].offToLowLODDistance",
+          "t": "+",
+          "para": 10000.0
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityAudioControllerParams].offLODDistance",
+          "t": "+",
+          "para": 10050.0
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityAudioControllerParams].occlusionAttenuationScaler",
+          "t": "+",
+          "para": 0.5
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityAudioControllerParams].tags",
+          "t": "+",
+          "para": "{\"_Type_\":\"TagList\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityAudioControllerParams].tagTriggers",
+          "t": "+",
+          "para": "[0 itens]"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_drug_altruciatoxin_a",
+      "nome": "Altruciatoxin",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromEntityOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroySelfOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromEntityOnDeath",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroySelfOnDeath",
+          "t": "+",
+          "para": false
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_drug_altruciatoxin_unprocessed_a",
+      "nome": "Revenant Tree Pollen",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromEntityOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroySelfOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromEntityOnDeath",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroySelfOnDeath",
+          "t": "+",
+          "para": false
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_drug_etam_a",
+      "nome": "E'tam",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromEntityOnDeath",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroySelfOnDeath",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromEntityOnDeath",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroySelfOnDeath",
+          "t": "+",
+          "para": true
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_drug_maze_a",
+      "nome": "Maze",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromEntityOnDeath",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroySelfOnDeath",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromEntityOnDeath",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroySelfOnDeath",
+          "t": "+",
+          "para": true
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_drug_neon_a",
+      "nome": "Neon",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromEntityOnDeath",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroySelfOnDeath",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromEntityOnDeath",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroySelfOnDeath",
+          "t": "+",
+          "para": true
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_drug_slam_a",
+      "nome": "Uncut SLAM",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromEntityOnDeath",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroySelfOnDeath",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromEntityOnDeath",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroySelfOnDeath",
+          "t": "+",
+          "para": true
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_drug_slam_unprocessed",
+      "nome": "DCSR2",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromEntityOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroySelfOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromEntityOnDeath",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroySelfOnDeath",
+          "t": "+",
+          "para": false
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_drug_widow_a",
+      "nome": "WiDoW",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromEntityOnDeath",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroySelfOnDeath",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromEntityOnDeath",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroySelfOnDeath",
+          "t": "+",
+          "para": true
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_food_gaspingweevileggs",
+      "nome": "Gasping Weevil Eggs",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromEntityOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroySelfOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromEntityOnDeath",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroySelfOnDeath",
+          "t": "+",
+          "para": false
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_gas_flammable_hydrogen",
+      "nome": "Hydrogen",
+      "total_mudancas": 123,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].Health",
+          "t": "-",
+          "de": 5.0
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromEntityOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroySelfOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].UseDirtShaderForDamage",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroyedGeometryTag",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].ExplodedGeometryTag",
+          "t": "-",
+          "de": "Exploded"
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].InteractionLocks",
+          "t": "-",
+          "de": "[3 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams]._Type_",
+          "t": "~",
+          "de": "UIOwnerEntityComponentParams",
+          "para": "SHealthComponentParams"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].startOpen",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].areScreens3D",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].areSounds3D",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].hasActions",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].element",
+          "t": "-",
+          "de": "file://./../../../../../../../libs/foundry/records/ui/uielements/buildingblocks.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].domainName",
+          "t": "-",
+          "de": "global"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].loadDistance",
+          "t": "-",
+          "de": 8.0
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].moviePath",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].variantName",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].invariantName",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].movieAutoPlay",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].loopMovie",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].forceFlashColourCorrection",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].ignoreTrackviewUnloadRequests",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].reflectLocalStateMachine",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].reflectLinkedStateMachines",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].visibiltyTags",
+          "t": "-",
+          "de": "[0 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].graph",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+          "t": "+",
+          "para": 5.0
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromEntityOnDeath",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroySelfOnDeath",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].UseDirtShaderForDamage",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroyedGeometryTag",
+          "t": "+",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].ExplodedGeometryTag",
+          "t": "+",
+          "para": "Exploded"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].InteractionLocks",
+          "t": "+",
+          "para": "[3 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams]._Type_",
+          "t": "~",
+          "de": "UIRenderToTextureEntityComponentParams",
+          "para": "UIOwnerEntityComponentParams"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].directRenderStage",
+          "t": "-",
+          "de": "None"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].compositeMaterialName",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].hideRenderNodeOnUnload",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].aspectRatioOverride",
+          "t": "-",
+          "de": 0.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].interactionDistance",
+          "t": "-",
+          "de": 2.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].transparentListDepthBias",
+          "t": "-",
+          "de": 0.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].renderFlashBeforeCamera",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].fieldOfView",
+          "t": "-",
+          "de": 90.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].nearClip",
+          "t": "-",
+          "de": 0.02
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].farClip",
+          "t": "-",
+          "de": 65536.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].renderType",
+          "t": "-",
+          "de": "FORWARD"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].fallbackTextureOnOnload",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].secondaryTarget",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].grabCameraControlParams",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].pickableCollision",
+          "t": "-",
+          "de": "Opaque"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].pickableTag",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].runtimeImageSource",
+          "t": "-",
+          "de": "UserInterface"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].runtimeImageToAggregate",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].startOpen",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].areScreens3D",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].areSounds3D",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].hasActions",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].element",
+          "t": "+",
+          "para": "file://./../../../../../../../libs/foundry/records/ui/uielements/buildingblocks.json"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].domainName",
+          "t": "+",
+          "para": "global"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].loadDistance",
+          "t": "+",
+          "para": 8.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].moviePath",
+          "t": "+",
+          "para": ""
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_gas_inert_astatine_a",
+      "nome": "Astatine",
+      "total_mudancas": 123,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].Health",
+          "t": "-",
+          "de": 5.0
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromEntityOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroySelfOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].UseDirtShaderForDamage",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroyedGeometryTag",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].ExplodedGeometryTag",
+          "t": "-",
+          "de": "Exploded"
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].InteractionLocks",
+          "t": "-",
+          "de": "[3 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams]._Type_",
+          "t": "~",
+          "de": "UIOwnerEntityComponentParams",
+          "para": "SHealthComponentParams"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].startOpen",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].areScreens3D",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].areSounds3D",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].hasActions",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].element",
+          "t": "-",
+          "de": "file://./../../../../../../../libs/foundry/records/ui/uielements/buildingblocks.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].domainName",
+          "t": "-",
+          "de": "global"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].loadDistance",
+          "t": "-",
+          "de": 8.0
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].moviePath",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].variantName",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].invariantName",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].movieAutoPlay",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].loopMovie",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].forceFlashColourCorrection",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].ignoreTrackviewUnloadRequests",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].reflectLocalStateMachine",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].reflectLinkedStateMachines",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].visibiltyTags",
+          "t": "-",
+          "de": "[0 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].graph",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+          "t": "+",
+          "para": 5.0
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromEntityOnDeath",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroySelfOnDeath",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].UseDirtShaderForDamage",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroyedGeometryTag",
+          "t": "+",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].ExplodedGeometryTag",
+          "t": "+",
+          "para": "Exploded"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].InteractionLocks",
+          "t": "+",
+          "para": "[3 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams]._Type_",
+          "t": "~",
+          "de": "UIRenderToTextureEntityComponentParams",
+          "para": "UIOwnerEntityComponentParams"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].directRenderStage",
+          "t": "-",
+          "de": "None"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].compositeMaterialName",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].hideRenderNodeOnUnload",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].aspectRatioOverride",
+          "t": "-",
+          "de": 0.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].interactionDistance",
+          "t": "-",
+          "de": 2.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].transparentListDepthBias",
+          "t": "-",
+          "de": 0.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].renderFlashBeforeCamera",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].fieldOfView",
+          "t": "-",
+          "de": 90.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].nearClip",
+          "t": "-",
+          "de": 0.02
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].farClip",
+          "t": "-",
+          "de": 65536.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].renderType",
+          "t": "-",
+          "de": "FORWARD"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].fallbackTextureOnOnload",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].secondaryTarget",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].grabCameraControlParams",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].pickableCollision",
+          "t": "-",
+          "de": "Opaque"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].pickableTag",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].runtimeImageSource",
+          "t": "-",
+          "de": "UserInterface"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].runtimeImageToAggregate",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].startOpen",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].areScreens3D",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].areSounds3D",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].hasActions",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].element",
+          "t": "+",
+          "para": "file://./../../../../../../../libs/foundry/records/ui/uielements/buildingblocks.json"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].domainName",
+          "t": "+",
+          "para": "global"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].loadDistance",
+          "t": "+",
+          "para": 8.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].moviePath",
+          "t": "+",
+          "para": ""
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_gas_inert_chlorine_a",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 123,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].Health",
+          "t": "-",
+          "de": 5.0
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromEntityOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroySelfOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].UseDirtShaderForDamage",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroyedGeometryTag",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].ExplodedGeometryTag",
+          "t": "-",
+          "de": "Exploded"
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].InteractionLocks",
+          "t": "-",
+          "de": "[3 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams]._Type_",
+          "t": "~",
+          "de": "UIOwnerEntityComponentParams",
+          "para": "SHealthComponentParams"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].startOpen",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].areScreens3D",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].areSounds3D",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].hasActions",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].element",
+          "t": "-",
+          "de": "file://./../../../../../../../libs/foundry/records/ui/uielements/buildingblocks.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].domainName",
+          "t": "-",
+          "de": "global"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].loadDistance",
+          "t": "-",
+          "de": 8.0
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].moviePath",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].variantName",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].invariantName",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].movieAutoPlay",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].loopMovie",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].forceFlashColourCorrection",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].ignoreTrackviewUnloadRequests",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].reflectLocalStateMachine",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].reflectLinkedStateMachines",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].visibiltyTags",
+          "t": "-",
+          "de": "[0 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].graph",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+          "t": "+",
+          "para": 5.0
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromEntityOnDeath",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroySelfOnDeath",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].UseDirtShaderForDamage",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroyedGeometryTag",
+          "t": "+",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].ExplodedGeometryTag",
+          "t": "+",
+          "para": "Exploded"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].InteractionLocks",
+          "t": "+",
+          "para": "[3 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams]._Type_",
+          "t": "~",
+          "de": "UIRenderToTextureEntityComponentParams",
+          "para": "UIOwnerEntityComponentParams"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].directRenderStage",
+          "t": "-",
+          "de": "None"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].compositeMaterialName",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].hideRenderNodeOnUnload",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].aspectRatioOverride",
+          "t": "-",
+          "de": 0.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].interactionDistance",
+          "t": "-",
+          "de": 2.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].transparentListDepthBias",
+          "t": "-",
+          "de": 0.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].renderFlashBeforeCamera",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].fieldOfView",
+          "t": "-",
+          "de": 90.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].nearClip",
+          "t": "-",
+          "de": 0.02
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].farClip",
+          "t": "-",
+          "de": 65536.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].renderType",
+          "t": "-",
+          "de": "FORWARD"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].fallbackTextureOnOnload",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].secondaryTarget",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].grabCameraControlParams",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].pickableCollision",
+          "t": "-",
+          "de": "Opaque"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].pickableTag",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].runtimeImageSource",
+          "t": "-",
+          "de": "UserInterface"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].runtimeImageToAggregate",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].startOpen",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].areScreens3D",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].areSounds3D",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].hasActions",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].element",
+          "t": "+",
+          "para": "file://./../../../../../../../libs/foundry/records/ui/uielements/buildingblocks.json"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].domainName",
+          "t": "+",
+          "para": "global"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].loadDistance",
+          "t": "+",
+          "para": 8.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].moviePath",
+          "t": "+",
+          "para": ""
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_gas_inert_fluorine_a",
+      "nome": "Fluorine",
+      "total_mudancas": 123,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].Health",
+          "t": "-",
+          "de": 5.0
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromEntityOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroySelfOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].UseDirtShaderForDamage",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroyedGeometryTag",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].ExplodedGeometryTag",
+          "t": "-",
+          "de": "Exploded"
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].InteractionLocks",
+          "t": "-",
+          "de": "[3 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams]._Type_",
+          "t": "~",
+          "de": "UIOwnerEntityComponentParams",
+          "para": "SHealthComponentParams"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].startOpen",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].areScreens3D",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].areSounds3D",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].hasActions",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].element",
+          "t": "-",
+          "de": "file://./../../../../../../../libs/foundry/records/ui/uielements/buildingblocks.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].domainName",
+          "t": "-",
+          "de": "global"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].loadDistance",
+          "t": "-",
+          "de": 8.0
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].moviePath",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].variantName",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].invariantName",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].movieAutoPlay",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].loopMovie",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].forceFlashColourCorrection",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].ignoreTrackviewUnloadRequests",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].reflectLocalStateMachine",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].reflectLinkedStateMachines",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].visibiltyTags",
+          "t": "-",
+          "de": "[0 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].graph",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+          "t": "+",
+          "para": 5.0
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromEntityOnDeath",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroySelfOnDeath",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].UseDirtShaderForDamage",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroyedGeometryTag",
+          "t": "+",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].ExplodedGeometryTag",
+          "t": "+",
+          "para": "Exploded"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].InteractionLocks",
+          "t": "+",
+          "para": "[3 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams]._Type_",
+          "t": "~",
+          "de": "UIRenderToTextureEntityComponentParams",
+          "para": "UIOwnerEntityComponentParams"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].directRenderStage",
+          "t": "-",
+          "de": "None"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].compositeMaterialName",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].hideRenderNodeOnUnload",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].aspectRatioOverride",
+          "t": "-",
+          "de": 0.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].interactionDistance",
+          "t": "-",
+          "de": 2.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].transparentListDepthBias",
+          "t": "-",
+          "de": 0.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].renderFlashBeforeCamera",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].fieldOfView",
+          "t": "-",
+          "de": 90.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].nearClip",
+          "t": "-",
+          "de": 0.02
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].farClip",
+          "t": "-",
+          "de": 65536.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].renderType",
+          "t": "-",
+          "de": "FORWARD"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].fallbackTextureOnOnload",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].secondaryTarget",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].grabCameraControlParams",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].pickableCollision",
+          "t": "-",
+          "de": "Opaque"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].pickableTag",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].runtimeImageSource",
+          "t": "-",
+          "de": "UserInterface"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].runtimeImageToAggregate",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].startOpen",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].areScreens3D",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].areSounds3D",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].hasActions",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].element",
+          "t": "+",
+          "para": "file://./../../../../../../../libs/foundry/records/ui/uielements/buildingblocks.json"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].domainName",
+          "t": "+",
+          "para": "global"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].loadDistance",
+          "t": "+",
+          "para": 8.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].moviePath",
+          "t": "+",
+          "para": ""
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_gas_inert_iodine_a",
+      "nome": "Iodine",
+      "total_mudancas": 123,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].Health",
+          "t": "-",
+          "de": 5.0
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromEntityOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroySelfOnDeath",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].UseDirtShaderForDamage",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroyedGeometryTag",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].ExplodedGeometryTag",
+          "t": "-",
+          "de": "Exploded"
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].InteractionLocks",
+          "t": "-",
+          "de": "[3 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams]._Type_",
+          "t": "~",
+          "de": "UIOwnerEntityComponentParams",
+          "para": "SHealthComponentParams"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].startOpen",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].areScreens3D",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].areSounds3D",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].hasActions",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].element",
+          "t": "-",
+          "de": "file://./../../../../../../../libs/foundry/records/ui/uielements/buildingblocks.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].domainName",
+          "t": "-",
+          "de": "global"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].loadDistance",
+          "t": "-",
+          "de": 8.0
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].moviePath",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].variantName",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].invariantName",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].movieAutoPlay",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].loopMovie",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].forceFlashColourCorrection",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].ignoreTrackviewUnloadRequests",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].reflectLocalStateMachine",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].reflectLinkedStateMachines",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].visibiltyTags",
+          "t": "-",
+          "de": "[0 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].graph",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+          "t": "+",
+          "para": 5.0
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromEntityOnDeath",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroySelfOnDeath",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].UseDirtShaderForDamage",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroyedGeometryTag",
+          "t": "+",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].ExplodedGeometryTag",
+          "t": "+",
+          "para": "Exploded"
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].InteractionLocks",
+          "t": "+",
+          "para": "[3 itens]"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams]._Type_",
+          "t": "~",
+          "de": "UIRenderToTextureEntityComponentParams",
+          "para": "UIOwnerEntityComponentParams"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].directRenderStage",
+          "t": "-",
+          "de": "None"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].compositeMaterialName",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].hideRenderNodeOnUnload",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].aspectRatioOverride",
+          "t": "-",
+          "de": 0.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].interactionDistance",
+          "t": "-",
+          "de": 2.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].transparentListDepthBias",
+          "t": "-",
+          "de": 0.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].renderFlashBeforeCamera",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].fieldOfView",
+          "t": "-",
+          "de": 90.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].nearClip",
+          "t": "-",
+          "de": 0.02
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].farClip",
+          "t": "-",
+          "de": 65536.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].renderType",
+          "t": "-",
+          "de": "FORWARD"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].fallbackTextureOnOnload",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].secondaryTarget",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].grabCameraControlParams",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].pickableCollision",
+          "t": "-",
+          "de": "Opaque"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].pickableTag",
+          "t": "-",
+          "de": null
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].runtimeImageSource",
+          "t": "-",
+          "de": "UserInterface"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].runtimeImageToAggregate",
+          "t": "-",
+          "de": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].startOpen",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].areScreens3D",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].areSounds3D",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].hasActions",
+          "t": "+",
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].element",
+          "t": "+",
+          "para": "file://./../../../../../../../libs/foundry/records/ui/uielements/buildingblocks.json"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].domainName",
+          "t": "+",
+          "para": "global"
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].loadDistance",
+          "t": "+",
+          "para": 8.0
+        },
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].moviePath",
+          "t": "+",
+          "para": ""
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_05x05x05_commodity_waste_a",
+      "nome": "Waste",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SEntityPhysicsControllerParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEntityPhysicsControllerParams\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_ship_exterior_argo_cargo_left",
+      "nome": "Door Control",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.VisAreaMode",
+          "t": "~",
+          "de": "Ignore_VisAreas",
+          "para": "Pivot"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_ship_exterior_argo_cargo_left_mil",
+      "nome": "Door Control",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.VisAreaMode",
+          "t": "~",
+          "de": "Ignore_VisAreas",
+          "para": "Pivot"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_ship_exterior_argo_cargo_rear",
+      "nome": "Door Control",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.VisAreaMode",
+          "t": "~",
+          "de": "Ignore_VisAreas",
+          "para": "Pivot"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_ship_exterior_argo_cargo_rear_mil",
+      "nome": "Door Control",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.VisAreaMode",
+          "t": "~",
+          "de": "Ignore_VisAreas",
+          "para": "Pivot"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_ship_exterior_argo_cargo_right",
+      "nome": "Door Control",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.VisAreaMode",
+          "t": "~",
+          "de": "Ignore_VisAreas",
+          "para": "Pivot"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_ship_exterior_argo_cargo_right_mil",
+      "nome": "Door Control",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.VisAreaMode",
+          "t": "~",
+          "de": "Ignore_VisAreas",
+          "para": "Pivot"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "lt_canister_liquid_4_a",
+      "nome": "WiDoW",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DetachFromEntityOnDeath",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SAudioProxyParams].DestroySelfOnDeath",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DetachFromEntityOnDeath",
+          "t": "+",
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DestroySelfOnDeath",
+          "t": "+",
+          "para": true
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "turret_automated_energy_balancingsize1_pu_securitynetwork",
+      "nome": "FOS-M1 Turret",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DeathExplosionParams.effect.path",
+          "t": "~",
+          "de": "14263f7e-cb75-f03d-17e1-f05dd54e5306|Environments/Generic/Generic_Explosions.LT_EXPLOSIONS.lt_explosion_single_1m3_once_1",
+          "para": "b62a8b26-b382-e79e-94de-55c9c6cbd01c|star_citizen/props/destructibles_turrets.automated_energy_hos.s1"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "turret_automated_energy_balancingsize3_pu_securitynetwork",
+      "nome": "FOS-M3 Turret",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DeathExplosionParams.effect.path",
+          "t": "~",
+          "de": "14263f7e-cb75-f03d-17e1-f05dd54e5306|Environments/Generic/Generic_Explosions.LT_EXPLOSIONS.lt_explosion_single_1m3_once_1",
+          "para": "c9015870-cd0e-ccf6-dc2f-b256eb982440|star_citizen/props/destructibles_turrets.automated_energy_hos.s3"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "turret_automated_energy_balancingsize6_pu_securitynetwork",
+      "nome": "FOS-M6 Turret",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DeathExplosionParams.effect.path",
+          "t": "~",
+          "de": "14263f7e-cb75-f03d-17e1-f05dd54e5306|Environments/Generic/Generic_Explosions.LT_EXPLOSIONS.lt_explosion_single_1m3_once_1",
+          "para": "9e1c5be8-46a6-f409-4f80-c8aa5251fe3b|star_citizen/props/destructibles_turrets.automated_energy_hos.s6"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "weapon_rack_anvl_atlas_1_slot",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[$proxy_weapon_01].MinSize",
+          "t": "~",
+          "de": 0,
+          "para": 2
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[$proxy_weapon_01].MaxSize",
+          "t": "~",
+          "de": 4,
+          "para": 3
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "argo_mpuv_1t",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.StaticEntityClassData[SEntityInsuranceProperties].shipInsuranceParams.shipEntityClassName",
+          "t": "~",
+          "de": "ARGO_MPUV_1T",
+          "para": "ARGO_MPUV"
+        }
+      ]
+    },
+    {
+      "categoria": "mining",
+      "arquivo": "miningglobalparamsship_v5",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.absorbableVolumeThreshold",
+          "t": "~",
+          "de": 40.0,
+          "para": 15.0
+        }
+      ]
+    },
+    {
+      "categoria": "tagdatabase",
+      "arquivo": "tagdatabase.tagdatabase",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.tags[Tag.96d26624-c2eb-41b2-bd92-aa7dbfa29ed1].children[Tag.c2112230-098f-4bd4-aa03-3bfa6af03b2b].children[Tag.984285ee-9b94-48c9-b11a-915fc11643a4].children[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.1cf55f65-763a-48f3-91f9-c2f2661d7daf\",\"_Type_\":\"Tag\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "i_ter_missions_sabotage_diagnostics",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "i_ter_missions_sabotage_espionage",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "i_ter_missions_sabotage_location",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "sk_star_m_hi_buttonprimarystyles",
+      "total_mudancas": 10,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.entries[RootFilledDisabled].modifiers[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BuildingBlocks_FieldModifierNumber\"}"
+        },
+        {
+          "c": "_RecordValue_.entries[RootFilledDisabled].modifiers[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_FieldModifierNumber\"}"
+        },
+        {
+          "c": "_RecordValue_.entries[RootFilledDisabled].modifiers[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_FieldModifierColor\"}"
+        },
+        {
+          "c": "_RecordValue_.entries[RootFilledDisabled].modifiers[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_FieldModifierColor\"}"
+        },
+        {
+          "c": "_RecordValue_.entries[RootFilledDisabled].modifiers[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_FieldModifierColor\"}"
+        },
+        {
+          "c": "_RecordValue_.entries[RootFilledDisabled].modifiers[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_FieldModifierColor\"}"
+        },
+        {
+          "c": "_RecordValue_.entries[RootFilledDisabled].modifiers[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_FieldModifierColor\"}"
+        },
+        {
+          "c": "_RecordValue_.entries[RootFilledTextFieldElementInstanceDisabled].modifiers[BuildingBlocks_FieldModifierColor].color.color",
+          "t": "~",
+          "de": "Background",
+          "para": "Selected"
+        },
+        {
+          "c": "_RecordValue_.entries[RootFilledTextFieldElementInstanceDisabled].modifiers[BuildingBlocks_FieldModifierColor].color.alpha",
+          "t": "~",
+          "de": 1.0,
+          "para": 0.15
+        },
+        {
+          "c": "_RecordValue_.entries[RootFilledIconElementInstanceDisabled].modifiers[BuildingBlocks_FieldModifierColor].color.alpha",
+          "t": "~",
+          "de": 1.0,
+          "para": 0.4
+        }
+      ]
+    }
+  ],
+  "textos": {
+    "en": {
+      "novos": [
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_01",
+          "texto": "Salvo Frag Pistol Magazine"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_02",
+          "texto": "LH86 Pistol Magazine"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_03",
+          "texto": "Demeco LMG Battery"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_04",
+          "texto": "P4-AR Magazine"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_05",
+          "texto": "ParaMed Refill"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_06",
+          "texto": "P4-AR Rifle"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_07",
+          "texto": "Weapon Scope"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_08",
+          "texto": "Demeco LMG"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_09",
+          "texto": "Morozov-SH Snowdrift Armor Piece"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_10",
+          "texto": "Weapon Attachment"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_11",
+          "texto": "Weapon Scope"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_12",
+          "texto": "Weapon Attachment"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_13",
+          "texto": "LH86 \"Desert Shadow\" Pistol"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_14",
+          "texto": "Salvo Frag Pistol"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_15",
+          "texto": "Devestator \"Desert Shadow\" Shotgun"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_16",
+          "texto": "MaxLift Tractor Beam"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_17",
+          "texto": "Waveshift Mining Gadget"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_18",
+          "texto": "BoreMax Mining Gadget"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_19",
+          "texto": "Okunis Mining Gadget"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_20",
+          "texto": "Stalwart Mining Gadget"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_21",
+          "texto": "Sabir Mining"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_22",
+          "texto": "OptiMax Mining"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_23",
+          "texto": "Cambio SRT Canister"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_24",
+          "texto": "LifeGuard Refill"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_25",
+          "texto": "Red/Silver Armor Piece"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_26",
+          "texto": "Red/Silver Armor Piece"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_27",
+          "texto": "Weapon Attachment"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_28",
+          "texto": "FarSight Scope"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_29",
+          "texto": "Delta LL Scope"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_30",
+          "texto": "ORC-mkV Arms Red"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_31",
+          "texto": "ORC-mkV Core Red"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_32",
+          "texto": "G-2 Helmet Red"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_33",
+          "texto": "ORC-mkV Legs Red"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_34",
+          "texto": "Omarof Scope"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_35",
+          "texto": "Weapon Attachment"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_36",
+          "texto": "Hellion Pistol Variant or Ammo"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_37",
+          "texto": "Model-K2 Rifle Variant or Ammo"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_38",
+          "texto": "Verdict LMG Variant or Ammo"
+        },
+        {
+          "chave": "BP_MISSIONREWARD_NYX_Missionboard_39",
+          "texto": "Armor Piece or Weapon"
+        },
+        {
+          "chave": "Hockrow_RecoverItem_Teachs_Desc_001",
+          "texto": "Hockrow Agency \\nCase File #RO4E57ES\\nLead Investigator: Arken Mallor\\n\\nCase Summary: \\nThe lead mechanic at Teach's Ship Shop, brother-to-the-owner Clarence Cleever, had to let a mechanic go a few weeks back, and the disgruntled ex-employee made off with his <EM4>personalized set of tools</EM4>. He's had them for decades and is very eager to see their return. That's why he has offered an extra incentive to speed their recovery - a <EM4>MISC PELICAN</EM4>. It's seems the original buyer was a no-show so their loss has become your gain.\\n\\nContract Investigator Actions:\\nRoute to <EM4>~mission(Location|Address)</EM4>, recover the <EM4>missing tool set</EM4> and return them to <EM4>a delivery locker at Teach's Ship Shop</EM4>.\\n\\nAdditional Notes:\\nIt's unclear what hostilities you might encounter while investigating, so I leave it to you to ensure your own safety."
+        },
+        {
+          "chave": "Hockrow_RecoverItem_Teachs_Obj_Long_001",
+          "texto": "Deliver ~mission(Item) to a delivery locker at Teach's Ship Shop in Levski."
+        },
+        {
+          "chave": "Hockrow_RecoverItem_Teachs_Obj_Short_001",
+          "texto": "Deliver ~mission(Item) to Teach's"
+        },
+        {
+          "chave": "Hockrow_RecoverItem_Teachs_Title_001",
+          "texto": "Tools Stolen from Teach's"
+        },
+        {
+          "chave": "Item_Desc_Carryable_2H_FL_Container_anim_socket_Set_Static",
+          "texto": "This tool set is the property of Clarence Cleever. If found please return to Teach's Ship Shop in Levski."
+        },
+        {
+          "chave": "Item_Name_Carryable_2H_FL_Container_anim_socket_Set_Static",
+          "texto": "Cleever's Tool Set"
+        },
+        {
+          "chave": "item_DescARGO_MPUV_Module_1C_CargoPod",
+          "texto": "A ubiquitous intergalactic stevedore, vast numbers of Argo MPUV outfitted with the 1C cargo module are responsible for loading and unloading goods onto ships that can't otherwise land on planets or drydocks. "
+        },
+        {
+          "chave": "item_DescARGO_MPUV_Module_1P_PassengerPod",
+          "texto": "The 1P passenger module for the Argo MPUV is geared towards a simple but incredibly important responsibility: moving groups of people from place to place."
+        },
+        {
+          "chave": "item_DescARGO_MPUV_Module_1T_CargoGrid",
+          "texto": "The 1T module for the Argo MPUV is outfitted to handily move cargo containers on and off its cargo-grid via tractor beam making it an ideal support vehicle at landing zones and space stations."
+        },
+        {
+          "chave": "item_NameARGO_MPUV_Module_1C_CargoPod",
+          "texto": "MPUV-1C Module"
+        },
+        {
+          "chave": "item_NameARGO_MPUV_Module_1P_PassengerPod",
+          "texto": "MPUV-1P Module"
+        },
+        {
+          "chave": "item_NameARGO_MPUV_Module_1T_CargoGrid",
+          "texto": "MPUV-1T Module"
+        },
+        {
+          "chave": "item_desc_FLBL_ARGO_MPUV_1T_Handling,P",
+          "texto": "Manufacturer: Broad & Rabiee\\nType: Flight Blade\\n\\nUnlock the potential of your Argo MPUV with the PHB Flight Blade from Broad & Rabiee. By re-allocating forward thrust resources, you can expect your ship to deliver increased precision handling during tight maneuvers."
+        },
+        {
+          "chave": "item_desc_FLBL_ARGO_MPUV_1T_Speed,P",
+          "texto": "Manufacturer: Broad & Rabiee\\nType: Flight Blade\\n\\nUnlock the potential of your Argo MPUV with the TSB Flight Blade from Broad & Rabiee. By re-allocating lateral thrust resources, you can expect your ship to deliver increased top speeds in the straightaway."
+        },
+        {
+          "chave": "vehicle_DescARGO_MPUV_Base",
+          "texto": "Manufacturer: Argo Astronautics \\nFocus: Modular \\n\\nThe Argo MPUV platform consists of a universal cab that can be attached to a variety of different role-specific modules. Easy to pick up and fly, the versatility and small scale of this multi-purpose utility vehicle have made it a common sight across space docks throughout the Empire as it works tirelessly to safely transfer people, cargo and more to their next destination."
+        },
+        {
+          "chave": "vehicle_DescMISC_Raptor",
+          "texto": "Manufacturer: MISC\\nFocus: Cleaning\\n\\nIt’s a filthy galaxy, but MISC RAPTOR (Reclamation and Personal Transportation of Rubbish) is your ultimate weapon to fight the war against garbage. Factory-equipped with street-grade, heavy-duty industrial scrubbers to tackle the largest of messes with total accuracy and confidence, the RAPTOR has everything you need for your crusade of cleanliness onboard. From the comfortable, odor-reducing cab to the large trash-storage receptacle, see for yourself why the RAPTOR is the custodial vehicle of choice for heroes willing to get their hands dirty."
+        },
+        {
+          "chave": "vehicle_DescMISC_Raptor_Base_Module",
+          "texto": "This pod was designed to hold trash and rubbish that is swept up by the MISC RAPTOR."
+        },
+        {
+          "chave": "vehicle_DescMISC_Raptor_Cargo",
+          "texto": "Manufacturer: MISC\\nFocus: Light Freight\\n\\nIf there’s one universal truth when it comes to managing your gear and supplies is that it never seems to be where you need it. That’s why MISC made the PELICAN (Personal Equipment Loader Including Cargo and Necessities). Featuring a tough cargo bed that can hold up against bumps in the road, the PELICAN is the truck the Empire chooses for transport solutions and local cargo logistic management.\\n"
+        },
+        {
+          "chave": "vehicle_DescMISC_Raptor_Cargo_Module",
+          "texto": "This cargo bed can be fitted onto the back of both the MISC PELICAN and MISC RAPTOR and used to transport gear and deliver shipments."
+        },
+        {
+          "chave": "vehicle_NameARGO_MPUV_Base",
+          "texto": "Argo MPUV"
+        },
+        {
+          "chave": "vehicle_NameMISC_Raptor",
+          "texto": "MISC RAPTOR"
+        },
+        {
+          "chave": "vehicle_NameMISC_Raptor_Base_Module",
+          "texto": "RAPTOR Rubbish Pod"
+        },
+        {
+          "chave": "vehicle_NameMISC_Raptor_Cargo",
+          "texto": "MISC PELICAN"
+        },
+        {
+          "chave": "vehicle_NameMISC_Raptor_Cargo_Module",
+          "texto": "PELICAN Cargo Bed"
+        },
+        {
+          "chave": "vehicle_NameMISC_Raptor_Cargo_Short",
+          "texto": "PELICAN"
+        },
+        {
+          "chave": "vehicle_NameMISC_Raptor_Short",
+          "texto": "RAPTOR"
+        }
+      ],
+      "removidos": [
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_01",
+          "texto": "Salvo Frag Pistol Magazine Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_02",
+          "texto": "LH86 Pistol Magazine Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_03",
+          "texto": "Demeco LMG Battery Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_04",
+          "texto": "P4-AR Magazine Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_05",
+          "texto": "ParaMed Refill Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_06",
+          "texto": "P4-AR Rifle Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_07",
+          "texto": "Weapon Scope Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_08",
+          "texto": "Demeco LMG Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_09",
+          "texto": "Morozov-SH Snowdrift Armor Piece Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_10",
+          "texto": "Weapon Attachment Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_11",
+          "texto": "Weapon Scope Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_12",
+          "texto": "Weapon Attachment Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_13",
+          "texto": "LH86 \"Desert Shadow\" Pistol Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_14",
+          "texto": "Salvo Frag Pistol Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_15",
+          "texto": "Devestator \"Desert Shadow\" Shotgun Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_16",
+          "texto": "MaxLift Tractor Beam Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_17",
+          "texto": "Waveshift Mining Gadget Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_18",
+          "texto": "BoreMax Mining Gadget Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_19",
+          "texto": "Okunis Mining Gadget Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_20",
+          "texto": "Stalwart Mining Gadget Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_21",
+          "texto": "Sabir Mining Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_22",
+          "texto": "OptiMax Mining Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_23",
+          "texto": "Cambio SRT Canister Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_24",
+          "texto": "LifeGuard Refill Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_25",
+          "texto": "Red/Silver Armor Piece Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_26",
+          "texto": "Red/Silver Armor Piece Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_27",
+          "texto": "Weapon Attachment Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_28",
+          "texto": "FarSight Scope Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_29",
+          "texto": "Delta LL Scope Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_30",
+          "texto": "ORC-mkV Arms Red Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_31",
+          "texto": "ORC-mkV Core Red Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_32",
+          "texto": "G-2 Helmet Red Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_33",
+          "texto": "ORC-mkV Legs Red Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_34",
+          "texto": "Omarof Scope Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_35",
+          "texto": "Weapon Attachment Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_36",
+          "texto": "Hellion Pistol Variant or Ammo Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_37",
+          "texto": "Model-K2 Rifle Variant or Ammo Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_38",
+          "texto": "Verdict LMG Variant or Ammo Blueprint"
+        },
+        {
+          "chave": "BP_MISSIONRWARD_NYX_Missionboard_39",
+          "texto": "Armor Piece or Weapon Blueprint"
+        },
+        {
+          "chave": "item_desc_FLBL_ARGO_MPUV_1T_Handling",
+          "texto": "Manufacturer: Broad & Rabiee\\nType: Flight Blade\\n\\nUnlock the potential of your Argo MPUV-1T with the PHB Flight Blade from Broad & Rabiee. By re-allocating forward thrust resources, you can expect your ship to deliver increased precision handling during tight maneuvers."
+        },
+        {
+          "chave": "item_desc_FLBL_ARGO_MPUV_1T_Speed",
+          "texto": "Manufacturer: Broad & Rabiee\\nType: Flight Blade\\n\\nUnlock the potential of your Argo MPUV-1T with the TSB Flight Blade from Broad & Rabiee. By re-allocating lateral thrust resources, you can expect your ship to deliver increased top speeds in the straightaway."
+        }
+      ],
+      "alterados": [
+        {
+          "chave": "item_DescMPUV_1T_Paint_Lightgrey_Grey",
+          "de": "The Storm Grey is an all grey livery for the MPUV-1T. Its subtle style is an ideal choice for those not wanting to draw too much attention.",
+          "para": "The Storm Grey is an all grey livery for the MPUV. Its subtle style is an ideal choice for those not wanting to draw too much attention."
+        },
+        {
+          "chave": "item_DescMPUV_1T_Paint_Red_Black_Metallic",
+          "de": "Vibrant red and black, the Firebrand livery brings a bold look to the MPUV-1T.",
+          "para": "Vibrant red and black, the Firebrand livery brings a bold look to the MPUV."
+        },
+        {
+          "chave": "item_DescMPUV_1T_Paint_Yellow_Black",
+          "de": "Announce your arrival with the Sunlight livery for the MPUV-1T. Featuring a bold yellow base color, the livery makes it easier to see the ship during recovery operations.",
+          "para": "Announce your arrival with the Sunlight livery for the MPUV. Featuring a bold yellow base color, the livery makes it easier to see the ship during recovery operations."
+        },
+        {
+          "chave": "item_NameMPUV_1T_Paint_Lightgrey_Grey",
+          "de": "MPUV-1T Storm Grey Livery",
+          "para": "MPUV Storm Grey Livery"
+        },
+        {
+          "chave": "item_NameMPUV_1T_Paint_Red_Black_Metallic",
+          "de": "MPUV-1T Firebrand Livery",
+          "para": "MPUV Firebrand Livery"
+        },
+        {
+          "chave": "item_NameMPUV_1T_Paint_Yellow_Black",
+          "de": "MPUV-1T Sunlight Livery",
+          "para": "MPUV Sunlight Livery"
+        },
+        {
+          "chave": "item_desc_FLBL_ARGO_MPUV_1T_standard",
+          "de": "Manufacturer: Argo Astronautics\\nType: Flight Blade\\n\\nThis is the standard issue flight blade for the Argo MPUV-1T.",
+          "para": "Manufacturer: Argo Astronautics\\nType: Flight Blade\\n\\nThis is the standard issue flight blade for the Argo MPUV."
+        },
+        {
+          "chave": "item_name_FLBL_ARGO_MPUV_1T_Handling",
+          "de": "MPUV-1T PHB Flight Blade",
+          "para": "MPUV PHB Flight Blade"
+        },
+        {
+          "chave": "item_name_FLBL_ARGO_MPUV_1T_Speed",
+          "de": "MPUV-1T TSB Flight Blade",
+          "para": "MPUV TSB Flight Blade"
+        },
+        {
+          "chave": "item_name_FLBL_ARGO_MPUV_1T_standard",
+          "de": "MPUV-1T Standard Flight Blade",
+          "para": "MPUV Standard Flight Blade"
+        }
+      ]
+    },
+    "pt": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    },
+    "es": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    }
+  }
+}

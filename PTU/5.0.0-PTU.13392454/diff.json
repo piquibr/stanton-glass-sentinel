@@ -1,0 +1,2947 @@
+{
+  "esquema": 1,
+  "canal": "PTU",
+  "de": {
+    "versao": "5.0.0-PTU.13381898",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13381898",
+      "pasta": "PTU/5.0.0-PTU.13381898",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.204.12554",
+        "BuildDateStamp": "Tue Dec 08 2026",
+        "BuildId": "3cc41e35-3940-4ad9-acfc-2b8f45ffe876",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": "13189109"
+      },
+      "data_p4k": {
+        "bytes": 168148578304,
+        "modificado": "2026-12-09 10:53 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-09",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66517,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3405366072
+      }
+    }
+  },
+  "para": {
+    "versao": "5.0.0-PTU.13392454",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13392454",
+      "pasta": "PTU/5.0.0-PTU.13392454",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.204.23110",
+        "BuildDateStamp": "Wed Dec 09 2026",
+        "BuildId": "eec59ee0-cf07-41b4-b57c-0bb38a826091",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": "13189109"
+      },
+      "data_p4k": {
+        "bytes": 168151912448,
+        "modificado": "2026-12-10 00:06 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-10",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66595,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3409113233
+      }
+    }
+  },
+  "gerado": "2026-12-12T15:57:24Z",
+  "totais": {
+    "novos": 78,
+    "removidos": 0,
+    "alterados": 448,
+    "mudancas_comuns": 13,
+    "registros_com_mudanca_propria": 71,
+    "arquivos_git": 537
+  },
+  "categorias": [
+    {
+      "categoria": "starmap/pu",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 293
+    },
+    {
+      "categoria": "entities/scitem",
+      "novos": 33,
+      "removidos": 0,
+      "alterados": 74
+    },
+    {
+      "categoria": "entities/spaceships",
+      "novos": 1,
+      "removidos": 0,
+      "alterados": 30
+    },
+    {
+      "categoria": "gamemode",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 21
+    },
+    {
+      "categoria": "actor/actors",
+      "novos": 13,
+      "removidos": 0,
+      "alterados": 3
+    },
+    {
+      "categoria": "tintpalettes/brand",
+      "novos": 14,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "entities/groundvehicles",
+      "novos": 2,
+      "removidos": 0,
+      "alterados": 8
+    },
+    {
+      "categoria": "scitemmanufacturer/paintcolorlogos",
+      "novos": 9,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "interactionconditions/presets",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 8
+    },
+    {
+      "categoria": "entities/basebuilding",
+      "novos": 2,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "inventorycontainers/ships",
+      "novos": 2,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 2
+    },
+    {
+      "categoria": "audio/wheelaudiosurfacemaps",
+      "novos": 1,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "entities/entityspawners",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "gamemode/playerdefaultloadouts",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "missiondata/pu_items",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "reputation/scopes",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "resourcetypedatabase",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "starmap",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "tagdatabase",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "transportsystem",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "ui/vehicleentrance",
+      "novos": 1,
+      "removidos": 0,
+      "alterados": 0
+    }
+  ],
+  "novos": [
+    {
+      "arquivo": "v2_combatant_criminal_captain_ninetails_defendareaassignable",
+      "nome": "Human",
+      "categoria": "actor/actors"
+    },
+    {
+      "arquivo": "v2_combatant_criminal_clothing_pistol_ninetails_defendareaassignable",
+      "nome": "Human",
+      "categoria": "actor/actors"
+    },
+    {
+      "arquivo": "v2_combatant_criminal_heavy_lmg_elite_ninetails_defendareaassignable",
+      "nome": "Human",
+      "categoria": "actor/actors"
+    },
+    {
+      "arquivo": "v2_combatant_criminal_heavy_lmg_ninetails_defendareaassignable",
+      "nome": "Human",
+      "categoria": "actor/actors"
+    },
+    {
+      "arquivo": "v2_combatant_criminal_light_smg_elite_ninetails_defendareaassignable",
+      "nome": "Human",
+      "categoria": "actor/actors"
+    },
+    {
+      "arquivo": "v2_combatant_criminal_light_smg_ninetails_defendareaassignable",
+      "nome": "Human",
+      "categoria": "actor/actors"
+    },
+    {
+      "arquivo": "v2_combatant_criminal_light_sniper_elite_ninetails_defendareaassignable",
+      "nome": "Human",
+      "categoria": "actor/actors"
+    },
+    {
+      "arquivo": "v2_combatant_criminal_light_sniper_ninetails_defendareaassignable",
+      "nome": "Human",
+      "categoria": "actor/actors"
+    },
+    {
+      "arquivo": "v2_combatant_criminal_medium_glauncher_ninetails_defendareaassignable",
+      "nome": "Human",
+      "categoria": "actor/actors"
+    },
+    {
+      "arquivo": "v2_combatant_criminal_medium_rifle_elite_ninetails_defendareaassignable",
+      "nome": "Human",
+      "categoria": "actor/actors"
+    },
+    {
+      "arquivo": "v2_combatant_criminal_medium_rifle_ninetails_defendareaassignable",
+      "nome": "Human",
+      "categoria": "actor/actors"
+    },
+    {
+      "arquivo": "v2_combatant_criminal_medium_shotgun_elite_ninetails_defendareaassignable",
+      "nome": "Human",
+      "categoria": "actor/actors"
+    },
+    {
+      "arquivo": "v2_combatant_criminal_medium_shotgun_ninetails_defendareaassignable",
+      "nome": "Human",
+      "categoria": "actor/actors"
+    },
+    {
+      "arquivo": "anvl_auxilia",
+      "categoria": "audio/wheelaudiosurfacemaps"
+    },
+    {
+      "arquivo": "basebuilding_interactables_itemfabricator_vehicle_anvl_auxilia",
+      "nome": "RediMake \"HM6\" Item Fabricator",
+      "categoria": "entities/basebuilding"
+    },
+    {
+      "arquivo": "basebuilding_interactables_itemfabricator_vehicle_grin_mfc",
+      "nome": "RediMake \"MXC\" Item Fabricator",
+      "categoria": "entities/basebuilding"
+    },
+    {
+      "arquivo": "anvl_auxilia",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/groundvehicles"
+    },
+    {
+      "arquivo": "grin_mfc",
+      "nome": "Greycat MFC",
+      "categoria": "entities/groundvehicles"
+    },
+    {
+      "arquivo": "carryable_tbo_fl_16scu_commodity_processedgoods_hydrogenfuel",
+      "nome": "Hydrogen Fuel",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "carryable_tbo_fl_1scu_commodity_processedgoods_hydrogenfuel",
+      "nome": "Hydrogen Fuel",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "carryable_tbo_fl_24scu_commodity_processedgoods_hydrogenfuel",
+      "nome": "Hydrogen Fuel",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "carryable_tbo_fl_2scu_commodity_processedgoods_hydrogenfuel",
+      "nome": "Hydrogen Fuel",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "carryable_tbo_fl_32scu_commodity_processedgoods_hydrogenfuel",
+      "nome": "Hydrogen Fuel",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "carryable_tbo_fl_4scu_commodity_processedgoods_hydrogenfuel",
+      "nome": "Hydrogen Fuel",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "carryable_tbo_fl_8scu_commodity_processedgoods_hydrogenfuel",
+      "nome": "Hydrogen Fuel",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "grin_mfc_door_exterior_decal",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "door_rn_roomconnector_breachable_openclose_ip_auxilia_left",
+      "nome": "Door",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "door_rn_roomconnector_breachable_openclose_ip_auxilia_right",
+      "nome": "Door",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "door_rn_roomconnector_breachable_openreverse_grin_mfc_rear_door",
+      "nome": "Door",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "armr_anvl_auxilia",
+      "nome": "Hull Armor",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "armr_grin_mfc",
+      "nome": "Hull Armor",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "grin_mfc_cargogrid",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "anvl_auxilia_cargogrid",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "controller_shield_anvl_auxilia",
+      "nome": "SHIELDS",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "htnk_grin_mfc",
+      "nome": "Internal Tank",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "anvl_auxilia_attachedpart_bodyrear",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "grin_floor_module_mfc",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "grin_rear_module_mfc",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "paint_atlas_black_green_brown_camo",
+      "nome": "HM6 Arbor Camo Livery",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "paint_atlas_black_red_white",
+      "nome": "HM6 Firefront Livery",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "paint_atlas_grey",
+      "nome": "HM6 Stonefall Livery",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "paint_atlas_metal",
+      "nome": "HM6 Jade Storm Livery",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "paint_mtc_blue_grey_red",
+      "nome": "MXC Steelheart Livery",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "paint_mtc_gold_grey_grey",
+      "nome": "MXC Goldstrike Livery",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "paint_mtc_green_brown_green",
+      "nome": "MXC Backwoods Camo Livery",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "paint_mtc_green_green_yellow",
+      "nome": "MXC Purslane Livery",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "paint_sabre_khaki_grey_khaki",
+      "nome": "Sabre \"Derivation\" Livery",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "softlock_engineeringscreen_grin_mfc",
+      "nome": "Screen",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "vehicle_display_anvl_auxilia",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "bed_single_medical_ship_nocanister_t2_auxilia",
+      "nome": "Medical Bed",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "anvl_auxilia_remote_top_turret",
+      "nome": "Turret",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "drak_command_module_collector_industrial",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/spaceships"
+    },
+    {
+      "arquivo": "anvl_auxilia_cargogrid_is",
+      "categoria": "inventorycontainers/ships"
+    },
+    {
+      "arquivo": "grin_mfc_cargogrid_template",
+      "categoria": "inventorycontainers/ships"
+    },
+    {
+      "arquivo": "paint_atlas_black_green_brown_camo_logo",
+      "nome": "Origin Jumpworks",
+      "categoria": "scitemmanufacturer/paintcolorlogos"
+    },
+    {
+      "arquivo": "paint_atlas_black_red_white_logo",
+      "nome": "Origin Jumpworks",
+      "categoria": "scitemmanufacturer/paintcolorlogos"
+    },
+    {
+      "arquivo": "paint_atlas_grey_logo",
+      "nome": "Origin Jumpworks",
+      "categoria": "scitemmanufacturer/paintcolorlogos"
+    },
+    {
+      "arquivo": "paint_atlas_metal_logo",
+      "nome": "Origin Jumpworks",
+      "categoria": "scitemmanufacturer/paintcolorlogos"
+    },
+    {
+      "arquivo": "paint_mtc_blue_grey_red_logo",
+      "nome": "Greycat Industrial",
+      "categoria": "scitemmanufacturer/paintcolorlogos"
+    },
+    {
+      "arquivo": "paint_mtc_gold_grey_grey_logo",
+      "nome": "Greycat Industrial",
+      "categoria": "scitemmanufacturer/paintcolorlogos"
+    },
+    {
+      "arquivo": "paint_mtc_green_brown_green_logo",
+      "nome": "Greycat Industrial",
+      "categoria": "scitemmanufacturer/paintcolorlogos"
+    },
+    {
+      "arquivo": "paint_mtc_green_green_yellow_logo",
+      "nome": "Greycat Industrial",
+      "categoria": "scitemmanufacturer/paintcolorlogos"
+    },
+    {
+      "arquivo": "paint_sabre_khaki_grey_khaki_logo",
+      "nome": "Aegis Dynamics",
+      "categoria": "scitemmanufacturer/paintcolorlogos"
+    },
+    {
+      "arquivo": "aegs_khaki_grey_khaki",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "anvl_atlas_auxilia_int_medical",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "anvl_atlas_black_red_white",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "anvl_atlas_vip_metal",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "anvl_auxilia_black_green_brown",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "anvl_auxilia_default",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "anvl_auxilia_grey",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "anvl_auxilia_grey_green_brown",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "faction_wikelo_e",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "grin_mfc_blue_grey_red",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "grin_mfc_default",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "grin_mfc_gold_grey_grey",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "grin_mfc_green_brown_green",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "grin_mfc_green_green_yellow",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "anvl_auxilia",
+      "categoria": "ui/vehicleentrance"
+    }
+  ],
+  "removidos": [],
+  "comuns": [
+    {
+      "categoria": "starmap/pu",
+      "n": 293,
+      "mudanca": {
+        "c": "_RecordValue_.overrideShowInRouteOnly",
+        "t": "~",
+        "de": "True",
+        "para": "False"
+      },
+      "exemplos": [
+        "<= UNINITIALIZED =>",
+        "Pyro - Castra Jump Point",
+        "Pyro - Hadrian Jump Point",
+        "Pyro - Nyx Jump Point",
+        "Pyro - Oso Jump Point",
+        "Pyro - Terra Jump Point",
+        "<= UNINITIALIZED =>",
+        "Stanton - Magnus Jump Point",
+        "Stanton-Pyro Jump Point",
+        "INS Jericho",
+        "Stanton-Pyro Jump Point Wreck Site",
+        "Stanton - Terra Jump Point",
+        "<= UNINITIALIZED =>",
+        "Nyx - Bremen Jump Point",
+        "Nyx - Stanton Jump Point",
+        "Nyx - Odin Jump Point",
+        "Nyx - Pyro Jump Point",
+        "Nyx - Stanton Jump Point",
+        "Nyx - Virgil Jump Point",
+        "Pyro - Cano Jump Point",
+        "Pyro-Stanton Jump Point",
+        "PYR1 L1",
+        "PYR1 L2",
+        "PYR1 L3",
+        "PYR1 L1-A",
+        "PYR1 L1-A Entrance",
+        "PYR1 L1-B",
+        "PYR1 L1-B Entrance",
+        "PYR1 L1-C",
+        "PYR1 L1-C Entrance",
+        "PYR1 L1-D",
+        "PYR1 L1-D Entrance",
+        "PYR1 L2-A",
+        "PYR1 L2-A Entrance",
+        "PYR1 L2-B",
+        "PYR1 L2-B Entrance",
+        "PYR1 L2-C",
+        "PYR1 L2-C Entrance",
+        "PYR1 L2-D",
+        "PYR1 L2-D Entrance"
+      ]
+    },
+    {
+      "categoria": "starmap/pu",
+      "n": 272,
+      "mudanca": {
+        "c": "_RecordValue_.type._RecordId_",
+        "t": "~",
+        "de": "e60452a5-b85c-4ab1-97e7-9cefb466f87b",
+        "para": "48bd326d-8e7c-45c3-8ab0-2e4c6152789f"
+      },
+      "exemplos": [
+        "PYR1 L1",
+        "PYR1 L2",
+        "PYR1 L3",
+        "PYR1 L1-A",
+        "PYR1 L1-A Entrance",
+        "PYR1 L1-B",
+        "PYR1 L1-B Entrance",
+        "PYR1 L1-C",
+        "PYR1 L1-C Entrance",
+        "PYR1 L1-D",
+        "PYR1 L1-D Entrance",
+        "PYR1 L2-A",
+        "PYR1 L2-A Entrance",
+        "PYR1 L2-B",
+        "PYR1 L2-B Entrance",
+        "PYR1 L2-C",
+        "PYR1 L2-C Entrance",
+        "PYR1 L2-D",
+        "PYR1 L2-D Entrance",
+        "PYR1 L3-A",
+        "PYR1 L3-A Entrance",
+        "PYR1 L3-B",
+        "PYR1 L3-B Entrance",
+        "PYR1 L3-C",
+        "PYR1 L3-C Entrance",
+        "PYR1 L3-D",
+        "PYR1 L3-D Entrance",
+        "PYR1 L4-A",
+        "PYR1 L4-A Entrance",
+        "PYR1 L4-B",
+        "PYR1 L4-B Entrance",
+        "PYR1 L4-C",
+        "PYR1 L4-C Entrance",
+        "PYR1 L4-D",
+        "PYR1 L4-C Entrance",
+        "PYR1 L5-A",
+        "PYR1 L5-A Entrance",
+        "PYR1 L5-B",
+        "PYR1 L5-B Entrance",
+        "PYR1 L5-C"
+      ]
+    },
+    {
+      "categoria": "starmap/pu",
+      "n": 272,
+      "mudanca": {
+        "c": "_RecordValue_.type._RecordName_",
+        "t": "~",
+        "de": "StarMapObjectType.e60452a5-b85c-4ab1-97e7-9cefb466f87b",
+        "para": "StarMapObjectType.48bd326d-8e7c-45c3-8ab0-2e4c6152789f"
+      },
+      "exemplos": [
+        "PYR1 L1",
+        "PYR1 L2",
+        "PYR1 L3",
+        "PYR1 L1-A",
+        "PYR1 L1-A Entrance",
+        "PYR1 L1-B",
+        "PYR1 L1-B Entrance",
+        "PYR1 L1-C",
+        "PYR1 L1-C Entrance",
+        "PYR1 L1-D",
+        "PYR1 L1-D Entrance",
+        "PYR1 L2-A",
+        "PYR1 L2-A Entrance",
+        "PYR1 L2-B",
+        "PYR1 L2-B Entrance",
+        "PYR1 L2-C",
+        "PYR1 L2-C Entrance",
+        "PYR1 L2-D",
+        "PYR1 L2-D Entrance",
+        "PYR1 L3-A",
+        "PYR1 L3-A Entrance",
+        "PYR1 L3-B",
+        "PYR1 L3-B Entrance",
+        "PYR1 L3-C",
+        "PYR1 L3-C Entrance",
+        "PYR1 L3-D",
+        "PYR1 L3-D Entrance",
+        "PYR1 L4-A",
+        "PYR1 L4-A Entrance",
+        "PYR1 L4-B",
+        "PYR1 L4-B Entrance",
+        "PYR1 L4-C",
+        "PYR1 L4-C Entrance",
+        "PYR1 L4-D",
+        "PYR1 L4-C Entrance",
+        "PYR1 L5-A",
+        "PYR1 L5-A Entrance",
+        "PYR1 L5-B",
+        "PYR1 L5-B Entrance",
+        "PYR1 L5-C"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 26,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+        "t": "~",
+        "de": null,
+        "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/aegs/sabre/aegs_khaki_grey_khaki.json"
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 21,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAttachableComponentParams].AttachDef.inventoryOccupancyDimensions.x",
+        "t": "~",
+        "de": 0.15,
+        "para": 0.4466009
+      },
+      "exemplos": [
+        "Cassandra",
+        "Predator",
+        "Spyglass",
+        "BroadSpec",
+        "FullSpec",
+        "Observer",
+        "Surveyor",
+        "Epier",
+        "Savoir",
+        "V801-12",
+        "Vigilance",
+        "Delphi RS-20",
+        "SNS-R6x",
+        "SNS-R5x",
+        "SNS-R7x",
+        "<= PLACEHOLDER =>",
+        "Mauler Radar",
+        "Agrippa",
+        "Battani",
+        "Chernykh",
+        "Fawad"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 21,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAttachableComponentParams].AttachDef.inventoryOccupancyDimensions.y",
+        "t": "~",
+        "de": 0.15,
+        "para": 3.316511
+      },
+      "exemplos": [
+        "Cassandra",
+        "Predator",
+        "Spyglass",
+        "BroadSpec",
+        "FullSpec",
+        "Observer",
+        "Surveyor",
+        "Epier",
+        "Savoir",
+        "V801-12",
+        "Vigilance",
+        "Delphi RS-20",
+        "SNS-R6x",
+        "SNS-R5x",
+        "SNS-R7x",
+        "<= PLACEHOLDER =>",
+        "Mauler Radar",
+        "Agrippa",
+        "Battani",
+        "Chernykh",
+        "Fawad"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 21,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAttachableComponentParams].AttachDef.inventoryOccupancyDimensions.z",
+        "t": "~",
+        "de": 0.15,
+        "para": 0.801895
+      },
+      "exemplos": [
+        "Cassandra",
+        "Predator",
+        "Spyglass",
+        "BroadSpec",
+        "FullSpec",
+        "Observer",
+        "Surveyor",
+        "Epier",
+        "Savoir",
+        "V801-12",
+        "Vigilance",
+        "Delphi RS-20",
+        "SNS-R6x",
+        "SNS-R5x",
+        "SNS-R7x",
+        "<= PLACEHOLDER =>",
+        "Mauler Radar",
+        "Agrippa",
+        "Battani",
+        "Chernykh",
+        "Fawad"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 21,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAttachableComponentParams].AttachDef.inventoryOccupancyDimensionsUIOverride",
+        "t": "~",
+        "de": null,
+        "para": "{\"_Type_\":\"Vec3\"}"
+      },
+      "exemplos": [
+        "Cassandra",
+        "Predator",
+        "Spyglass",
+        "BroadSpec",
+        "FullSpec",
+        "Observer",
+        "Surveyor",
+        "Epier",
+        "Savoir",
+        "V801-12",
+        "Vigilance",
+        "Delphi RS-20",
+        "SNS-R6x",
+        "SNS-R5x",
+        "SNS-R7x",
+        "<= PLACEHOLDER =>",
+        "Mauler Radar",
+        "Agrippa",
+        "Battani",
+        "Chernykh",
+        "Fawad"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 21,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SAttachableComponentParams].AttachDef.inventoryOccupancyVolume.microSCU",
+        "t": "~",
+        "de": 1,
+        "para": 252000
+      },
+      "exemplos": [
+        "Cassandra",
+        "Predator",
+        "Spyglass",
+        "BroadSpec",
+        "FullSpec",
+        "Observer",
+        "Surveyor",
+        "Epier",
+        "Savoir",
+        "V801-12",
+        "Vigilance",
+        "Delphi RS-20",
+        "SNS-R6x",
+        "SNS-R5x",
+        "SNS-R7x",
+        "<= PLACEHOLDER =>",
+        "Mauler Radar",
+        "Agrippa",
+        "Battani",
+        "Chernykh",
+        "Fawad"
+      ]
+    },
+    {
+      "categoria": "gamemode",
+      "n": 21,
+      "mudanca": {
+        "c": "_RecordValue_.spawning.playerSpawnProperties.loadoutSetup.customLoadout",
+        "t": "+",
+        "para": "{\"_Type_\":\"SEALoadoutSet\"}"
+      },
+      "exemplos": [
+        "ea_battleroyale",
+        "ea_classicrace",
+        "ea_classicrace_gravlev",
+        "ea_control",
+        "ea_duel",
+        "ea_duel_wingman",
+        "ea_duel_xvx",
+        "ea_elimination",
+        "ea_elimination_xonly",
+        "ea_fpsgungame",
+        "ea_fpskillconfirmed",
+        "ea_freeflight",
+        "ea_gravroyale_freeforall",
+        "ea_horde",
+        "ea_pirateswarm",
+        "ea_squadronbattle",
+        "ea_teamelimination",
+        "ea_tonkroyale_freeforall",
+        "ea_tonkroyale_teambattle",
+        "ea_vanduulswarm",
+        "ea_vehiclekillconfirmed"
+      ]
+    },
+    {
+      "categoria": "gamemode",
+      "n": 21,
+      "mudanca": {
+        "c": "_RecordValue_.spawning.playerSpawnProperties.loadoutSetup.customLoadoutDisplayName",
+        "t": "-",
+        "de": "@ea_ui_spawning_loadout_CustomNoNumber"
+      },
+      "exemplos": [
+        "ea_battleroyale",
+        "ea_classicrace",
+        "ea_classicrace_gravlev",
+        "ea_control",
+        "ea_duel",
+        "ea_duel_wingman",
+        "ea_duel_xvx",
+        "ea_elimination",
+        "ea_elimination_xonly",
+        "ea_fpsgungame",
+        "ea_fpskillconfirmed",
+        "ea_freeflight",
+        "ea_gravroyale_freeforall",
+        "ea_horde",
+        "ea_pirateswarm",
+        "ea_squadronbattle",
+        "ea_teamelimination",
+        "ea_tonkroyale_freeforall",
+        "ea_tonkroyale_teambattle",
+        "ea_vanduulswarm",
+        "ea_vehiclekillconfirmed"
+      ]
+    },
+    {
+      "categoria": "gamemode",
+      "n": 21,
+      "mudanca": {
+        "c": "_RecordValue_.spawning.playerSpawnProperties.loadoutSetup.customLoadoutIcon",
+        "t": "-",
+        "de": "UI/Textures/EA/LoadoutIcons/Assault.tif"
+      },
+      "exemplos": [
+        "ea_battleroyale",
+        "ea_classicrace",
+        "ea_classicrace_gravlev",
+        "ea_control",
+        "ea_duel",
+        "ea_duel_wingman",
+        "ea_duel_xvx",
+        "ea_elimination",
+        "ea_elimination_xonly",
+        "ea_fpsgungame",
+        "ea_fpskillconfirmed",
+        "ea_freeflight",
+        "ea_gravroyale_freeforall",
+        "ea_horde",
+        "ea_pirateswarm",
+        "ea_squadronbattle",
+        "ea_teamelimination",
+        "ea_tonkroyale_freeforall",
+        "ea_tonkroyale_teambattle",
+        "ea_vanduulswarm",
+        "ea_vehiclekillconfirmed"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 16,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+        "t": "~",
+        "de": null,
+        "para": "file://./../../../../../../../../libs/foundry/records/tintpalettes/brand/aegs/sabre/aegs_khaki_grey_khaki.json"
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    }
+  ],
+  "registros": [
+    {
+      "categoria": "actor/actors",
+      "arquivo": "dummyplayer",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEACriticalMessageParams].messages[SEACriticalMessageDef].message",
+          "t": "~",
+          "de": "@dfm_ui_Critical_RespawnsReplenished",
+          "para": "@ea_ui_cm_RespawnsReplenished"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "dummyplayer_ttk_test",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEACriticalMessageParams].messages[SEACriticalMessageDef].message",
+          "t": "~",
+          "de": "@dfm_ui_Critical_RespawnsReplenished",
+          "para": "@ea_ui_cm_RespawnsReplenished"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "player",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEACriticalMessageParams].messages[SEACriticalMessageDef].message",
+          "t": "~",
+          "de": "@dfm_ui_Critical_RespawnsReplenished",
+          "para": "@ea_ui_cm_RespawnsReplenished"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "redwind_careerboard",
+      "total_mudancas": 8,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[CQC x 2 -Target].options[SpawnDescription_NPCOption].autoSpawnSettings.positiveCharacterTags.tags[Tag.af59d70b-b36e-4f7b-8808-a603aded37af]._RecordName_",
+          "t": "~",
+          "de": "Tag.d3b2bac6-a16b-442f-97d7-fb675e45cce6",
+          "para": "Tag.af59d70b-b36e-4f7b-8808-a603aded37af"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[CQC x 2 -Target].options[SpawnDescription_NPCOption].autoSpawnSettings.positiveCharacterTags.tags[Tag.af59d70b-b36e-4f7b-8808-a603aded37af]._RecordId_",
+          "t": "~",
+          "de": "d3b2bac6-a16b-442f-97d7-fb675e45cce6",
+          "para": "af59d70b-b36e-4f7b-8808-a603aded37af"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Juggernaut x 1 - Target].options[SpawnDescription_NPCOption].autoSpawnSettings.positiveCharacterTags.tags[Tag.af59d70b-b36e-4f7b-8808-a603aded37af]._RecordName_",
+          "t": "~",
+          "de": "Tag.d3b2bac6-a16b-442f-97d7-fb675e45cce6",
+          "para": "Tag.af59d70b-b36e-4f7b-8808-a603aded37af"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Juggernaut x 1 - Target].options[SpawnDescription_NPCOption].autoSpawnSettings.positiveCharacterTags.tags[Tag.af59d70b-b36e-4f7b-8808-a603aded37af]._RecordId_",
+          "t": "~",
+          "de": "d3b2bac6-a16b-442f-97d7-fb675e45cce6",
+          "para": "af59d70b-b36e-4f7b-8808-a603aded37af"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Soldiers x 1 -Target].options[SpawnDescription_NPCOption].autoSpawnSettings.positiveCharacterTags.tags[Tag.af59d70b-b36e-4f7b-8808-a603aded37af]._RecordName_",
+          "t": "~",
+          "de": "Tag.d3b2bac6-a16b-442f-97d7-fb675e45cce6",
+          "para": "Tag.af59d70b-b36e-4f7b-8808-a603aded37af"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Soldiers x 1 -Target].options[SpawnDescription_NPCOption].autoSpawnSettings.positiveCharacterTags.tags[Tag.af59d70b-b36e-4f7b-8808-a603aded37af]._RecordId_",
+          "t": "~",
+          "de": "d3b2bac6-a16b-442f-97d7-fb675e45cce6",
+          "para": "af59d70b-b36e-4f7b-8808-a603aded37af"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Techi x 1 - Target].options[SpawnDescription_NPCOption].autoSpawnSettings.positiveCharacterTags.tags[Tag.af59d70b-b36e-4f7b-8808-a603aded37af]._RecordName_",
+          "t": "~",
+          "de": "Tag.d3b2bac6-a16b-442f-97d7-fb675e45cce6",
+          "para": "Tag.af59d70b-b36e-4f7b-8808-a603aded37af"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Techi x 1 - Target].options[SpawnDescription_NPCOption].autoSpawnSettings.positiveCharacterTags.tags[Tag.af59d70b-b36e-4f7b-8808-a603aded37af]._RecordId_",
+          "t": "~",
+          "de": "d3b2bac6-a16b-442f-97d7-fb675e45cce6",
+          "para": "af59d70b-b36e-4f7b-8808-a603aded37af"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/entityspawners",
+      "arquivo": "aispawner_delving_regenpod",
+      "nome": "Use",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordTag_",
+          "t": "~",
+          "de": "Unknown",
+          "para": "TechDesign"
+        },
+        {
+          "c": "_RecordValue_.Components[SActorUsableParams].useSlots[SleepSlot].useChannelInstances[UsableUseChannelInstance].interaction",
+          "t": "~",
+          "de": "_PointsTo_:ptr:29",
+          "para": null
+        },
+        {
+          "c": "_RecordValue_.Components[SActorUsableParams].useSlots[SleepSlot].useChannelInstances[UsableUseChannelInstance].fragmentTag",
+          "t": "~",
+          "de": "sleep",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.Components[SActorUsableParams].alignmentSlots[SleepSpot].fragmentTag",
+          "t": "~",
+          "de": "",
+          "para": "sleep"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/groundvehicles",
+      "arquivo": "anvl_ballista",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/auxilia/anvl_auxilia_grey.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/atlas/anvl_atlas_vip_metal.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/auxilia/anvl_auxilia_black_green_brown.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/atlas/anvl_atlas_black_red_white.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/groundvehicles",
+      "arquivo": "anvl_ballista_ea_outlaw",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/auxilia/anvl_auxilia_grey.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/atlas/anvl_atlas_vip_metal.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/auxilia/anvl_auxilia_black_green_brown.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/atlas/anvl_atlas_black_red_white.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/groundvehicles",
+      "arquivo": "anvl_ballista_ea_uee",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/auxilia/anvl_auxilia_grey.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/atlas/anvl_atlas_vip_metal.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/auxilia/anvl_auxilia_black_green_brown.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/atlas/anvl_atlas_black_red_white.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/groundvehicles",
+      "arquivo": "anvl_ballista_pu_ai_nt",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/auxilia/anvl_auxilia_grey.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/atlas/anvl_atlas_vip_metal.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/auxilia/anvl_auxilia_black_green_brown.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/atlas/anvl_atlas_black_red_white.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/groundvehicles",
+      "arquivo": "anvl_centurion",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/auxilia/anvl_auxilia_grey.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/atlas/anvl_atlas_vip_metal.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/auxilia/anvl_auxilia_black_green_brown.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/atlas/anvl_atlas_black_red_white.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/groundvehicles",
+      "arquivo": "anvl_centurion_ai_ninetails",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/auxilia/anvl_auxilia_grey.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/atlas/anvl_atlas_vip_metal.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/auxilia/anvl_auxilia_black_green_brown.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/atlas/anvl_atlas_black_red_white.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/groundvehicles",
+      "arquivo": "anvl_spartan",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/auxilia/anvl_auxilia_grey.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/atlas/anvl_atlas_vip_metal.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/auxilia/anvl_auxilia_black_green_brown.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/anvl/atlas/anvl_atlas_black_red_white.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/groundvehicles",
+      "arquivo": "grin_mdc",
+      "nome": "Greycat MDC",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/grin/mfc/grin_mfc_blue_grey_red.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/grin/mfc/grin_mfc_green_brown_green.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/grin/mfc/grin_mfc_green_green_yellow.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/grin/mfc/grin_mfc_gold_grey_grey.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "aegs_sabre_firebird_thruster_retro_left",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/tintpalettes/brand/aegs/sabre/aegs_khaki_grey_khaki.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "aegs_sabre_firebird_thruster_retro_right",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/tintpalettes/brand/aegs/sabre/aegs_khaki_grey_khaki.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "argo_mpuv_1c_oc",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SItemPortContainerComponentParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEntityComponentDefaultLoadoutParams\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "argo_mpuv_1p_oc",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SItemPortContainerComponentParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEntityComponentDefaultLoadoutParams\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "argo_mpuv_module_1c_cargopod",
+      "total_mudancas": 11,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].rootOverridePaint",
+          "t": "~",
+          "de": true,
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SItemPortDef\",\"Name\":\"hardpoint_cargogrid\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SItemPortDef\",\"Name\":\"hardpoint_door_left\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SItemPortDef\",\"Name\":\"hardpoint_door_right\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SItemPortDef\",\"Name\":\"hardpoint_door_rear\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "argo_mpuv_module_1p_passengerpod",
+      "total_mudancas": 8,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.Material.path",
+          "t": "~",
+          "de": "",
+          "para": "Objects/Spaceships/Ships/ARGO/MPUV_Utility_Vehicle/mpuv_transport.mtl"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].rootOverridePaint",
+          "t": "~",
+          "de": true,
+          "para": false
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "argo_mpuv_module_1t_cargogrid",
+      "total_mudancas": 7,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SGeometryNodeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].rootOverridePaint",
+          "t": "~",
+          "de": true,
+          "para": false
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "controller_flight_orig_m50",
+      "nome": "Engine On",
+      "total_mudancas": 6,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[IFCSParams].positiveAngularScale.x",
+          "t": "~",
+          "de": 0.0448,
+          "para": 0.0444
+        },
+        {
+          "c": "_RecordValue_.Components[IFCSParams].positiveAngularScale.y",
+          "t": "~",
+          "de": 0.15,
+          "para": 0.1526
+        },
+        {
+          "c": "_RecordValue_.Components[IFCSParams].positiveAngularScale.z",
+          "t": "~",
+          "de": 0.129,
+          "para": 0.121
+        },
+        {
+          "c": "_RecordValue_.Components[IFCSParams].negativeAngularScale.x",
+          "t": "~",
+          "de": 0.125,
+          "para": 0.1138
+        },
+        {
+          "c": "_RecordValue_.Components[IFCSParams].negativeAngularScale.y",
+          "t": "~",
+          "de": 0.15,
+          "para": 0.1524
+        },
+        {
+          "c": "_RecordValue_.Components[IFCSParams].negativeAngularScale.z",
+          "t": "~",
+          "de": 0.129,
+          "para": 0.121
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_rn_roomconnector_breachable_openreverse_grin_mxc_entrance_door",
+      "nome": "Door",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../libs/foundry/records/tintpalettes/brand/grin/mfc/grin_mfc_default.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "grin_mxc_turret",
+      "nome": "Turret",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/tintpalettes/brand/grin/mfc/grin_mfc_default.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "grin_rear_module_mdc",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../libs/foundry/records/tintpalettes/brand/grin/mfc/grin_mfc_blue_grey_red.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../libs/foundry/records/tintpalettes/brand/grin/mfc/grin_mfc_green_brown_green.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../libs/foundry/records/tintpalettes/brand/grin/mfc/grin_mfc_green_green_yellow.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../libs/foundry/records/tintpalettes/brand/grin/mfc/grin_mfc_gold_grey_grey.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "grin_rear_module_mtc",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../libs/foundry/records/tintpalettes/brand/grin/mfc/grin_mfc_blue_grey_red.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../libs/foundry/records/tintpalettes/brand/grin/mfc/grin_mfc_green_brown_green.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../libs/foundry/records/tintpalettes/brand/grin/mfc/grin_mfc_green_green_yellow.json"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../libs/foundry/records/tintpalettes/brand/grin/mfc/grin_mfc_gold_grey_grey.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "orig_m50_thruster_main",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemThrusterParams].thrustCapacity",
+          "t": "~",
+          "de": 971582.6,
+          "para": 1009500.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "orig_m50_thruster_main_at",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemThrusterParams].thrustCapacity",
+          "t": "~",
+          "de": 971582.6,
+          "para": 1009500.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "orig_m50_thruster_mav_fixed_bottom",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemThrusterParams].thrustCapacity",
+          "t": "~",
+          "de": 143938.2,
+          "para": 155000.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "orig_m50_thruster_mav_fixed_lateral",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemThrusterParams].thrustCapacity",
+          "t": "~",
+          "de": 99957.05,
+          "para": 124000.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "orig_m50_thruster_mav_fixed_up",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemThrusterParams].thrustCapacity",
+          "t": "~",
+          "de": 126945.5,
+          "para": 141000.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "orig_m50_thruster_retro",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemThrusterParams].thrustCapacity",
+          "t": "~",
+          "de": 214907.7,
+          "para": 221000.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "orig_m50_thruster_retro_at",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemThrusterParams].thrustCapacity",
+          "t": "~",
+          "de": 214907.7,
+          "para": 221000.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "qdmp_wetk_s02_raven_x",
+      "nome": "Vertine QD",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/tintpalettes/brand/aegs/sabre/aegs_khaki_grey_khaki.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "radr_antipersonnel_turret",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMinAssignment",
+          "t": "~",
+          "de": 630.0,
+          "para": 988.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMaxAssignment",
+          "t": "~",
+          "de": 632.5,
+          "para": 1551.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "radr_chco_s00_broadspecgo",
+      "nome": "BroadSpec-Go",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMinAssignment",
+          "t": "~",
+          "de": 585.0,
+          "para": 918.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMaxAssignment",
+          "t": "~",
+          "de": 695.75,
+          "para": 1705.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "radr_chco_s00_fullspecgo",
+      "nome": "FullSpec-Go",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMinAssignment",
+          "t": "~",
+          "de": 585.0,
+          "para": 918.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMaxAssignment",
+          "t": "~",
+          "de": 759.0,
+          "para": 1861.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "radr_chco_s00_observergo",
+      "nome": "Observer-Go",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMinAssignment",
+          "t": "~",
+          "de": 585.0,
+          "para": 918.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMaxAssignment",
+          "t": "~",
+          "de": 569.25,
+          "para": 1492.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "radr_chco_s00_surveyorgo",
+      "nome": "Surveyor-Go",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMinAssignment",
+          "t": "~",
+          "de": 585.0,
+          "para": 918.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMaxAssignment",
+          "t": "~",
+          "de": 632.5,
+          "para": 1551.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "radr_grno_s00_agure",
+      "nome": "Agure",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMinAssignment",
+          "t": "~",
+          "de": 585.0,
+          "para": 918.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMaxAssignment",
+          "t": "~",
+          "de": 643.5,
+          "para": 1577.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "radr_grnp_s00_prevenir",
+      "nome": "Prevenir",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMinAssignment",
+          "t": "~",
+          "de": 585.0,
+          "para": 918.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMaxAssignment",
+          "t": "~",
+          "de": 715.0,
+          "para": 1753.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "radr_grnp_s00_sens",
+      "nome": "Sens",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMinAssignment",
+          "t": "~",
+          "de": 585.0,
+          "para": 918.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMaxAssignment",
+          "t": "~",
+          "de": 786.5,
+          "para": 1928.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "radr_grnp_s00_v6026",
+      "nome": "V60-26",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMinAssignment",
+          "t": "~",
+          "de": 585.0,
+          "para": 918.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMaxAssignment",
+          "t": "~",
+          "de": 858.0,
+          "para": 2103.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "radr_wlop_s00_denning",
+      "nome": "Denning",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMinAssignment",
+          "t": "~",
+          "de": 540.0,
+          "para": 847.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMaxAssignment",
+          "t": "~",
+          "de": 632.5,
+          "para": 1551.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "radr_wlop_s00_fabian",
+      "nome": "Fabian",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMinAssignment",
+          "t": "~",
+          "de": 540.0,
+          "para": 847.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMaxAssignment",
+          "t": "~",
+          "de": 759.0,
+          "para": 1861.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "radr_wlop_s00_vogel",
+      "nome": "Vogel",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMinAssignment",
+          "t": "~",
+          "de": 540.0,
+          "para": 847.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemRadarComponentParams].aimAssist.distanceMaxAssignment",
+          "t": "~",
+          "de": 695.75,
+          "para": 1705.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "weapon_rack_aegs_sabre",
+      "nome": "Weapon Rack",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/tintpalettes/brand/aegs/sabre/aegs_khaki_grey_khaki.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "weapon_rack_aegs_sabre_firebird",
+      "nome": "Weapon Rack",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/tintpalettes/brand/aegs/sabre/aegs_khaki_grey_khaki.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "weapon_rack_aegs_sabre_peregrine",
+      "nome": "Weapon Rack",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/tintpalettes/brand/aegs/sabre/aegs_khaki_grey_khaki.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "weapon_rack_aegs_sabre_raven",
+      "nome": "Weapon Rack",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/tintpalettes/brand/aegs/sabre/aegs_khaki_grey_khaki.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "weapon_rack_aegs_sabre_raven_ex",
+      "nome": "Weapon Rack",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/tintpalettes/brand/aegs/sabre/aegs_khaki_grey_khaki.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "aegs_tiburon_collector_military",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/factions/faction_wikelo_e.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "argo_mpuv_1t",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].rootOverridePaint",
+          "t": "~",
+          "de": true,
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_relay].Flags",
+          "t": "~",
+          "de": "invisible uneditable",
+          "para": "uneditable"
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_relay].AttachmentImplementation.Helper.Helper.Name",
+          "t": "~",
+          "de": "ARGO_MPUV_Transport",
+          "para": "hardpoint_relay"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "drak_ironclad_assault_collector_military",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/factions/faction_wikelo_e.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "drak_ironclad_collector_industrial",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../libs/foundry/records/entities/spaceships/drak_command_module_collector_industrial.json"
+        }
+      ]
+    },
+    {
+      "categoria": "gamemode/playerdefaultloadouts",
+      "arquivo": "easingleweaponeliminationgamerulesloadoutlayer",
+      "total_mudancas": 15,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].itemSlots[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SEALoadoutItem\"}"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].itemSlots[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SEALoadoutItem\"}"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].itemSlots[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEALoadoutItem\"}"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].itemSlots[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEALoadoutItem\"}"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].itemSlots[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEALoadoutItem\"}"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].itemSlots[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SEALoadoutItem\"}"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].itemSlots[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SEALoadoutItem\"}"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].itemSlots[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEALoadoutItem\"}"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].itemSlots[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEALoadoutItem\"}"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].itemSlots[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEALoadoutItem\"}"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].itemSlots[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SEALoadoutItem\"}"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].itemSlots[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SEALoadoutItem\"}"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].itemSlots[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEALoadoutItem\"}"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].itemSlots[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEALoadoutItem\"}"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].itemSlots[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEALoadoutItem\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "interactionconditions/presets",
+      "arquivo": "canstoreinpersonalinventory",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.conditionToHideParams[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"InteractionConditionEntityIsHeldByOtherActor\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "interactionconditions/presets",
+      "arquivo": "canstoreinpersonalinventory_clothing",
+      "total_mudancas": 9,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionEntityIsHeldByOtherActor]._Type_",
+          "t": "~",
+          "de": "InteractionConditionIsAttachedToItemPort",
+          "para": "InteractionConditionEntityIsHeldByOtherActor"
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionEntityIsHeldByOtherActor].itemPortTag",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionEntityIsHeldByOtherActor].itemPortName",
+          "t": "-",
+          "de": "inventory_pocket"
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort].itemPortName",
+          "t": "~",
+          "de": "inventory_pocket_2",
+          "para": "inventory_pocket"
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort]._Type_",
+          "t": "~",
+          "de": "InteractionConditionEntityTags",
+          "para": "InteractionConditionIsAttachedToItemPort"
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort].tags",
+          "t": "-",
+          "de": "{\"_Type_\":\"TagsDNFTerm\"}"
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort].CheckParent",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort].itemPortTag",
+          "t": "+",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort].itemPortName",
+          "t": "+",
+          "para": "inventory_pocket_2"
+        }
+      ]
+    },
+    {
+      "categoria": "interactionconditions/presets",
+      "arquivo": "canstoreinpersonalinventory_corearmslegshelmet",
+      "total_mudancas": 9,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionEntityIsHeldByOtherActor]._Type_",
+          "t": "~",
+          "de": "InteractionConditionIsAttachedToItemPort",
+          "para": "InteractionConditionEntityIsHeldByOtherActor"
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionEntityIsHeldByOtherActor].itemPortTag",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionEntityIsHeldByOtherActor].itemPortName",
+          "t": "-",
+          "de": "inventory_pocket"
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort].itemPortName",
+          "t": "~",
+          "de": "inventory_pocket_2",
+          "para": "inventory_pocket"
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort]._Type_",
+          "t": "~",
+          "de": "InteractionConditionEntityTags",
+          "para": "InteractionConditionIsAttachedToItemPort"
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort].tags",
+          "t": "-",
+          "de": "{\"_Type_\":\"TagsDNFTerm\"}"
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort].CheckParent",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort].itemPortTag",
+          "t": "+",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort].itemPortName",
+          "t": "+",
+          "para": "inventory_pocket_2"
+        }
+      ]
+    },
+    {
+      "categoria": "interactionconditions/presets",
+      "arquivo": "canstoreinpersonalinventory_undersuit",
+      "total_mudancas": 9,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionEntityIsHeldByOtherActor]._Type_",
+          "t": "~",
+          "de": "InteractionConditionIsAttachedToItemPort",
+          "para": "InteractionConditionEntityIsHeldByOtherActor"
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionEntityIsHeldByOtherActor].itemPortTag",
+          "t": "-",
+          "de": ""
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionEntityIsHeldByOtherActor].itemPortName",
+          "t": "-",
+          "de": "inventory_pocket"
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort].itemPortName",
+          "t": "~",
+          "de": "inventory_pocket_2",
+          "para": "inventory_pocket"
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort]._Type_",
+          "t": "~",
+          "de": "InteractionConditionEntityTags",
+          "para": "InteractionConditionIsAttachedToItemPort"
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort].tags",
+          "t": "-",
+          "de": "{\"_Type_\":\"TagsDNFTerm\"}"
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort].CheckParent",
+          "t": "-",
+          "de": true
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort].itemPortTag",
+          "t": "+",
+          "para": ""
+        },
+        {
+          "c": "_RecordValue_.conditionToHideParams[InteractionConditionIsAttachedToItemPort].itemPortName",
+          "t": "+",
+          "para": "inventory_pocket_2"
+        }
+      ]
+    },
+    {
+      "categoria": "interactionconditions/presets",
+      "arquivo": "carryitem_raisedready",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.conditionToHideParams[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"InteractionConditionEntityIsHeldByOtherActor\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "interactionconditions/presets",
+      "arquivo": "carryitem_raisedready_blockprone",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.conditionToHideParams[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"InteractionConditionEntityIsHeldByOtherActor\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "interactionconditions/presets",
+      "arquivo": "holster_aka-attach_itemtoself",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.conditionToHideParams[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"InteractionConditionEntityIsHeldByOtherActor\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "interactionconditions/presets",
+      "arquivo": "inspectitem",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.conditionToHideParams[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"InteractionConditionEntityIsHeldByOtherActor\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "missiondata/pu_items",
+      "arquivo": "plasmafuel_1scu",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.entityClass",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/entities/scitem/carryables/tractorbeamonly/carryable_tbo_fl_1scu_commodity_processedgoods_hydrogenfuel.json"
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/scopes",
+      "arquivo": "reputationscope_guild",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_05.json"
+        },
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "-",
+          "de": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_06.json"
+        }
+      ]
+    },
+    {
+      "categoria": "resourcetypedatabase",
+      "arquivo": "resourcetypedatabase",
+      "total_mudancas": 7,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.groups[ResourceTypeGroup.ProcessedGoods].resources[ResourceType.HydrogenFuel].defaultCargoContainers.oneSCU",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../libs/foundry/records/entities/scitem/carryables/tractorbeamonly/carryable_tbo_fl_1scu_commodity_processedgoods_hydrogenfuel.json"
+        },
+        {
+          "c": "_RecordValue_.groups[ResourceTypeGroup.ProcessedGoods].resources[ResourceType.HydrogenFuel].defaultCargoContainers.twoSCU",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../libs/foundry/records/entities/scitem/carryables/tractorbeamonly/carryable_tbo_fl_2scu_commodity_processedgoods_hydrogenfuel.json"
+        },
+        {
+          "c": "_RecordValue_.groups[ResourceTypeGroup.ProcessedGoods].resources[ResourceType.HydrogenFuel].defaultCargoContainers.fourSCU",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../libs/foundry/records/entities/scitem/carryables/tractorbeamonly/carryable_tbo_fl_4scu_commodity_processedgoods_hydrogenfuel.json"
+        },
+        {
+          "c": "_RecordValue_.groups[ResourceTypeGroup.ProcessedGoods].resources[ResourceType.HydrogenFuel].defaultCargoContainers.eightSCU",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../libs/foundry/records/entities/scitem/carryables/tractorbeamonly/carryable_tbo_fl_8scu_commodity_processedgoods_hydrogenfuel.json"
+        },
+        {
+          "c": "_RecordValue_.groups[ResourceTypeGroup.ProcessedGoods].resources[ResourceType.HydrogenFuel].defaultCargoContainers.sixteenSCU",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../libs/foundry/records/entities/scitem/carryables/tractorbeamonly/carryable_tbo_fl_16scu_commodity_processedgoods_hydrogenfuel.json"
+        },
+        {
+          "c": "_RecordValue_.groups[ResourceTypeGroup.ProcessedGoods].resources[ResourceType.HydrogenFuel].defaultCargoContainers.twentyFourSCU",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../libs/foundry/records/entities/scitem/carryables/tractorbeamonly/carryable_tbo_fl_24scu_commodity_processedgoods_hydrogenfuel.json"
+        },
+        {
+          "c": "_RecordValue_.groups[ResourceTypeGroup.ProcessedGoods].resources[ResourceType.HydrogenFuel].defaultCargoContainers.thirtyTwoSCU",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../libs/foundry/records/entities/scitem/carryables/tractorbeamonly/carryable_tbo_fl_32scu_commodity_processedgoods_hydrogenfuel.json"
+        }
+      ]
+    },
+    {
+      "categoria": "starmap",
+      "arquivo": "starmapobjecttypes",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.types[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"StarMapObjectType.65b8ee34-7fbc-432a-afca-834b16fa22f5\",\"_Type_\":\"StarMapObjectType\",\"name\":\"JumpPoint\"}"
+        },
+        {
+          "c": "_RecordValue_.types[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"StarMapObjectType.65b8ee34-7fbc-432a-afca-834b16fa22f5\",\"_Type_\":\"StarMapObjectType\",\"name\":\"JumpPoint\"}"
+        },
+        {
+          "c": "_RecordValue_.types[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"StarMapObjectType.48bd326d-8e7c-45c3-8ab0-2e4c6152789f\",\"_Type_\":\"StarMapObjectType\",\"name\":\"LagrangePoint\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "tagdatabase",
+      "arquivo": "tagdatabase.tagdatabase",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.tags[Tag.96d26624-c2eb-41b2-bd92-aa7dbfa29ed1].children[Tag.ed2b4805-b6b3-4770-a0fd-e5a0edc16f1b].children[Tag.230be30f-d365-46ba-930b-0bd73c1b00ce].children[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.96ab7d7a-f8cf-4a8d-8f55-54430f66f84a\",\"_Type_\":\"Tag\"}"
+        },
+        {
+          "c": "_RecordValue_.tags[Tag.fd666d51-5203-4c1b-87ca-ec50a92d91c7].children[Tag.22b29a7e-5f85-4016-8005-8906fed6ad46].children[Tag.eea124a6-a14c-4baf-89ed-8e77effccf79].children[Tag.611f2e17-d222-479e-8986-a5f56e02c90c].children[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.f9cf6c27-b704-4208-b484-19021a9b612c\",\"_Type_\":\"Tag\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "transportsystem",
+      "arquivo": "vehicletransportmanager",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.1200e0c9-9a86-47fe-a1c5-cf4b52dcc661\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SAttachableComponentParams\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "gen_mc_s_power",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.scene[base_PowerAssignmentListContainer].styleTags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.f9cf6c27-b704-4208-b484-19021a9b612c\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "h_hud_master_a",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanVariable\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        }
+      ]
+    }
+  ],
+  "textos": {
+    "en": {
+      "novos": [
+        {
+          "chave": "crafting_machine_ItemFabricator_Vehicle_ANVL_Auxilia",
+          "texto": "RediMake \"HM6\" Item Fabricator"
+        },
+        {
+          "chave": "crafting_machine_ItemFabricator_Vehicle_ANVL_Auxilia_desc",
+          "texto": "Manufacturer: KE Group\\nItem Type: Item Fabricator\\n \\nThis industry standard item fabricator was the first to utilize the now prevalent blueprint system which allowed owners to craft duplicates of name brand products from the comfort of home. This edition was created in conjunction with Anvil for the HM6-series and has been modified to meet their requirements."
+        },
+        {
+          "chave": "crafting_machine_ItemFabricator_Vehicle_Grin_MFC",
+          "texto": "RediMake \"MXC\" Item Fabricator"
+        },
+        {
+          "chave": "crafting_machine_ItemFabricator_Vehicle_Grin_MFC_desc",
+          "texto": "Manufacturer: KE Group\\nItem Type: Item Fabricator\\n \\nThis industry standard item fabricator was the first to utilize the now prevalent blueprint system which allowed owners to craft duplicates of name brand products from the comfort of home. This edition was created in conjunction with Greycat for the MXC-series and has been modified to meet their requirements."
+        },
+        {
+          "chave": "crafting_machine_fabricator_auxilia_bonus,P",
+          "texto": "Provides a 30% crafting time reduction for personal armors."
+        },
+        {
+          "chave": "crafting_machine_fabricator_mfc_bonus,P",
+          "texto": "Provides a 30% crafting time reduction for personal weapons."
+        },
+        {
+          "chave": "ea_ui_cm_RespawnsReplenished",
+          "texto": "%dx RESPAWNS REPLENISHED"
+        },
+        {
+          "chave": "item_DescAtlas_Paint_Black_Green_Brown",
+          "texto": "Blending practicality with presence, the Arbor Camo livery features a green, black and reddish-brown camo pattern."
+        },
+        {
+          "chave": "item_DescAtlas_Paint_Black_Red_White",
+          "texto": "Stand out with the Firefront livery, which boasts an eye-catching red over a black base, with pops of white accents."
+        },
+        {
+          "chave": "item_DescAtlas_Paint_Grey",
+          "texto": "The Stonefall livery decorates its streamlined light grey plating with subtle sandy yellow highlights."
+        },
+        {
+          "chave": "item_DescAtlas_Paint_Metal",
+          "texto": "Boldly face down whatever challenges head your way with the Jade Storm livery, complete with gray plating and bright teal accents."
+        },
+        {
+          "chave": "item_DescMTC_Paint_blue_grey_red",
+          "texto": "Provide your MXC-series vehicle a professional look ready for the frontlines with that Steelheart livery featuring gray camo and deep-red trim."
+        },
+        {
+          "chave": "item_DescMTC_Paint_gold_grey_grey",
+          "texto": "Never one to settle for anything but the best, the Goldstrike livery bedecks your MXC-series vehicle in gleaming gold with dark gray accents. "
+        },
+        {
+          "chave": "item_DescMTC_Paint_green_brown_green",
+          "texto": "Outfitted with a green and brown digi-camo, the Backwoods livery is ready to see your MXC-series vehicle to the end of any operation."
+        },
+        {
+          "chave": "item_DescMTC_Paint_green_green_yellow",
+          "texto": "Sporting a deep green with the goldenrod yellow accents, the Purslane livery will let your MXC-series vehicle make its presence known without standing out."
+        },
+        {
+          "chave": "item_NameAtlas_Paint_Black_Green_Brown",
+          "texto": "HM6 Arbor Camo Livery"
+        },
+        {
+          "chave": "item_NameAtlas_Paint_Black_Red_White",
+          "texto": "HM6 Firefront Livery"
+        },
+        {
+          "chave": "item_NameAtlas_Paint_Grey",
+          "texto": "HM6 Stonefall Livery"
+        },
+        {
+          "chave": "item_NameAtlas_Paint_Metal",
+          "texto": "HM6 Jade Storm Livery"
+        },
+        {
+          "chave": "item_NameMTC_Paint_blue_grey_red",
+          "texto": "MXC Steelheart Livery"
+        },
+        {
+          "chave": "item_NameMTC_Paint_gold_grey_grey",
+          "texto": "MXC Goldstrike Livery"
+        },
+        {
+          "chave": "item_NameMTC_Paint_green_brown_green",
+          "texto": "MXC Backwoods Camo Livery"
+        },
+        {
+          "chave": "item_NameMTC_Paint_green_green_yellow",
+          "texto": "MXC Purslane Livery"
+        },
+        {
+          "chave": "ui_pit_inventory_deletebrickeditem",
+          "texto": "Delete Bricked Item"
+        },
+        {
+          "chave": "ui_pit_inventory_deletebrickeditems",
+          "texto": "Delete Bricked Items"
+        },
+        {
+          "chave": "vehicle_DescANVL_Auxilia",
+          "texto": "Manufacturer: Anvil Aerospace\\nFocus: Generalist\\n\\nThe Auxilia, the jack-of-all-trades member of the sturdy HM6-series, features built-in medical and fabrication facilities intertwined with the combat capabilities that Anvil is known for. Put together, the Auxilia ensures you'll have everything you could need in a ground vehicle in one heavily armored package."
+        },
+        {
+          "chave": "vehicle_DescGrin_MFC",
+          "texto": "Manufacturer: Greycat Industrial\\nFocus: Fabrication\\n \\nNothing can hinder a business venture from getting off the ground like not having the right gear at the right location at the right time. To alleviate these procurement issues that have been the downfall of many startups, the engineers at Greycat have crafted the MFC Mobile Fabrication Center. Featuring a rugged all-terrain chassis and an advanced fabricator capable of manufacturing and repairing a wide-range of items, with the MFC your supply chain can now go where you need it most."
+        },
+        {
+          "chave": "vehicle_NameANVL_Auxilia",
+          "texto": "Anvil HM6 Auxilia"
+        },
+        {
+          "chave": "vehicle_NameANVL_Auxilia_short",
+          "texto": "Auxilia"
+        },
+        {
+          "chave": "vehicle_NameGrin_MFC",
+          "texto": "Greycat MFC"
+        },
+        {
+          "chave": "vehicle_NameGrin_MFC_short",
+          "texto": "MFC"
+        }
+      ],
+      "removidos": [
+        {
+          "chave": "dfm_ui_Critical_RespawnsReplenished",
+          "texto": "%dx RESPAWNS REPLENISHED"
+        }
+      ],
+      "alterados": [
+        {
+          "chave": "EckhartSecurity_KillSingle_Locked_E_Desc_001",
+          "de": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Threat Elimination \\nAPPROVAL CODE = NB-98\\n\\nFOR IMMEDIATE PROCESSING\\n\\nAfter shooting up a client's place a few days ago, we've managed to track down <EM4>~mission(TargetName)</EM4> to where they're holed up nearby at <EM4>~mission(Location|Address)</EM4>. \\n\\nI want you to go there, find a way into their \"\"safe space\"\" and make sure they can't hurt our client again.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
+          "para": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Threat Elimination \\nAPPROVAL CODE = NB-98\\n\\nFOR IMMEDIATE PROCESSING\\n\\nAfter shooting up a client's place a few days ago, we've managed to track down <EM4>~mission(TargetName)</EM4> to where they're holed up nearby at <EM4>~mission(Location|Address)</EM4>. \\n\\nI want you to go there, find a way into their \"safe space\" and make sure they can't hurt our client again.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above."
+        }
+      ]
+    },
+    "pt": {
+      "novos": [
+        {
+          "chave": "ea_ui_cm_RespawnsReplenished",
+          "texto": "%dx RENASCIMENTOS RECARREGADOS"
+        }
+      ],
+      "removidos": [
+        {
+          "chave": "dfm_ui_Critical_RespawnsReplenished",
+          "texto": "%dx RENASCIMENTOS RECARREGADOS"
+        }
+      ],
+      "alterados": []
+    },
+    "es": {
+      "novos": [
+        {
+          "chave": "ea_ui_cm_RespawnsReplenished",
+          "texto": "%dx REAPARICIONES AÑADIDAS"
+        }
+      ],
+      "removidos": [
+        {
+          "chave": "dfm_ui_Critical_RespawnsReplenished",
+          "texto": "%dx REAPARICIONES AÑADIDAS"
+        }
+      ],
+      "alterados": []
+    }
+  }
+}

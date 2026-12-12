@@ -1,0 +1,2066 @@
+{
+  "esquema": 1,
+  "canal": "PTU",
+  "de": {
+    "versao": "5.0.0-PTU.13371922",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13371922",
+      "pasta": "PTU/5.0.0-PTU.13371922",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.204.2578",
+        "BuildDateStamp": "Mon Dec 07 2026",
+        "BuildId": "a5612688-adf9-428b-abc7-3dcc9d726542",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": "13189109"
+      },
+      "data_p4k": {
+        "bytes": 167297937408,
+        "modificado": "2026-12-08 13:23 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-08",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66516,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3405325430
+      }
+    }
+  },
+  "para": {
+    "versao": "5.0.0-PTU.13381898",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13381898",
+      "pasta": "PTU/5.0.0-PTU.13381898",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.204.12554",
+        "BuildDateStamp": "Tue Dec 08 2026",
+        "BuildId": "3cc41e35-3940-4ad9-acfc-2b8f45ffe876",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": "13189109"
+      },
+      "data_p4k": {
+        "bytes": 168148578304,
+        "modificado": "2026-12-09 10:53 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-09",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66517,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3405366072
+      }
+    }
+  },
+  "gerado": "2026-12-12T15:57:14Z",
+  "totais": {
+    "novos": 2,
+    "removidos": 1,
+    "alterados": 60,
+    "mudancas_comuns": 1,
+    "registros_com_mudanca_propria": 55,
+    "arquivos_git": 64
+  },
+  "categorias": [
+    {
+      "categoria": "entities/scitem",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 22
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 9
+    },
+    {
+      "categoria": "entities/spaceships",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 6
+    },
+    {
+      "categoria": "loadoutkits/pu_loadoutbundles",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 6
+    },
+    {
+      "categoria": "audio/environments",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 5
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 4
+    },
+    {
+      "categoria": "actor/externalforceresponse",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 3
+    },
+    {
+      "categoria": "actorstatuscomponent",
+      "novos": 0,
+      "removidos": 1,
+      "alterados": 1
+    },
+    {
+      "categoria": "actorhealthcomponent/healthconfig",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "contracts/contracttemplates",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "entities/environment",
+      "novos": 1,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "gamemode",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "missiondata/pu_items",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "starmap/pu",
+      "novos": 1,
+      "removidos": 0,
+      "alterados": 0
+    }
+  ],
+  "novos": [
+    {
+      "arquivo": "blendedrectanglesmoothingterrainmodifierentity",
+      "categoria": "entities/environment"
+    },
+    {
+      "arquivo": "stanton3a_oldsecdep",
+      "nome": "Operations Depot Lyria-5",
+      "categoria": "starmap/pu"
+    }
+  ],
+  "removidos": [
+    {
+      "arquivo": "playerstatusai_juggernaut_elite",
+      "categoria": "actorstatuscomponent"
+    }
+  ],
+  "comuns": [
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityPhysicsControllerParams].PhysType.EnableCrossGridChecks",
+        "t": "~",
+        "de": false,
+        "para": true
+      },
+      "exemplos": [
+        "Door Control",
+        "Door Control",
+        "Door Control",
+        "Door Control",
+        "Door Control",
+        "Door Control",
+        "Door Control",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    }
+  ],
+  "registros": [
+    {
+      "categoria": "actor/externalforceresponse",
+      "arquivo": "aiforcereactionssetup_juggernaut",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.bulletImpulseScale",
+          "t": "~",
+          "de": 0.1,
+          "para": 0.82
+        }
+      ]
+    },
+    {
+      "categoria": "actor/externalforceresponse",
+      "arquivo": "aiforcereactionssetup_knockdowndisabled",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.bulletImpulseScale",
+          "t": "~",
+          "de": 0.1,
+          "para": 0.82
+        }
+      ]
+    },
+    {
+      "categoria": "actor/externalforceresponse",
+      "arquivo": "aiforcereactionssetup_knockdowntwtichdisabled",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.bulletImpulseScale",
+          "t": "~",
+          "de": 0.1,
+          "para": 0.82
+        }
+      ]
+    },
+    {
+      "categoria": "actorhealthcomponent/healthconfig",
+      "arquivo": "healthconfig_ai_juggernaut",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.bodyPartConfigs[BodyPartConfig].damageMultiplier",
+          "t": "~",
+          "de": 1.3,
+          "para": 1.8
+        },
+        {
+          "c": "_RecordValue_.bodyPartConfigs[BodyPartConfig].damageMultiplier",
+          "t": "~",
+          "de": 1.95,
+          "para": 2.4
+        },
+        {
+          "c": "_RecordValue_.bodyPartConfigs[BodyPartConfig].damageMultiplier",
+          "t": "~",
+          "de": 1.0,
+          "para": 1.5
+        }
+      ]
+    },
+    {
+      "categoria": "actorstatuscomponent",
+      "arquivo": "playerstatusai_juggernaut",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.actorStats[ActorStatData].initialValue",
+          "t": "~",
+          "de": 235.0,
+          "para": 130.0
+        },
+        {
+          "c": "_RecordValue_.actorStats[ActorStatData].maximumStatValue",
+          "t": "~",
+          "de": 235.0,
+          "para": 130.0
+        }
+      ]
+    },
+    {
+      "categoria": "audio/environments",
+      "arquivo": "environment_int_metal_huge",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.interiorityMinimum",
+          "t": "~",
+          "de": 0.9,
+          "para": 0.95
+        },
+        {
+          "c": "_RecordValue_.sizeMinimum",
+          "t": "~",
+          "de": 31.0,
+          "para": 10.0
+        }
+      ]
+    },
+    {
+      "categoria": "audio/environments",
+      "arquivo": "environment_int_metal_large",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.interiorityMinimum",
+          "t": "~",
+          "de": 0.9,
+          "para": 0.95
+        },
+        {
+          "c": "_RecordValue_.sizeMinimum",
+          "t": "~",
+          "de": 10.0,
+          "para": 5.0
+        },
+        {
+          "c": "_RecordValue_.sizeMaximum",
+          "t": "~",
+          "de": 25.0,
+          "para": 10.0
+        }
+      ]
+    },
+    {
+      "categoria": "audio/environments",
+      "arquivo": "environment_int_metal_medium",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.interiorityMinimum",
+          "t": "~",
+          "de": 0.9,
+          "para": 0.95
+        },
+        {
+          "c": "_RecordValue_.sizeMinimum",
+          "t": "~",
+          "de": 6.0,
+          "para": 3.0
+        },
+        {
+          "c": "_RecordValue_.sizeMaximum",
+          "t": "~",
+          "de": 10.0,
+          "para": 5.0
+        }
+      ]
+    },
+    {
+      "categoria": "audio/environments",
+      "arquivo": "environment_int_metal_small",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.interiorityMinimum",
+          "t": "~",
+          "de": 0.9,
+          "para": 0.95
+        },
+        {
+          "c": "_RecordValue_.sizeMinimum",
+          "t": "~",
+          "de": 3.0,
+          "para": 1.75
+        },
+        {
+          "c": "_RecordValue_.sizeMaximum",
+          "t": "~",
+          "de": 5.0,
+          "para": 4.0
+        }
+      ]
+    },
+    {
+      "categoria": "audio/environments",
+      "arquivo": "environment_int_metal_tiny",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.interiorityMinimum",
+          "t": "~",
+          "de": 0.9,
+          "para": 0.95
+        },
+        {
+          "c": "_RecordValue_.sizeMinimum",
+          "t": "~",
+          "de": 0.1,
+          "para": 0.0
+        },
+        {
+          "c": "_RecordValue_.sizeMaximum",
+          "t": "~",
+          "de": 2.0,
+          "para": 1.75
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "covalex_careerboard",
+      "total_mudancas": 12,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "covalex_hauling",
+      "total_mudancas": 7,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "eckhartsecurity_careerboard",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "hockrowagency_careerboard",
+      "total_mudancas": 12,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reward",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_hard.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_hard.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reward",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_hard.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_hard.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reward",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_hard.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_hard.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reward",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_hard.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_hard.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reward",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_medium.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_medium.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reward",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_hard.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_hard.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reward",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_hard.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_hard.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reward",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_hard.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_hard.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reward",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_hard.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_hard.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reward",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_medium.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_medium.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reward",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_hard.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_hard.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reward",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_hard.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_hard.json"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "lingfamilyhauling_careerboard",
+      "total_mudancas": 16,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reward",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/rewards/guildreprewardvalues/guildrepreward_easy.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/rewards/factionreprewardvalues/factionrepreward_easy.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "lingfamilyhauling_delivery",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/reputationscope_hauling.json"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "northrock_careerboard",
+      "total_mudancas": 9,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].additionalPrerequisites[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractPrerequisite_Reputation\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].minStanding",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank0.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank1.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BlueprintRewards\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[ContractResult_LegacyReputation].contractResultReputationAmounts.reputationScope",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/scopes/new/reputationscope_guild.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "shubin_careerboard",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.haulingOrderContent[HaulingOrderContent_EntityClass].entityClass",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/entities/scitem/carryables/1h/harvestable_mineral_1h_hadanite.json",
+          "para": "file://./../../../../../../../libs/foundry/records/entities/scitem/carryables/1h/harvestable_mineral_1h_dolivine.json"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "unitedwayfarersclub",
+      "total_mudancas": 15,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[RecipientShip].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.d25d396f-7aee-417d-911a-833e7d6a0225\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[RecipientShip].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.d25d396f-7aee-417d-911a-833e7d6a0225\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[RecipientShip].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.d25d396f-7aee-417d-911a-833e7d6a0225\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[RecipientShip].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].entityTags.tags[Tag.f8944219-4e1d-49e5-92c2-19857649d0d2]._RecordName_",
+          "t": "~",
+          "de": "Tag.0597d665-4a1f-4da0-ba3b-d463d1c866e4",
+          "para": "Tag.f8944219-4e1d-49e5-92c2-19857649d0d2"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[RecipientShip].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].entityTags.tags[Tag.f8944219-4e1d-49e5-92c2-19857649d0d2]._RecordId_",
+          "t": "~",
+          "de": "0597d665-4a1f-4da0-ba3b-d463d1c866e4",
+          "para": "f8944219-4e1d-49e5-92c2-19857649d0d2"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[RecipientShip].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.d25d396f-7aee-417d-911a-833e7d6a0225\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[RecipientShip].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.d25d396f-7aee-417d-911a-833e7d6a0225\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[RecipientShip].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.d25d396f-7aee-417d-911a-833e7d6a0225\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[RecipientShip].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].entityTags.tags[Tag.f8944219-4e1d-49e5-92c2-19857649d0d2]._RecordName_",
+          "t": "~",
+          "de": "Tag.0597d665-4a1f-4da0-ba3b-d463d1c866e4",
+          "para": "Tag.f8944219-4e1d-49e5-92c2-19857649d0d2"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[RecipientShip].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].entityTags.tags[Tag.f8944219-4e1d-49e5-92c2-19857649d0d2]._RecordId_",
+          "t": "~",
+          "de": "0597d665-4a1f-4da0-ba3b-d463d1c866e4",
+          "para": "f8944219-4e1d-49e5-92c2-19857649d0d2"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[RecipientShip].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.d25d396f-7aee-417d-911a-833e7d6a0225\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[RecipientShip].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.d25d396f-7aee-417d-911a-833e7d6a0225\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[RecipientShip].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.d25d396f-7aee-417d-911a-833e7d6a0225\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[RecipientShip].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].entityTags.tags[Tag.f8944219-4e1d-49e5-92c2-19857649d0d2]._RecordName_",
+          "t": "~",
+          "de": "Tag.0597d665-4a1f-4da0-ba3b-d463d1c866e4",
+          "para": "Tag.f8944219-4e1d-49e5-92c2-19857649d0d2"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[RecipientShip].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].entityTags.tags[Tag.f8944219-4e1d-49e5-92c2-19857649d0d2]._RecordId_",
+          "t": "~",
+          "de": "0597d665-4a1f-4da0-ba3b-d463d1c866e4",
+          "para": "f8944219-4e1d-49e5-92c2-19857649d0d2"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contracttemplates",
+      "arquivo": "courier_retrieve_teachvehicle",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.objectiveTokens[ObjectiveToken].objectiveHandler.haulingOrders[HaulingOrder_Property].dropOffTargetTypes[0]",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/missiondata/declarations/locationentitytypes/deliverytargets/deliverytarget_itemport_2h_teachvehicle.json",
+          "para": "file://./../../../../../libs/foundry/records/missiondata/declarations/locationentitytypes/deliverytargets/deliverytarget_locker_any.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "argo_mpuv_1c_oc",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SEntityPhysicsControllerParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEntityPhysicsControllerParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEntityTraversingTreeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ItemControlComponentParams\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "argo_mpuv_1p_oc",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SEntityPhysicsControllerParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEntityPhysicsControllerParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SEntityTraversingTreeParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ItemControlComponentParams\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "basl_combat_heavy_helmet_01_02_01",
+      "nome": "Visor",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.tags[Tag.d1fc00f6-b7d3-4a32-bad6-0599490db488]._RecordName_",
+          "t": "~",
+          "de": "Tag.bed8e09b-a5f2-4f4e-9be9-ab618ebfbd58",
+          "para": "Tag.d1fc00f6-b7d3-4a32-bad6-0599490db488"
+        },
+        {
+          "c": "_RecordValue_.tags[Tag.d1fc00f6-b7d3-4a32-bad6-0599490db488]._RecordId_",
+          "t": "~",
+          "de": "bed8e09b-a5f2-4f4e-9be9-ab618ebfbd58",
+          "para": "d1fc00f6-b7d3-4a32-bad6-0599490db488"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "basl_combat_heavy_helmet_02_01_01",
+      "nome": "Galea Helmet First Legion RX",
+      "total_mudancas": 5,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.59ca5e36-b9a2-4459-ad0e-5745bcf5d899\"}"
+        },
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.9a46e2f3-6651-4283-8447-c01e6dd778e8\"}"
+        },
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.bed8e09b-a5f2-4f4e-9be9-ab618ebfbd58\"}"
+        },
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.582d13e0-bb45-4e32-bc84-1ef46d181c87\"}"
+        },
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.1a1c31a2-ea76-4907-8dfc-cb3e3b4d0b6d\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "basl_combat_heavy_helmet_03_01_01",
+      "nome": "Visor",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.cdacf581-ce4c-479f-bc4a-f7d34e7d955f\"}"
+        },
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.1a1c31a2-ea76-4907-8dfc-cb3e3b4d0b6d\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "basl_combat_heavy_helmet_04_01_01",
+      "nome": "Galea Helmet First Legion Tyrant",
+      "total_mudancas": 5,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.59ca5e36-b9a2-4459-ad0e-5745bcf5d899\"}"
+        },
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.dfbc6af5-6211-4d71-8d10-b64c66ea95a9\"}"
+        },
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.bed8e09b-a5f2-4f4e-9be9-ab618ebfbd58\"}"
+        },
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.582d13e0-bb45-4e32-bc84-1ef46d181c87\"}"
+        },
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.1a1c31a2-ea76-4907-8dfc-cb3e3b4d0b6d\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_2h_fl_container_anim_socket_set_static",
+      "nome": "Carry",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.785d0459-9ddf-4836-ae2a-f77d7af85e82\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_ship_exterior_argo_cargo_left",
+      "nome": "Door Control",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassName",
+          "t": "~",
+          "de": "ARGO_MPUV_Door_Int_Left",
+          "para": ""
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_ship_exterior_argo_cargo_left_mil",
+      "nome": "Door Control",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassName",
+          "t": "~",
+          "de": "ARGO_MPUV_Door_Int_Left",
+          "para": ""
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_ship_exterior_argo_cargo_rear",
+      "nome": "Door Control",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassName",
+          "t": "~",
+          "de": "ARGO_MPUV_Door_Int_Rear",
+          "para": ""
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_ship_exterior_argo_cargo_right",
+      "nome": "Door Control",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassName",
+          "t": "~",
+          "de": "ARGO_MPUV_Door_Int_Right",
+          "para": ""
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_ship_exterior_argo_cargo_right_mil",
+      "nome": "Door Control",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassName",
+          "t": "~",
+          "de": "ARGO_MPUV_Door_Int_Right",
+          "para": ""
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gpi_destructible_explosive_munitionscache",
+      "nome": "Use",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DeathExplosionParams.maxRadius",
+          "t": "~",
+          "de": 12.0,
+          "para": 15.0
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DeathExplosionParams.maxPhysRadius",
+          "t": "~",
+          "de": 15.0,
+          "para": 18.0
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DeathExplosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 30.0,
+          "para": 110.0
+        },
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].DeathExplosionParams.damage.DamageThermal",
+          "t": "~",
+          "de": 20.0,
+          "para": 40.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gpi_noticeboard_console_hightech",
+      "nome": "Console",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[EntityComponentMissionBoardUIProvider].visibleContracts",
+          "t": "~",
+          "de": 25,
+          "para": 40
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gpi_noticeboard_console_hightech_left_1_a",
+      "nome": "Console",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[EntityComponentMissionBoardUIProvider].visibleContracts",
+          "t": "~",
+          "de": 25,
+          "para": 40
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gpi_noticeboard_console_hightech_middle_1_a",
+      "nome": "Console",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[EntityComponentMissionBoardUIProvider].visibleContracts",
+          "t": "~",
+          "de": 25,
+          "para": 40
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gpi_noticeboard_console_hightech_right_1_a",
+      "nome": "Console",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[EntityComponentMissionBoardUIProvider].visibleContracts",
+          "t": "~",
+          "de": 25,
+          "para": 40
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "argo_mpuv_1t",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_lifesupport].AttachmentImplementation.Helper.Helper.Name",
+          "t": "~",
+          "de": "ARGO_MPUV_1T",
+          "para": "hardpoint_lifesupport"
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_lifesupport].AttachmentImplementation.Helper.Helper.Offset.Position.y",
+          "t": "~",
+          "de": 3.375,
+          "para": 0.0
+        },
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_lifesupport].AttachmentImplementation.Helper.Helper.Offset.Position.z",
+          "t": "~",
+          "de": -0.1875,
+          "para": 0.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "drak_ironclad_assault_collector_military",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[VehicleComponentParams].vehicleName",
+          "t": "~",
+          "de": "@vehicle_NameDRAK_Ironclad_Assault",
+          "para": "@vehicle_NameDRAK_Ironclad_Assault_Collector_Military"
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemPurchasableParams].displayName",
+          "t": "~",
+          "de": "@vehicle_NameDRAK_Ironclad_Assault",
+          "para": "@vehicle_NameDRAK_Ironclad_Assault_Collector_Military"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.Material.path",
+          "t": "~",
+          "de": "Objects/Spaceships/Ships/DRAK/Ironclad/drak_ironclad_assault_ext.mtl",
+          "para": "Objects/Spaceships/Ships/DRAK/Ironclad/drak_ironclad_assault_ext_camo_a.mtl"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/tintpalettes/brand/drak/drak_yellow_black_black.json",
+          "para": null
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "drak_ironclad_collector_industrial",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 5,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[VehicleComponentParams].vehicleName",
+          "t": "~",
+          "de": "@vehicle_NameDRAK_Ironclad",
+          "para": "@vehicle_NameDRAK_Ironclad_Collector_Indust"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityComponentDefaultLoadoutParams].loadout.entries[SItemPortLoadoutEntryParams].loadout.entries[SItemPortLoadoutEntryParams].entityClassReference",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/entities/spaceships/drak_command_module.json",
+          "para": null
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemPurchasableParams].displayName",
+          "t": "~",
+          "de": "@vehicle_NameDRAK_Ironclad",
+          "para": "@vehicle_NameDRAK_Ironclad_Collector_Indust"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.Material.path",
+          "t": "~",
+          "de": "Objects/Spaceships/Ships/DRAK/Ironclad/drak_ironclad_ext.mtl",
+          "para": "Objects/Spaceships/Ships/DRAK/Ironclad/drak_ironclad_ext_wikelo_a.mtl"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/tintpalettes/brand/drak/drak_red_black_black.json",
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/factions/faction_wikelo_a.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "drak_pitbull_collector_stealth",
+      "nome": "Drake Pitbull Wikelo Sneak Special",
+      "total_mudancas": 5,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.StaticEntityClassData[EntityUIDisplayParams].displayName",
+          "t": "~",
+          "de": "@vehicle_NameDRAK_Pitbull",
+          "para": "@vehicle_NameDRAK_Pitbull_Collector_Stealth"
+        },
+        {
+          "c": "_RecordValue_.Components[VehicleComponentParams].vehicleName",
+          "t": "~",
+          "de": "@vehicle_NameDRAK_Pitbull",
+          "para": "@vehicle_NameDRAK_Pitbull_Collector_Stealth"
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemPurchasableParams].displayName",
+          "t": "~",
+          "de": "@vehicle_NameDRAK_Pitbull",
+          "para": "@vehicle_NameDRAK_Pitbull_Collector_Stealth"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.Material.path",
+          "t": "~",
+          "de": "",
+          "para": "Objects/Spaceships/Ships/DRAK/pitbull/exterior/drak_pitbull_ext_camo_a.mtl"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/tintpalettes/brand/drak/pitbull/drak_pitbull_default.json",
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/factions/faction_wikelo_c.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "misc_starlite_collector_industrial",
+      "nome": "MISC Starlite",
+      "total_mudancas": 5,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.StaticEntityClassData[EntityUIDisplayParams].displayName",
+          "t": "~",
+          "de": "@vehicle_NameMISC_Starlite",
+          "para": "@vehicle_NameMISC_Starlite_Collector_Indust"
+        },
+        {
+          "c": "_RecordValue_.Components[VehicleComponentParams].vehicleName",
+          "t": "~",
+          "de": "@vehicle_NameMISC_Starlite",
+          "para": "@vehicle_NameMISC_Starlite_Collector_Indust"
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemPurchasableParams].displayName",
+          "t": "~",
+          "de": "@vehicle_NameMISC_Starlite",
+          "para": "@vehicle_NameMISC_Starlite_Collector_Indust"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.Material.path",
+          "t": "~",
+          "de": "",
+          "para": "Objects/Spaceships/Ships/MISC/starlite/misc_starlite_ext_wikelo_a.mtl"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/tintpalettes/brand/misc/starlite/misc_starlite_default.json",
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/factions/faction_wikelo_a.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "orig_m80_collector_stealth",
+      "nome": "Origin M80",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[VehicleComponentParams].vehicleName",
+          "t": "~",
+          "de": "@vehicle_NameORIG_M80",
+          "para": "@vehicle_NameORIG_M80_Collector_Stealth"
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemPurchasableParams].displayName",
+          "t": "~",
+          "de": "@vehicle_NameORIG_M80",
+          "para": "@vehicle_NameORIG_M80_Collector_Stealth"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.Material.path",
+          "t": "~",
+          "de": "Objects/Spaceships/Ships/ORIG/m80/exterior/orig_m80_ext.mtl",
+          "para": "Objects/Spaceships/Ships/ORIG/m80/exterior/orig_m80_camo_b.mtl"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.Geometry.Palette.RootRecord",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/tintpalettes/brand/orig/m80/orig_m80_default.json",
+          "para": "file://./../../../../../libs/foundry/records/tintpalettes/brand/factions/faction_wikelo_c.json"
+        }
+      ]
+    },
+    {
+      "categoria": "gamemode",
+      "arquivo": "defaultcharactergenerationparams",
+      "total_mudancas": 12,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.additiveAssetLists[SCharacterArchetypeAdditiveAssetList].assets[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SArchetypeAssetEntityDef\"}"
+        },
+        {
+          "c": "_RecordValue_.additiveAssetLists[SCharacterArchetypeAdditiveAssetList].assets[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SArchetypeAssetEntityDef\"}"
+        },
+        {
+          "c": "_RecordValue_.additiveAssetLists[SCharacterArchetypeAdditiveAssetList].assets[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SArchetypeAssetEntityDef\"}"
+        },
+        {
+          "c": "_RecordValue_.additiveAssetLists[SCharacterArchetypeAdditiveAssetList].assets[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SArchetypeAssetEntityDef\"}"
+        },
+        {
+          "c": "_RecordValue_.additiveAssetLists[SCharacterArchetypeAdditiveAssetList].assets[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SArchetypeAssetEntityDef\"}"
+        },
+        {
+          "c": "_RecordValue_.additiveAssetLists[SCharacterArchetypeAdditiveAssetList].assets[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SArchetypeAssetEntityDef\"}"
+        },
+        {
+          "c": "_RecordValue_.additiveAssetLists[SCharacterArchetypeAdditiveAssetList].assets[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SArchetypeAssetEntityDef\"}"
+        },
+        {
+          "c": "_RecordValue_.additiveAssetLists[SCharacterArchetypeAdditiveAssetList].assets[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SArchetypeAssetEntityDef\"}"
+        },
+        {
+          "c": "_RecordValue_.additiveAssetLists[SCharacterArchetypeAdditiveAssetList].assets[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SArchetypeAssetEntityDef\"}"
+        },
+        {
+          "c": "_RecordValue_.additiveAssetLists[SCharacterArchetypeAdditiveAssetList].assets[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SArchetypeAssetEntityDef\"}"
+        },
+        {
+          "c": "_RecordValue_.additiveAssetLists[SCharacterArchetypeAdditiveAssetList].assets[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SArchetypeAssetEntityDef\"}"
+        },
+        {
+          "c": "_RecordValue_.additiveAssetLists[SCharacterArchetypeAdditiveAssetList].assets[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SArchetypeAssetEntityDef\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "loadoutkits/pu_loadoutbundles",
+      "arquivo": "distributioncentre_juggernaut",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams]._Type_",
+          "t": "~",
+          "de": "SItemPortLoadoutXMLParams",
+          "para": "SItemPortLoadoutManualParams"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].loadoutPath",
+          "t": "-",
+          "de": "Scripts/Loadouts/Character/Human/Weapon/LoadoutbundleWeaponXML/loadoutbundle_lmg/Behr_lmg.xml"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].entries",
+          "t": "+",
+          "para": "[1 itens]"
+        }
+      ]
+    },
+    {
+      "categoria": "loadoutkits/pu_loadoutbundles",
+      "arquivo": "distributioncentre_juggernaut_shotgun",
+      "total_mudancas": 6,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams]._Type_",
+          "t": "~",
+          "de": "SItemPortLoadoutXMLParams",
+          "para": "SItemPortLoadoutManualParams"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].loadoutPath",
+          "t": "-",
+          "de": "Scripts/Loadouts/Character/Human/Weapon/LoadoutbundleWeaponXML/loadoutbundle_shotgun/behr_shotgun.xml"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].entries",
+          "t": "+",
+          "para": "[1 itens]"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams]._Type_",
+          "t": "~",
+          "de": "SItemPortLoadoutXMLParams",
+          "para": "SItemPortLoadoutManualParams"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].loadoutPath",
+          "t": "-",
+          "de": "Scripts/Loadouts/Character/Human/Weapon/LoadoutbundleWeaponXML/loadoutbundle_shotgun/gmni_shotgun.xml"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].entries",
+          "t": "+",
+          "para": "[1 itens]"
+        }
+      ]
+    },
+    {
+      "categoria": "loadoutkits/pu_loadoutbundles",
+      "arquivo": "distributioncentre_lightsmg",
+      "total_mudancas": 9,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams]._Type_",
+          "t": "~",
+          "de": "SItemPortLoadoutXMLParams",
+          "para": "SItemPortLoadoutManualParams"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].loadoutPath",
+          "t": "-",
+          "de": "Scripts/Loadouts/Character/Human/Weapon/LoadoutbundleWeaponXML/loadoutbundle_smg/behr_smg.xml"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].entries",
+          "t": "+",
+          "para": "[1 itens]"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams]._Type_",
+          "t": "~",
+          "de": "SItemPortLoadoutXMLParams",
+          "para": "SItemPortLoadoutManualParams"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].loadoutPath",
+          "t": "-",
+          "de": "Scripts/Loadouts/Character/Human/Weapon/LoadoutbundleWeaponXML/loadoutbundle_smg/gmni_smg.xml"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].entries",
+          "t": "+",
+          "para": "[1 itens]"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams]._Type_",
+          "t": "~",
+          "de": "SItemPortLoadoutXMLParams",
+          "para": "SItemPortLoadoutManualParams"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].loadoutPath",
+          "t": "-",
+          "de": "Scripts/Loadouts/Character/Human/Weapon/LoadoutbundleWeaponXML/loadoutbundle_smg/ksar_smg.xml"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].entries",
+          "t": "+",
+          "para": "[1 itens]"
+        }
+      ]
+    },
+    {
+      "categoria": "loadoutkits/pu_loadoutbundles",
+      "arquivo": "distributioncentre_lightsniper",
+      "total_mudancas": 6,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams]._Type_",
+          "t": "~",
+          "de": "SItemPortLoadoutXMLParams",
+          "para": "SItemPortLoadoutManualParams"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].loadoutPath",
+          "t": "-",
+          "de": "Scripts/Loadouts/Character/Human/Weapon/LoadoutbundleWeaponXML/loadoutbundle_sniper/gmni_sniper.xml"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].entries",
+          "t": "+",
+          "para": "[1 itens]"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams]._Type_",
+          "t": "~",
+          "de": "SItemPortLoadoutXMLParams",
+          "para": "SItemPortLoadoutManualParams"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].loadoutPath",
+          "t": "-",
+          "de": "Scripts/Loadouts/Character/Human/Weapon/LoadoutbundleWeaponXML/loadoutbundle_sniper/klwe_sniper.xml"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].entries",
+          "t": "+",
+          "para": "[1 itens]"
+        }
+      ]
+    },
+    {
+      "categoria": "loadoutkits/pu_loadoutbundles",
+      "arquivo": "distributioncentre_mediumrifle",
+      "total_mudancas": 9,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams]._Type_",
+          "t": "~",
+          "de": "SItemPortLoadoutXMLParams",
+          "para": "SItemPortLoadoutManualParams"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].loadoutPath",
+          "t": "-",
+          "de": "Scripts/Loadouts/PU/LoadoutBundles/Weapon/loadoutbundle_rifle/Behr_Rifle.xml"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].entries",
+          "t": "+",
+          "para": "[1 itens]"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams]._Type_",
+          "t": "~",
+          "de": "SItemPortLoadoutXMLParams",
+          "para": "SItemPortLoadoutManualParams"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].loadoutPath",
+          "t": "-",
+          "de": "Scripts/Loadouts/Character/Human/Weapon/LoadoutbundleWeaponXML/loadoutbundle_rifle/Ksar_Rifle.xml"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].entries",
+          "t": "+",
+          "para": "[1 itens]"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams]._Type_",
+          "t": "~",
+          "de": "SItemPortLoadoutXMLParams",
+          "para": "SItemPortLoadoutManualParams"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].loadoutPath",
+          "t": "-",
+          "de": "Scripts/Loadouts/Character/Human/Weapon/LoadoutbundleWeaponXML/loadoutbundle_rifle/Gmni_Rifle.xml"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].entries",
+          "t": "+",
+          "para": "[1 itens]"
+        }
+      ]
+    },
+    {
+      "categoria": "loadoutkits/pu_loadoutbundles",
+      "arquivo": "distributioncentre_mediumshotgun",
+      "total_mudancas": 6,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams]._Type_",
+          "t": "~",
+          "de": "SItemPortLoadoutXMLParams",
+          "para": "SItemPortLoadoutManualParams"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].loadoutPath",
+          "t": "-",
+          "de": "Scripts/Loadouts/Character/Human/Weapon/LoadoutbundleWeaponXML/loadoutbundle_shotgun/behr_shotgun.xml"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].entries",
+          "t": "+",
+          "para": "[1 itens]"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams]._Type_",
+          "t": "~",
+          "de": "SItemPortLoadoutXMLParams",
+          "para": "SItemPortLoadoutManualParams"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].loadoutPath",
+          "t": "-",
+          "de": "Scripts/Loadouts/Character/Human/Weapon/LoadoutbundleWeaponXML/loadoutbundle_shotgun/gmni_shotgun.xml"
+        },
+        {
+          "c": "_RecordValue_.GroupedLoadouts[SGroupedLoadouts].Loadouts[SItemPortLoadoutManualParams].entries",
+          "t": "+",
+          "para": "[1 itens]"
+        }
+      ]
+    },
+    {
+      "categoria": "missiondata/pu_items",
+      "arquivo": "teachestoolset_2h",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.785d0459-9ddf-4836-ae2a-f77d7af85e82\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "crlf_medgun_01_drug_entry",
+      "total_mudancas": 23,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"Text Name Style Default\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"Brackets\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"Brackets Hover\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"LinearProgress SegmentBackground\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"RangeSlider Default\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"RangeSlider_Track\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"RangeSlider_Bar\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"Text Name Style Default\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"Brackets\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"BracketRight\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"BracketLeft\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"Brackets Hover\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"LinearProgress SegmentBackground\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"RangeSlider Default\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"RangeSlider_Track\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"RangeSlider_Bar\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"Background \"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"Background _EvenLines_hover\"}"
+        },
+        {
+          "c": "_RecordValue_.scene[Root].styleTags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.21788313-6aff-45b4-a3ad-fdc62b1cf849\"}"
+        },
+        {
+          "c": "_RecordValue_.scene[Root].styleTags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.81b13048-3b42-4216-8e12-272dc5d169d2\"}"
+        },
+        {
+          "c": "_RecordValue_.scene[Clamp_Left].styleTags[Tag.fb4379e9-d04e-4938-8851-8d8fabe29f4c]._RecordName_",
+          "t": "~",
+          "de": "Tag.4de16c43-275b-4986-8bbe-7b142059bda0",
+          "para": "Tag.fb4379e9-d04e-4938-8851-8d8fabe29f4c"
+        },
+        {
+          "c": "_RecordValue_.scene[Clamp_Left].styleTags[Tag.fb4379e9-d04e-4938-8851-8d8fabe29f4c]._RecordId_",
+          "t": "~",
+          "de": "4de16c43-275b-4986-8bbe-7b142059bda0",
+          "para": "fb4379e9-d04e-4938-8851-8d8fabe29f4c"
+        },
+        {
+          "c": "_RecordValue_.scene[DynamicMaxValue_Bar].layer",
+          "t": "~",
+          "de": 6,
+          "para": 7
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "crlf_medgun_01_ui",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.scene[Advanced_BDL_Meter].sizing.height.value",
+          "t": "~",
+          "de": 0.05,
+          "para": 0.08
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "crlf_medgun_bdl_advanced",
+      "total_mudancas": 18,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"text_Label Default\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"Brackets\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"New Style\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"text_Label Default\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"Brackets\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"BracketLeft\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"BracketRight\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"Brackets Hover\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"CriticalBDL Lines\"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"Background \"}"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_StyleEntry\",\"name\":\"New Style\"}"
+        },
+        {
+          "c": "_RecordValue_.scene[layout_LinearProgress].styleTags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.6bae027d-e170-4f1f-a759-a51eff9cfac2\"}"
+        },
+        {
+          "c": "_RecordValue_.scene[layout_LinearProgress].sizing.height.value",
+          "t": "~",
+          "de": 1.0,
+          "para": 0.625
+        },
+        {
+          "c": "_RecordValue_.scene[Clamp_Right].styleTags[Tag.fb4379e9-d04e-4938-8851-8d8fabe29f4c]._RecordName_",
+          "t": "~",
+          "de": "Tag.4de16c43-275b-4986-8bbe-7b142059bda0",
+          "para": "Tag.fb4379e9-d04e-4938-8851-8d8fabe29f4c"
+        },
+        {
+          "c": "_RecordValue_.scene[Clamp_Right].styleTags[Tag.fb4379e9-d04e-4938-8851-8d8fabe29f4c]._RecordId_",
+          "t": "~",
+          "de": "4de16c43-275b-4986-8bbe-7b142059bda0",
+          "para": "fb4379e9-d04e-4938-8851-8d8fabe29f4c"
+        },
+        {
+          "c": "_RecordValue_.scene[Clamp_Right].sizing.height.value",
+          "t": "~",
+          "de": 1.6,
+          "para": 1.0
+        },
+        {
+          "c": "_RecordValue_.scene[Clamp_Left].sizing.height.value",
+          "t": "~",
+          "de": 1.6,
+          "para": 1.0
+        },
+        {
+          "c": "_RecordValue_.scene[textfield_labelBDL].sizing.height.value",
+          "t": "~",
+          "de": 1.0,
+          "para": 0.625
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "hc_hud_notifications_b",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.operations[BindingsOperations_AudioEvent].soundTag._RecordName_",
+          "t": "~",
+          "de": "Tag.4b19eb67-de70-4729-90b8-a12c9aef2fe3",
+          "para": "Tag.714291ca-dfef-4fed-8376-ec7799e90cf1"
+        },
+        {
+          "c": "_RecordValue_.operations[BindingsOperations_AudioEvent].soundTag._RecordId_",
+          "t": "~",
+          "de": "4b19eb67-de70-4729-90b8-a12c9aef2fe3",
+          "para": "714291ca-dfef-4fed-8376-ec7799e90cf1"
+        }
+      ]
+    }
+  ],
+  "textos": {
+    "en": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    },
+    "pt": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    },
+    "es": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    }
+  }
+}

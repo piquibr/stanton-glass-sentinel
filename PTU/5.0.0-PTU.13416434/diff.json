@@ -1,0 +1,3202 @@
+{
+  "esquema": 1,
+  "canal": "PTU",
+  "de": {
+    "versao": "5.0.0-PTU.13405004",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13405004",
+      "pasta": "PTU/5.0.0-PTU.13405004",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.204.35660",
+        "BuildDateStamp": "Thu Dec 10 2026",
+        "BuildId": "4ebffb3d-c583-4903-92bf-26445fe2a597",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": "13189109"
+      },
+      "data_p4k": {
+        "bytes": 168158724096,
+        "modificado": "2026-12-11 09:05 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-11",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66643,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3412666331
+      }
+    }
+  },
+  "para": {
+    "versao": "5.0.0-PTU.13416434",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13416434",
+      "pasta": "PTU/5.0.0-PTU.13416434",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.204.47090",
+        "BuildDateStamp": "Fri Dec 11 2026",
+        "BuildId": "bbd7d09c-8430-4119-ba84-47040455d056",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": "13189109"
+      },
+      "data_p4k": {
+        "bytes": 168163966976,
+        "modificado": "2026-12-12 13:06 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-12",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66648,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3413089079
+      }
+    }
+  },
+  "gerado": "2026-12-12T15:59:28Z",
+  "totais": {
+    "novos": 5,
+    "removidos": 0,
+    "alterados": 437,
+    "mudancas_comuns": 12,
+    "registros_com_mudanca_propria": 133,
+    "arquivos_git": 444
+  },
+  "categorias": [
+    {
+      "categoria": "contracts/contracttemplates",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 170
+    },
+    {
+      "categoria": "entities/scitem",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 97
+    },
+    {
+      "categoria": "ui/armarkerconfiguration",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 65
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 39
+    },
+    {
+      "categoria": "factions",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 29
+    },
+    {
+      "categoria": "gamemode",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 21
+    },
+    {
+      "categoria": "gamemode/playerdefaultloadouts",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 6
+    },
+    {
+      "categoria": "crafting/blueprints",
+      "novos": 5,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "actor/actors",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 3
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 2
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 2
+    },
+    {
+      "categoria": "missiondata",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "missiondata/pu_locations",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "reputation/scopes",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    }
+  ],
+  "novos": [
+    {
+      "arquivo": "bp_craft_ksar_lmg_energy_01_lr01",
+      "categoria": "crafting/blueprints"
+    },
+    {
+      "arquivo": "bp_craft_ksar_lmg_energy_01_lr02",
+      "categoria": "crafting/blueprints"
+    },
+    {
+      "arquivo": "bp_craft_ksar_lmg_energy_01_lr03",
+      "categoria": "crafting/blueprints"
+    },
+    {
+      "arquivo": "bp_craft_ksar_lmg_energy_01_lr04",
+      "categoria": "crafting/blueprints"
+    },
+    {
+      "arquivo": "bp_craft_ksar_lmg_energy_01_store01",
+      "categoria": "crafting/blueprints"
+    }
+  ],
+  "removidos": [],
+  "comuns": [
+    {
+      "categoria": "contracts/contracttemplates",
+      "n": 170,
+      "mudanca": {
+        "c": "_RecordValue_.contractClass.additionalParams.hasCompleteButton",
+        "t": "~",
+        "de": true,
+        "para": false
+      },
+      "exemplos": [
+        "haulcargo",
+        "haulcargo_atob",
+        "haulcargo_atob_bulk",
+        "haulcargo_atob_bulk_carbon",
+        "haulcargo_atob_bulk_cleanair_cryopods",
+        "haulcargo_atob_bulk_cleanair_medicalsupplies",
+        "haulcargo_atob_bulk_cleanair_medicalsupplies_interstellar",
+        "haulcargo_atob_bulk_cleanair_moldsample",
+        "haulcargo_atob_bulk_cleanair_moldtreatment",
+        "haulcargo_atob_bulk_cleanair_resources",
+        "haulcargo_atob_bulk_cleanair_ventfilters",
+        "haulcargo_atob_bulk_mixed_ironhydrofuelpressicespiritsconstmats",
+        "haulcargo_atob_bulk_potasium",
+        "haulcargo_atob_bulk_waste",
+        "haulcargo_atob_gobling_intro",
+        "haulcargo_atob_gobling_large",
+        "haulcargo_atob_gobling_medium",
+        "haulcargo_atob_gobling_small",
+        "haulcargo_atob_gobling_template",
+        "haulcargo_atob_large_mixed_carbonpotassiumconstrmatswidow",
+        "haulcargo_atob_latebulk",
+        "haulcargo_atob_latebulk_agriculturalsupplies",
+        "haulcargo_atob_latebulk_aluminum",
+        "haulcargo_atob_latebulk_copper",
+        "haulcargo_atob_latebulk_potassium",
+        "haulcargo_atob_latebulk_processedfood",
+        "haulcargo_atob_latebulk_quartz",
+        "haulcargo_atob_latebulk_silicon",
+        "haulcargo_atob_override",
+        "haulcargo_atob_override_combatencounter",
+        "haulcargo_atob_override_starchitect",
+        "haulcargo_atob_small",
+        "haulcargo_atob_small_agriculturalsupplies",
+        "haulcargo_atob_small_aluminum",
+        "haulcargo_atob_small_carbon",
+        "haulcargo_atob_small_cleanair_cryopods",
+        "haulcargo_atob_small_cleanair_medicalsupplies",
+        "haulcargo_atob_small_cleanair_medicalsupplies_interstellar",
+        "haulcargo_atob_small_cleanair_moldsamples",
+        "haulcargo_atob_small_cleanair_moldtreatment"
+      ]
+    },
+    {
+      "categoria": "contracts/contracttemplates",
+      "n": 170,
+      "mudanca": {
+        "c": "_RecordValue_.partialRewardPayout.percentageThresholds[PartialContractRewardRange].reputationMultipliers[]",
+        "t": "+",
+        "para": "{\"_Type_\":\"PartialContractRewardRepAdjustment\"}"
+      },
+      "exemplos": [
+        "haulcargo",
+        "haulcargo_atob",
+        "haulcargo_atob_bulk",
+        "haulcargo_atob_bulk_carbon",
+        "haulcargo_atob_bulk_cleanair_cryopods",
+        "haulcargo_atob_bulk_cleanair_medicalsupplies",
+        "haulcargo_atob_bulk_cleanair_medicalsupplies_interstellar",
+        "haulcargo_atob_bulk_cleanair_moldsample",
+        "haulcargo_atob_bulk_cleanair_moldtreatment",
+        "haulcargo_atob_bulk_cleanair_resources",
+        "haulcargo_atob_bulk_cleanair_ventfilters",
+        "haulcargo_atob_bulk_mixed_ironhydrofuelpressicespiritsconstmats",
+        "haulcargo_atob_bulk_potasium",
+        "haulcargo_atob_bulk_waste",
+        "haulcargo_atob_gobling_intro",
+        "haulcargo_atob_gobling_large",
+        "haulcargo_atob_gobling_medium",
+        "haulcargo_atob_gobling_small",
+        "haulcargo_atob_gobling_template",
+        "haulcargo_atob_large_mixed_carbonpotassiumconstrmatswidow",
+        "haulcargo_atob_latebulk",
+        "haulcargo_atob_latebulk_agriculturalsupplies",
+        "haulcargo_atob_latebulk_aluminum",
+        "haulcargo_atob_latebulk_copper",
+        "haulcargo_atob_latebulk_potassium",
+        "haulcargo_atob_latebulk_processedfood",
+        "haulcargo_atob_latebulk_quartz",
+        "haulcargo_atob_latebulk_silicon",
+        "haulcargo_atob_override",
+        "haulcargo_atob_override_combatencounter",
+        "haulcargo_atob_override_starchitect",
+        "haulcargo_atob_small",
+        "haulcargo_atob_small_agriculturalsupplies",
+        "haulcargo_atob_small_aluminum",
+        "haulcargo_atob_small_carbon",
+        "haulcargo_atob_small_cleanair_cryopods",
+        "haulcargo_atob_small_cleanair_medicalsupplies",
+        "haulcargo_atob_small_cleanair_medicalsupplies_interstellar",
+        "haulcargo_atob_small_cleanair_moldsamples",
+        "haulcargo_atob_small_cleanair_moldtreatment"
+      ]
+    },
+    {
+      "categoria": "ui/armarkerconfiguration",
+      "n": 61,
+      "mudanca": {
+        "c": "_RecordValue_.allowScreenSpaceGrouping",
+        "t": "+",
+        "para": false
+      },
+      "exemplos": [
+        "mk_config_actor",
+        "mk_config_battery",
+        "mk_config_blob",
+        "mk_config_chargedrain",
+        "mk_config_corpse",
+        "mk_config_creature",
+        "mk_config_emplacement_turret",
+        "mk_config_explosive_grenade",
+        "mk_config_explosive_mine",
+        "mk_config_explosive_missile",
+        "mk_config_explosive_torpedo",
+        "mk_config_generic",
+        "mk_config_hint",
+        "mk_config_interactible",
+        "mk_config_interactionpoint",
+        "mk_config_jumppoint",
+        "mk_config_landingarea",
+        "mk_config_location_asteroid",
+        "mk_config_location_cave",
+        "mk_config_location_commarray",
+        "mk_config_location_gascloud",
+        "mk_config_location_generic",
+        "mk_config_location_jumppoint",
+        "mk_config_location_lagrangepoint",
+        "mk_config_location_manmade_visiblealways",
+        "mk_config_location_manmade_visibleoninteracted",
+        "mk_config_location_missionboard",
+        "mk_config_location_missionboard_other",
+        "mk_config_location_moon",
+        "mk_config_location_orbital",
+        "mk_config_location_outpost",
+        "mk_config_location_outpost_oninteracted",
+        "mk_config_location_planet",
+        "mk_config_location_solarsystem",
+        "mk_config_location_star",
+        "mk_config_location_town",
+        "mk_config_maplocationpin",
+        "mk_config_mapnavigationwaypoint",
+        "mk_config_misc_distressbeacon",
+        "mk_config_mission"
+      ]
+    },
+    {
+      "categoria": "factions",
+      "n": 29,
+      "mudanca": {
+        "c": "_RecordValue_.noLegalRights",
+        "t": "~",
+        "de": false,
+        "para": true
+      },
+      "exemplos": [
+        "Bit Zeros",
+        "<= UNINITIALIZED =>",
+        "<= UNINITIALIZED =>",
+        "Headhunters",
+        "<= UNINITIALIZED =>",
+        "<= UNINITIALIZED =>",
+        "<= UNINITIALIZED =>",
+        "<= UNINITIALIZED =>",
+        "Tecia Pacheco",
+        "<= UNINITIALIZED =>",
+        "ASD",
+        "faction_unlawful_civilian",
+        "Dusters",
+        "Fire Rats",
+        "First Legion",
+        "First Legion",
+        "Horizon",
+        "Moraine",
+        "Moraine",
+        "Nine Tails",
+        "Nine Tails",
+        "Rough & Ready",
+        "Ruto",
+        "Claw Salamanders",
+        "Claw Salamanders",
+        "Shattered Blade",
+        "Shattered Blade",
+        "Wallace Klim",
+        "XenoThreat"
+      ]
+    },
+    {
+      "categoria": "gamemode",
+      "n": 21,
+      "mudanca": {
+        "c": "_RecordValue_.spawning.playerSpawnProperties.loadoutSetup.customLoadout.icon",
+        "t": "~",
+        "de": "UI/Textures/EA/LoadoutIcons/Assault.tif",
+        "para": "UI/Textures/EA/LoadoutIcons/Custom_64.tif"
+      },
+      "exemplos": [
+        "ea_battleroyale",
+        "ea_classicrace",
+        "ea_classicrace_gravlev",
+        "ea_control",
+        "ea_duel",
+        "ea_duel_wingman",
+        "ea_duel_xvx",
+        "ea_elimination",
+        "ea_elimination_xonly",
+        "ea_fpsgungame",
+        "ea_fpskillconfirmed",
+        "ea_freeflight",
+        "ea_gravroyale_freeforall",
+        "ea_horde",
+        "ea_pirateswarm",
+        "ea_squadronbattle",
+        "ea_teamelimination",
+        "ea_tonkroyale_freeforall",
+        "ea_tonkroyale_teambattle",
+        "ea_vanduulswarm",
+        "ea_vehiclekillconfirmed"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 14,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamageEnergy",
+        "t": "~",
+        "de": 395620.4,
+        "para": 969270.0
+      },
+      "exemplos": [
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 14,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+        "t": "~",
+        "de": 26065.49,
+        "para": 63860.45
+      },
+      "exemplos": [
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[EntityPhysicalAudioParams].dropTrigger.audioTrigger",
+        "t": "~",
+        "de": "",
+        "para": "Play_PHOB_Sml_Metal_Container_Drop"
+      },
+      "exemplos": [
+        "Aphorite",
+        "Beradom",
+        "Carinite",
+        "Carinite (Pure)",
+        "Dolivine",
+        "Feynmaline",
+        "Glacosite",
+        "Hadanite",
+        "Janalite",
+        "Sadaryx"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[EntityPhysicalAudioParams].pickupTrigger.audioTrigger",
+        "t": "~",
+        "de": "",
+        "para": "Play_PHOB_Sml_Metal_Container_Pickup"
+      },
+      "exemplos": [
+        "Aphorite",
+        "Beradom",
+        "Carinite",
+        "Carinite (Pure)",
+        "Dolivine",
+        "Feynmaline",
+        "Glacosite",
+        "Hadanite",
+        "Janalite",
+        "Sadaryx"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[EntityPhysicalAudioParams].placeTrigger.audioTrigger",
+        "t": "~",
+        "de": "",
+        "para": "Play_PHOB_Sml_Metal_Container_Place"
+      },
+      "exemplos": [
+        "Aphorite",
+        "Beradom",
+        "Carinite",
+        "Carinite (Pure)",
+        "Dolivine",
+        "Feynmaline",
+        "Glacosite",
+        "Hadanite",
+        "Janalite",
+        "Sadaryx"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[EntityPhysicalAudioParams].slideStartTrigger.audioTrigger",
+        "t": "~",
+        "de": "",
+        "para": "Play_PHOB_Sml_Metal_Container_Sliding"
+      },
+      "exemplos": [
+        "Aphorite",
+        "Beradom",
+        "Carinite",
+        "Carinite (Pure)",
+        "Dolivine",
+        "Feynmaline",
+        "Glacosite",
+        "Hadanite",
+        "Janalite",
+        "Sadaryx"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.Components[EntityPhysicalAudioParams].slideStopTrigger.audioTrigger",
+        "t": "~",
+        "de": "",
+        "para": "Stop_PHOB_Sml_Metal_Container_Sliding"
+      },
+      "exemplos": [
+        "Aphorite",
+        "Beradom",
+        "Carinite",
+        "Carinite (Pure)",
+        "Dolivine",
+        "Feynmaline",
+        "Glacosite",
+        "Hadanite",
+        "Janalite",
+        "Sadaryx"
+      ]
+    }
+  ],
+  "registros": [
+    {
+      "categoria": "actor/actors",
+      "arquivo": "dummyplayer",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEAUISpawnScreenComponentParams].FPSEquipmentParams.slots[SEAUISpawnScreenFPSEquipmentSlotParams].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "dummyplayer_ttk_test",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEAUISpawnScreenComponentParams].FPSEquipmentParams.slots[SEAUISpawnScreenFPSEquipmentSlotParams].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        }
+      ]
+    },
+    {
+      "categoria": "actor/actors",
+      "arquivo": "player",
+      "nome": "Human",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEAUISpawnScreenComponentParams].FPSEquipmentParams.slots[SEAUISpawnScreenFPSEquipmentSlotParams].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "hockrowagency_careerboard",
+      "total_mudancas": 5,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.boolParamOverrides[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractBoolParam\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.boolParamOverrides[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractBoolParam\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].additionalPrerequisites[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractPrerequisite_Reputation\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].additionalPrerequisites[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractPrerequisite_Reputation\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].minStanding",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank0.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank4.json"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "rayari_careerboard",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.haulingOrderContent[HaulingOrderContent_EntityClass].entityClass",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/entities/scitem/carryables/1h/harvestable_trophy_1h_marockpearl.json",
+          "para": "file://./../../../../../../../libs/foundry/records/entities/scitem/carryables/1h/harvestable_gatalafungus.json"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contracttemplates",
+      "arquivo": "haulcargo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.partialRewardPayout.percentageThresholds[PartialContractRewardRange].reputationMultipliers[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"PartialContractRewardRepAdjustment\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_01",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_01"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_02",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_02"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_03",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_03"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_04",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_04"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_05",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_05"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_06",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_06"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_07",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_07"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_08",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_08"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_09",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_09"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_10",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_10"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_11",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_11"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_12",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_12"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_13",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_13"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_14",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_14"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_15",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_15"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_16",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_16"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_17",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_17"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_18",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_18"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_19",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_19"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_20",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_20"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_21",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_21"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_22",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_22"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_23",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_23"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_24",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_24"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_25",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_25"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_26",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_26"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_27",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_27"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_28",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_28"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_29",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_29"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_30",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_30"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_31",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_31"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_32",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_32"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_33",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_33"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_34",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_34"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_35",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_35"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_36",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_36"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_37",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_37"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_38",
+      "total_mudancas": 6,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_38"
+        },
+        {
+          "c": "_RecordValue_.blueprintRewards[BlueprintReward].blueprintRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/lmg/bp_craft_ksar_lmg_energy_01_lr01.json"
+        },
+        {
+          "c": "_RecordValue_.blueprintRewards[BlueprintReward].blueprintRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/lmg/bp_craft_ksar_lmg_energy_01_lr02.json"
+        },
+        {
+          "c": "_RecordValue_.blueprintRewards[BlueprintReward].blueprintRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/lmg/bp_craft_ksar_lmg_energy_01_lr03.json"
+        },
+        {
+          "c": "_RecordValue_.blueprintRewards[BlueprintReward].blueprintRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/lmg/bp_craft_ksar_lmg_energy_01_lr04.json"
+        },
+        {
+          "c": "_RecordValue_.blueprintRewards[BlueprintReward].blueprintRecord",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/lmg/bp_craft_ksar_lmg_energy_01_store01.json"
+        }
+      ]
+    },
+    {
+      "categoria": "crafting/blueprintrewards",
+      "arquivo": "bp_missionreward_nyx_missionboard_39",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.blueprintPoolDisplayName",
+          "t": "~",
+          "de": "@LOC_UNINITIALIZED",
+          "para": "@BP_MISSIONREWARD_NYX_Missionboard_39"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "argo_mpuv_1t_scitem_seataccess",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.InteractionPoints[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SInteractionPointParams\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_rn_roomconnector_breachable_openreverse_argo_mpuv_1t_door_left",
+      "nome": "Door",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.InteractionPoints[SInteractionPointParams].Primitive",
+          "t": "~",
+          "de": "{\"_Type_\":\"SInteractionPointSpherePrimitiveParams\"}",
+          "para": null
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.InteractionPoints[SInteractionPointParams].Primitive",
+          "t": "~",
+          "de": "{\"_Type_\":\"SInteractionPointSpherePrimitiveParams\"}",
+          "para": null
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "door_rn_roomconnector_breachable_openreverse_argo_mpuv_1t_door_right",
+      "nome": "Door",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.InteractionPoints[SInteractionPointParams].Primitive",
+          "t": "~",
+          "de": "{\"_Type_\":\"SInteractionPointSpherePrimitiveParams\"}",
+          "para": null
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.InteractionPoints[SInteractionPointParams].Primitive",
+          "t": "~",
+          "de": "{\"_Type_\":\"SInteractionPointSpherePrimitiveParams\"}",
+          "para": null
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s01_cs_fski_spark",
+      "nome": "Spark I-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 1150.0,
+          "para": 2817.5
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s01_em_behr_pioneer",
+      "nome": "Pioneer I-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 1050.0,
+          "para": 2572.5
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s01_em_thcn_taskforce",
+      "nome": "TaskForce I-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 980.0,
+          "para": 2401.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s01_ir_behr_marksman",
+      "nome": "Marksman I-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 900.0,
+          "para": 2205.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s02_cs_fski_tempest",
+      "nome": "Tempest II-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 2400.0,
+          "para": 5880.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s02_cs_thcn_strikeforce",
+      "nome": "StrikeForce II-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 2250.0,
+          "para": 5512.5
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s02_em_taln_dominator",
+      "nome": "Dominator II-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 2100.0,
+          "para": 5145.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s02_ir_fski_ignite",
+      "nome": "Ignite II-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 2000.0,
+          "para": 4900.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s03_cs_fski_arrester",
+      "nome": "Argos IX-G Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 4500.0,
+          "para": 11025.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s03_em_fski_thunderbolt",
+      "nome": "Thunderbolt III-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 4100.0,
+          "para": 10045.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s03_ir_novp_viper",
+      "nome": "Viper III-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 3700.0,
+          "para": 9065.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s04_cs_taln_assailant",
+      "nome": "Assailant IV-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 7400.0,
+          "para": 18130.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s04_ir_behr_pathfinder",
+      "nome": "Pathfinder IV-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 9100.0,
+          "para": 22295.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s05_cs_taln_stalker",
+      "nome": "Stalker V-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 25000.0,
+          "para": 61250.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s05_em_taln_reaper",
+      "nome": "Reaper V-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 22000.0,
+          "para": 53900.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s05_em_taln_scimitar",
+      "nome": "Scimitar V-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 20000.0,
+          "para": 49000.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s05_ir_taln_valkyrie",
+      "nome": "Valkyrie V-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 17000.0,
+          "para": 41650.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s07_ir_taln_hellion",
+      "nome": "Hellion VII-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 126000.0,
+          "para": 308700.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s09_cs_taln_argos",
+      "nome": "Argos IX-G Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 560000.0,
+          "para": 1372000.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s09_em_taln_seeker",
+      "nome": "Seeker IX-G Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 490000.0,
+          "para": 1200500.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s09_ir_taln_typhoon",
+      "nome": "Typhoon IX-G Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 420000.0,
+          "para": 1029000.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "mine_test",
+      "nome": "Argos IX Torpedo",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemSpaceMineParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 26065.49,
+          "para": 63860.45
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemSpaceMineParams].explosionParams.damage.DamageEnergy",
+          "t": "~",
+          "de": 395620.4,
+          "para": 969270.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "mine_test_placeable",
+      "nome": "Argos IX Torpedo",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemSpaceMineParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 26065.49,
+          "para": 63860.45
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemSpaceMineParams].explosionParams.damage.DamageEnergy",
+          "t": "~",
+          "de": 395620.4,
+          "para": 969270.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s01_cs_fski_spark",
+      "nome": "Spark I Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 800.0,
+          "para": 1960.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s01_em_behr_pioneer",
+      "nome": "Pioneer I Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 750.0,
+          "para": 1837.5
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s01_em_thcn_taskforce",
+      "nome": "TaskForce I Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 700.0,
+          "para": 1715.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s01_ir_behr_marksman",
+      "nome": "Marksman I Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 650.0,
+          "para": 1592.5
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s01_ir_vncl_arrow",
+      "nome": "'Arrow' I Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 600.0,
+          "para": 1470.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s02_cs_fski_tempest",
+      "nome": "Tempest II Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 1700.0,
+          "para": 4165.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s02_cs_fski_tempest_citcon",
+      "nome": "Tempest II Missile",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 3508.92,
+          "para": 8596.854
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamageEnergy",
+          "t": "~",
+          "de": 14035.68,
+          "para": 34387.414
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s02_cs_fski_tempest_turret",
+      "nome": "Tempest II Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 1700.0,
+          "para": 4165.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s02_cs_thcn_strikeforce",
+      "nome": "StrikeForce II Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 1600.0,
+          "para": 3920.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s02_em_taln_dominator",
+      "nome": "Dominator II Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 1500.0,
+          "para": 3675.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s02_ir_fski_ignite",
+      "nome": "Ignite II Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 1440.0,
+          "para": 3528.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s02_ir_novp_rattler",
+      "nome": "Rattler II Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 1370.0,
+          "para": 3356.5
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s02_ir_vncl_bullet",
+      "nome": "'Bullet' II Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 1300.0,
+          "para": 3185.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s03_cs_fski_arrester",
+      "nome": "Arrester III Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 3200.0,
+          "para": 7840.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s03_em_fski_thunderbolt",
+      "nome": "Thunderbolt III Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 2900.0,
+          "para": 7105.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s03_ir_novp_viper",
+      "nome": "Viper III Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 2650.0,
+          "para": 6492.5
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s03_ir_vncl_chaos",
+      "nome": "'Chaos' III Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 2500.0,
+          "para": 6125.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s04_cs_taln_assailant",
+      "nome": "Assailant IV Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 6500.0,
+          "para": 15925.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s04_em_taln_raptor",
+      "nome": "Raptor IV Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 5750.0,
+          "para": 14087.5
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s04_ir_behr_pathfinder",
+      "nome": "Pathfinder IV Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 5300.0,
+          "para": 12985.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s04_ir_vncl_dragon",
+      "nome": "'Dragon' IV Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 5000.0,
+          "para": 12250.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s05_cs_taln_stalker",
+      "nome": "Stalker V Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 18000.0,
+          "para": 44100.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s05_em_taln_reaper",
+      "nome": "Reaper V Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 15500.0,
+          "para": 37975.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s05_em_taln_scimitar",
+      "nome": "Scimitar V Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 14500.0,
+          "para": 35525.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s05_ir_taln_valkyrie",
+      "nome": "Valkyrie V Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 12000.0,
+          "para": 29400.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s07_ir_taln_hellion",
+      "nome": "Hellion VII Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 90000.0,
+          "para": 220500.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s09_cs_taln_argos",
+      "nome": "Argos IX Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 400000.0,
+          "para": 980000.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s09_cs_taln_argos_2",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 380000.0,
+          "para": 931000.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s09_em_taln_seeker",
+      "nome": "Seeker IX Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 350000.0,
+          "para": 857500.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s09_ir_taln_typhoon",
+      "nome": "Typhoon IX Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 300000.0,
+          "para": 735000.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s10_cs_behr_executor",
+      "nome": "EX-T10-CS \"Executor\" Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 805000.0,
+          "para": 1972250.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s10_cs_taln_vanquisher",
+      "nome": "Vanquisher X-CS Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 805000.0,
+          "para": 1972250.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s10_em_behr_executor",
+      "nome": "EX-T10-EM \"Executor\" Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 730000.0,
+          "para": 1788500.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s10_em_taln_vanquisher",
+      "nome": "Vanquisher X-EM Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 720000.0,
+          "para": 1764000.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s10_ir_behr_executor",
+      "nome": "EX-T10-IR \"Executor\" Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 670000.0,
+          "para": 1641500.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s10_ir_behr_torpedo",
+      "nome": "VT-T10 \"Veritas\" Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 650000.0,
+          "para": 1592500.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s10_ir_taln_vanquisher",
+      "nome": "Vanquisher X-IR Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 630000.0,
+          "para": 1543500.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s10_ir_vncl_cleaver",
+      "nome": "Vanduul Cleaver",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 61000.0,
+          "para": 149450.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamageEnergy",
+          "t": "~",
+          "de": 549000.0,
+          "para": 1345050.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s12_cs_behr_executor",
+      "nome": "EX-T12-CS \"Executor\" Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 1230000.0,
+          "para": 3013500.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s12_cs_taln_calamity",
+      "nome": "Calamity XII-CS Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 1150000.0,
+          "para": 2817500.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s12_em_behr_executor",
+      "nome": "EX-T12-EM \"Executor\" Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 1075000.0,
+          "para": 2633750.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s12_em_taln_calamity",
+      "nome": "Calamity XII-EM Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 1050000.0,
+          "para": 2572500.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s12_ir_behr_executor",
+      "nome": "EX-T12-IR \"Executor\" Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 950000.0,
+          "para": 2327500.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s12_ir_taln_calamity",
+      "nome": "Calamity XII-IR Torpedo",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 910000.0,
+          "para": 2229500.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "novp_rocket_venom_s1_strike_tl_ir",
+      "nome": "Nova Pyrotechnica Venom Rocket",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamagePhysical",
+          "t": "~",
+          "de": 100.0,
+          "para": 245.0
+        },
+        {
+          "c": "_RecordValue_.Components[SCItemMissileParams].explosionParams.damage.DamageEnergy",
+          "t": "~",
+          "de": 200.0,
+          "para": 490.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "sc_nvy_gunner_helmet_01_01_01",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.StaticEntityClassData[EntityUIDisplayParams].displayIcon",
+          "t": "~",
+          "de": "ui/textures/ea/loadouticons/heavy_armour_64.tif",
+          "para": ""
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "seat_argo_transport",
+      "nome": "Seat",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.InteractionPoints[SInteractionPointParams].Primitive",
+          "t": "~",
+          "de": null,
+          "para": "{\"_Type_\":\"SInteractionPointSpherePrimitiveParams\"}"
+        },
+        {
+          "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.InteractionPoints[SInteractionPointParams].Primitive",
+          "t": "~",
+          "de": null,
+          "para": "{\"_Type_\":\"SInteractionPointSpherePrimitiveParams\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "gamemode/playerdefaultloadouts",
+      "arquivo": "eaclassicracegamerulesloadoutlayer",
+      "total_mudancas": 7,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        }
+      ]
+    },
+    {
+      "categoria": "gamemode/playerdefaultloadouts",
+      "arquivo": "eadefaultgamerulesloadoutlayer",
+      "total_mudancas": 9,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        }
+      ]
+    },
+    {
+      "categoria": "gamemode/playerdefaultloadouts",
+      "arquivo": "eaffagamerulesloadoutlayer",
+      "total_mudancas": 9,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        }
+      ]
+    },
+    {
+      "categoria": "gamemode/playerdefaultloadouts",
+      "arquivo": "eaflightonlygamerulesloadoutlayer",
+      "total_mudancas": 9,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Undersuit_64.tif"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        }
+      ]
+    },
+    {
+      "categoria": "gamemode/playerdefaultloadouts",
+      "arquivo": "earngamerulesloadoutlayer",
+      "total_mudancas": 9,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        }
+      ]
+    },
+    {
+      "categoria": "gamemode/playerdefaultloadouts",
+      "arquivo": "easingleweaponeliminationgamerulesloadoutlayer",
+      "total_mudancas": 9,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.sharedLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Light_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Light_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Medium_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Medium_64.tif"
+        },
+        {
+          "c": "_RecordValue_.teamLoadouts[SEALoadoutCollection].availableLoadouts[SEALoadoutSet].icon",
+          "t": "~",
+          "de": "UI/Textures/EA/LoadoutIcons/Heavy_Armour_64.tif",
+          "para": "UI/Textures/EA/LoadoutIcons/Armour_Heavy_64.tif"
+        }
+      ]
+    },
+    {
+      "categoria": "missiondata",
+      "arquivo": "missionlocationfunctions",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.locationFunctions[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"MissionLocationFunction.CaveNatural\",\"_Type_\":\"MissionLocationFunction\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "missiondata/pu_locations",
+      "arquivo": "landingzone_nyx_delamar_levski_reccobattagliasroom",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.locationData.locationClass",
+          "t": "~",
+          "de": "{\"_RecordName_\":\"MissionLocationClass.LEOStation\"}",
+          "para": null
+        }
+      ]
+    },
+    {
+      "categoria": "reputation/scopes",
+      "arquivo": "reputationscope_guild",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.standingMap.standings[]",
+          "t": "+",
+          "para": "file://./../../../../../../libs/foundry/records/reputation/standings/guild/reputationstanding_guild_05.json"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/armarkerconfiguration",
+      "arquivo": "mk_config_groundmineable",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.allowScreenSpaceGrouping",
+          "t": "+",
+          "para": true
+        }
+      ]
+    },
+    {
+      "categoria": "ui/armarkerconfiguration",
+      "arquivo": "mk_config_harvestable",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.allowScreenSpaceGrouping",
+          "t": "+",
+          "para": true
+        }
+      ]
+    },
+    {
+      "categoria": "ui/armarkerconfiguration",
+      "arquivo": "mk_config_resource_mineable",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.allowScreenSpaceGrouping",
+          "t": "+",
+          "para": true
+        }
+      ]
+    },
+    {
+      "categoria": "ui/armarkerconfiguration",
+      "arquivo": "mk_config_resource_mineable_gemstones",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.allowScreenSpaceGrouping",
+          "t": "+",
+          "para": true
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "eaingamevehicleselectcanvas",
+      "total_mudancas": 7,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.scene[VehicleSlotIcon].imagePath",
+          "t": "~",
+          "de": "UI/ButtonLibrary/Joypad_X.tif",
+          "para": "UI/Textures/EA/SpawningScreen/Loadout_Arrow.tif"
+        },
+        {
+          "c": "_RecordValue_.scene[LoadoutTabIcon].imagePath",
+          "t": "~",
+          "de": "UI/ButtonLibrary/Joypad_X.tif",
+          "para": "UI/Textures/EA/SpawningScreen/Loadout_Arrow.tif"
+        },
+        {
+          "c": "_RecordValue_.library[LoadoutTabItem].styleTags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.b2431c20-17d0-4c4d-85fa-268be4c0b39d\"}"
+        },
+        {
+          "c": "_RecordValue_.library[LoadoutTabItem].sizing.width.value",
+          "t": "~",
+          "de": 56.0,
+          "para": 44.0
+        },
+        {
+          "c": "_RecordValue_.library[LoadoutTabItem].sizing.height.value",
+          "t": "~",
+          "de": 50.0,
+          "para": 44.0
+        },
+        {
+          "c": "_RecordValue_.library[LoadoutTabItem].margin.left",
+          "t": "~",
+          "de": 0.0,
+          "para": 10.0
+        },
+        {
+          "c": "_RecordValue_.operations[BuildingBlocks_BindingsStringFromBoolean].isTrue",
+          "t": "~",
+          "de": "UI/ButtonLibrary/Joypad_X.tif",
+          "para": "UI/Textures/EA/SpawningScreen/Loadout_Arrow.tif"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "lightcontrol_component",
+      "total_mudancas": 6,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BindingsOperations_AudioEvent\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanVariable\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BindingsOperations_AudioEvent\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BindingsOperations_AudioEvent\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanVariable\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanVariable\"}"
+        }
+      ]
+    }
+  ],
+  "textos": {
+    "en": {
+      "novos": [
+        {
+          "chave": "item_Desc_alb_jumpsuit_01_01_04,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nThe Bannock jumpsuit combines comfort and durability. It features reinforced padding in critical areas, plenty of storage, and an adjustable belt to ensure a snug fit. Its unique design also includes a built-in secondary layer, allowing the wearer to unzip and cool down without fear of damaging their everyday clothes."
+        },
+        {
+          "chave": "item_Desc_alb_jumpsuit_01_01_07,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nThe Bannock jumpsuit combines comfort and durability. It features reinforced padding in critical areas, plenty of storage, and an adjustable belt to ensure a snug fit. Its unique design also includes a built-in secondary layer, allowing the wearer to unzip and cool down without fear of damaging their everyday clothes."
+        },
+        {
+          "chave": "item_Desc_alb_jumpsuit_01_01_10,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nThe Bannock jumpsuit combines comfort and durability. It features reinforced padding in critical areas, plenty of storage, and an adjustable belt to ensure a snug fit. Its unique design also includes a built-in secondary layer, allowing the wearer to unzip and cool down without fear of damaging their everyday clothes."
+        },
+        {
+          "chave": "item_Desc_alb_jumpsuit_01_01_11,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nThe Bannock jumpsuit combines comfort and durability. It features reinforced padding in critical areas, plenty of storage, and an adjustable belt to ensure a snug fit. Its unique design also includes a built-in secondary layer, allowing the wearer to unzip and cool down without fear of damaging their everyday clothes."
+        },
+        {
+          "chave": "item_Desc_alb_mask_02_01_04,P",
+          "texto": "The Katla mask provides full face coverage from the elements or prying eyes. Oversized eyes provide a wide field of vision and a built-in air filter helps you breathe easy. Please note that this mask is not space-rated and should only be worn in naturally breathable environs. "
+        },
+        {
+          "chave": "item_Desc_alb_mask_02_01_13,P",
+          "texto": "The Katla mask provides full face coverage from the elements or prying eyes. Oversized eyes provide a wide field of vision and a built-in air filter helps you breathe easy. Please note that this mask is not space-rated and should only be worn in naturally breathable environs. "
+        },
+        {
+          "chave": "item_Desc_alb_mask_02_01_17,P",
+          "texto": "The Katla mask provides full face coverage from the elements or prying eyes. Oversized eyes provide a wide field of vision and a built-in air filter helps you breathe easy. Please note that this mask is not space-rated and should only be worn in naturally breathable environs. "
+        },
+        {
+          "chave": "item_Desc_alb_mask_02_01_19,P",
+          "texto": "The Katla mask provides full face coverage from the elements or prying eyes. Oversized eyes provide a wide field of vision and a built-in air filter helps you breathe easy. Please note that this mask is not space-rated and should only be worn in naturally breathable environs. "
+        },
+        {
+          "chave": "item_Desc_alb_mask_03_01_04,P",
+          "texto": "Made for hostile environments, the Salluq Mask keeps dirt, dust, and grit out of your eyes while providing you with a wide field of vision. Please note that this mask is not space-rated and should only be worn in naturally breathable environments. "
+        },
+        {
+          "chave": "item_Desc_alb_mask_03_01_16,P",
+          "texto": "Made for hostile environments, the Salluq Mask keeps dirt, dust, and grit out of your eyes while providing you with a wide field of vision. Please note that this mask is not space-rated and should only be worn in naturally breathable environments. "
+        },
+        {
+          "chave": "item_Desc_alb_mask_03_01_18,P",
+          "texto": "Made for hostile environments, the Salluq Mask keeps dirt, dust, and grit out of your eyes while providing you with a wide field of vision. Please note that this mask is not space-rated and should only be worn in naturally breathable environments. "
+        },
+        {
+          "chave": "item_Desc_alb_mask_03_01_19,P",
+          "texto": "Made for hostile environments, the Salluq Mask keeps dirt, dust, and grit out of your eyes while providing you with a wide field of vision. Please note that this mask is not space-rated and should only be worn in naturally breathable environments. "
+        },
+        {
+          "chave": "item_Desc_alb_pants_02_01_04",
+          "texto": "Carrying Capacity: 400 µSCU\\n\\nThe popular Slickdry Waders by Alejo Brothers are a combination of pants and boots made of a synthetic hydrophobic material and ensure the wearer will stay dry even if just stepping out of a river. "
+        },
+        {
+          "chave": "item_Desc_alb_pants_02_01_10",
+          "texto": "Carrying Capacity: 400 µSCU\\n\\nThe popular Slickdry Waders by Alejo Brothers are a combination of pants and boots made of a synthetic hydrophobic material and ensure the wearer will stay dry even if just stepping out of a river. "
+        },
+        {
+          "chave": "item_Desc_alb_pants_02_01_13",
+          "texto": "Carrying Capacity: 400 µSCU\\n\\nThe popular Slickdry Waders by Alejo Brothers are a combination of pants and boots made of a synthetic hydrophobic material and ensure the wearer will stay dry even if just stepping out of a river. "
+        },
+        {
+          "chave": "item_Desc_alb_pants_02_01_17",
+          "texto": "Carrying Capacity: 400 µSCU\\n\\nThe popular Slickdry Waders by Alejo Brothers are a combination of pants and boots made of a synthetic hydrophobic material and ensure the wearer will stay dry even if just stepping out of a river. "
+        },
+        {
+          "chave": "item_Desc_cba_boots_01_01_07",
+          "texto": "Temp. Rating: -35 / 15 °C\\n\\nThese rugged, high ankle boots will keep your feet warm when venturing into wintry conditions. The Cirrus also integrates steel alloy links into the sole for added traction on icy surfaces."
+        },
+        {
+          "chave": "item_Desc_cba_boots_02_01_02,P",
+          "texto": "The Pampero are sleek ankle high boots feature lightweight yet durable soles to make it feel like you're walking on clouds even when trekking across the most unforgiving terrain. "
+        },
+        {
+          "chave": "item_Desc_cba_boots_02_01_03,P",
+          "texto": "The Pampero are sleek ankle high boots feature lightweight yet durable soles to make it feel like you're walking on clouds even when trekking across the most unforgiving terrain. "
+        },
+        {
+          "chave": "item_Desc_cba_boots_02_01_04,P",
+          "texto": "The Pampero are sleek ankle high boots feature lightweight yet durable soles to make it feel like you're walking on clouds even when trekking across the most unforgiving terrain. "
+        },
+        {
+          "chave": "item_Desc_cba_boots_02_01_07",
+          "texto": "The Pampero are sleek ankle high boots feature lightweight yet durable soles to make it feel like you're walking on clouds even when trekking across the most unforgiving terrain. "
+        },
+        {
+          "chave": "item_Desc_cba_boots_02_01_08,P",
+          "texto": "The Pampero are sleek ankle high boots feature lightweight yet durable soles to make it feel like you're walking on clouds even when trekking across the most unforgiving terrain. "
+        },
+        {
+          "chave": "item_Desc_cba_gloves_01_01_07",
+          "texto": "Temp. Rating: -35 / 25 °C\\n\\nThe Arcus gloves are thin enough to wear on everyday excursions, yet capable of keeping your hands warm in frigid conditions. Textured touch fingertips even allow you to easily access your mobi and other touch screens without removing your gloves."
+        },
+        {
+          "chave": "item_Desc_cba_gloves_02_01_02,P",
+          "texto": "Developed for work sites, but refined enough for everyday use, the Fractus gloves layer StretchStrong fabric for a tight yet breathable fit. Reinforced knuckle plating and scaled fingertips provide extra durability and a stylish flourish. "
+        },
+        {
+          "chave": "item_Desc_cba_gloves_02_01_03,P",
+          "texto": "Developed for work sites, but refined enough for everyday use, the Fractus gloves layer StretchStrong fabric for a tight yet breathable fit. Reinforced knuckle plating and scaled fingertips provide extra durability and a stylish flourish. "
+        },
+        {
+          "chave": "item_Desc_cba_gloves_02_01_04,P",
+          "texto": "Developed for work sites, but refined enough for everyday use, the Fractus gloves layer StretchStrong fabric for a tight yet breathable fit. Reinforced knuckle plating and scaled fingertips provide extra durability and a stylish flourish. "
+        },
+        {
+          "chave": "item_Desc_cba_gloves_02_01_07",
+          "texto": "Developed for work sites, but refined enough for everyday use, the Fractus gloves layer StretchStrong fabric for a tight yet breathable fit. Reinforced knuckle plating and scaled fingertips provide extra durability and a stylish flourish. "
+        },
+        {
+          "chave": "item_Desc_cba_gloves_02_01_08,P",
+          "texto": "Developed for work sites, but refined enough for everyday use, the Fractus gloves layer StretchStrong fabric for a tight yet breathable fit. Reinforced knuckle plating and scaled fingertips provide extra durability and a stylish flourish. "
+        },
+        {
+          "chave": "item_Desc_cba_jacket_01_01_07",
+          "texto": "Temp. Rating: -35 / 10 °C\\nCarrying Capacity: 5K µSCU\\n\\nBe bold and brave the cold in frigid conditions up to -35 °C with the Cumulus's special thermal lining. An oversized, insulated hood provides additional protection around the head, while the distinct quilted torso stops snow, ice, and wind from seeping in, ensuring the wearer remains warm and dry."
+        },
+        {
+          "chave": "item_Desc_cba_jacket_02_01_02,P",
+          "texto": "Temp. Rating: -20 / 20 °C\\nCarrying Capacity: 3K µSCU\\n\\nEven though it's rated to withstand arctic conditions, you won't want any snow accumulating on this distinct and dazzling jacket. The Stratus will keep you warm from neck to knees thanks to its high collar and precisely layered pieces."
+        },
+        {
+          "chave": "item_Desc_cba_jacket_02_01_03,P",
+          "texto": "Temp. Rating: -20 / 20 °C\\nCarrying Capacity: 3K µSCU\\n\\nEven though it's rated to withstand arctic conditions, you won't want any snow accumulating on this distinct and dazzling jacket. The Stratus will keep you warm from neck to knees thanks to its high collar and precisely layered pieces."
+        },
+        {
+          "chave": "item_Desc_cba_jacket_02_01_04,P",
+          "texto": "Temp. Rating: -20 / 20 °C\\nCarrying Capacity: 3K µSCU\\n\\nEven though it's rated to withstand arctic conditions, you won't want any snow accumulating on this distinct and dazzling jacket. The Stratus will keep you warm from neck to knees thanks to its high collar and precisely layered pieces."
+        },
+        {
+          "chave": "item_Desc_cba_jacket_02_01_07",
+          "texto": "Temp. Rating: -20 / 20 °C\\nCarrying Capacity: 3K µSCU\\n\\nEven though it's rated to withstand arctic conditions, you won't want any snow accumulating on this distinct and dazzling jacket. The Stratus will keep you warm from neck to knees thanks to its high collar and precisely layered pieces."
+        },
+        {
+          "chave": "item_Desc_cba_jacket_02_01_08,P",
+          "texto": "Temp. Rating: -20 / 20 °C\\nCarrying Capacity: 3K µSCU\\n\\nEven though it's rated to withstand arctic conditions, you won't want any snow accumulating on this distinct and dazzling jacket. The Stratus will keep you warm from neck to knees thanks to its high collar and precisely layered pieces."
+        },
+        {
+          "chave": "item_Desc_cba_mask_01_01_07",
+          "texto": "Temp. Rating: -30 / 15 °C\\n\\nThe Col is an insulated yet lightweight head cover that keeps heat from escaping. The large, chip-resistant faceplate features a cutting-edge GX coating to ensure the purest light quality for viewing the surrounding environs."
+        },
+        {
+          "chave": "item_Desc_cba_mask_02_01_02,P",
+          "texto": "Temp. Rating: -30 / 15 °C\\n\\nProtect your head from the wind and cold with the Gale. Code Blue Apparel paired a wide-view visor with a dynamic synthetic fabric to create an excellent thermal barrier to keep heat from escaping without sacrificing your visibility. "
+        },
+        {
+          "chave": "item_Desc_cba_mask_02_01_03,P",
+          "texto": "Temp. Rating: -30 / 15 °C\\n\\nProtect your head from the wind and cold with the Gale. Code Blue Apparel paired a wide-view visor with a dynamic synthetic fabric to create an excellent thermal barrier to keep heat from escaping without sacrificing your visibility. "
+        },
+        {
+          "chave": "item_Desc_cba_mask_02_01_04,P",
+          "texto": "Temp. Rating: -30 / 15 °C\\n\\nProtect your head from the wind and cold with the Gale. Code Blue Apparel paired a wide-view visor with a dynamic synthetic fabric to create an excellent thermal barrier to keep heat from escaping without sacrificing your visibility. "
+        },
+        {
+          "chave": "item_Desc_cba_mask_02_01_07",
+          "texto": "Temp. Rating: -30 / 15 °C\\n\\nProtect your head from the wind and cold with the Gale. Code Blue Apparel paired a wide-view visor with a dynamic synthetic fabric to create an excellent thermal barrier to keep heat from escaping without sacrificing your visibility. "
+        },
+        {
+          "chave": "item_Desc_cba_mask_02_01_08,P",
+          "texto": "Temp. Rating: -30 / 15 °C\\n\\nProtect your head from the wind and cold with the Gale. Code Blue Apparel paired a wide-view visor with a dynamic synthetic fabric to create an excellent thermal barrier to keep heat from escaping without sacrificing your visibility. "
+        },
+        {
+          "chave": "item_Desc_cba_pants_01_01_07",
+          "texto": "Temp. Rating: -35 / 15 °C\\nCarrying Capacity: 3K µSCU\\n\\nBe bold and brave the cold with Cumulus pants. Designed with a synthetic fabric that insulates the inside and wicks away moisture from the outside, these pants provide protection against temperature drops to -35 °C. "
+        },
+        {
+          "chave": "item_Desc_cba_pants_02_01_02,P",
+          "texto": "Carrying Capacity: 0.5K µSCU\\n\\nCasual comfort that you can wear anywhere. The Stratus pants feature a soft comfort waistband that perfectly embraces your hips, and distinct reinforced paneling to ensure long wear and supreme style.  "
+        },
+        {
+          "chave": "item_Desc_cba_pants_02_01_03,P",
+          "texto": "Carrying Capacity: 0.5K µSCU\\n\\nCasual comfort that you can wear anywhere. The Stratus pants feature a soft comfort waistband that perfectly embraces your hips, and distinct reinforced paneling to ensure long wear and supreme style.  "
+        },
+        {
+          "chave": "item_Desc_cba_pants_02_01_04,P",
+          "texto": "Carrying Capacity: 0.5K µSCU\\n\\nCasual comfort that you can wear anywhere. The Stratus pants feature a soft comfort waistband that perfectly embraces your hips, and distinct reinforced paneling to ensure long wear and supreme style.  "
+        },
+        {
+          "chave": "item_Desc_cba_pants_02_01_07",
+          "texto": "Carrying Capacity: 0.5K µSCU\\n\\nCasual comfort that you can wear anywhere. The Stratus pants feature a soft comfort waistband that perfectly embraces your hips, and distinct reinforced paneling to ensure long wear and supreme style.  "
+        },
+        {
+          "chave": "item_Desc_cba_pants_02_01_08,P",
+          "texto": "Carrying Capacity: 0.5K µSCU\\n\\nCasual comfort that you can wear anywhere. The Stratus pants feature a soft comfort waistband that perfectly embraces your hips, and distinct reinforced paneling to ensure long wear and supreme style.  "
+        },
+        {
+          "chave": "item_Desc_dmc_jacket_06_01_12,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nDMC’s Cardona is a utility jacket designed for performance in cold weather environments. Featuring a high collar for better wind protection and numerous pockets to store any survival essentials."
+        },
+        {
+          "chave": "item_Desc_dmc_jacket_06_01_13,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nDMC’s Cardona is a utility jacket designed for performance in cold weather environments. Featuring a high collar for better wind protection and numerous pockets to store any survival essentials."
+        },
+        {
+          "chave": "item_Desc_dmc_jacket_06_01_14,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nDMC’s Cardona is a utility jacket designed for performance in cold weather environments. Featuring a high collar for better wind protection and numerous pockets to store any survival essentials."
+        },
+        {
+          "chave": "item_Desc_dmc_jacket_06_01_18,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nDMC’s Cardona is a utility jacket designed for performance in cold weather environments. Featuring a high collar for better wind protection and numerous pockets to store any survival essentials."
+        },
+        {
+          "chave": "item_Desc_hdh_jacket_05_01_02,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nThis Tulsi jacket features an outer shell designed to cut down on wind shear and an inner shell made to retain warmth without sacrificing comfort. For ease of use, it also features an gentle-glide zipper with a secure top stop and roomy pockets that guarantee you'll always have what you need on hand."
+        },
+        {
+          "chave": "item_Desc_hdh_jacket_05_01_03,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nThis Tulsi jacket features an outer shell designed to cut down on wind shear and an inner shell made to retain warmth without sacrificing comfort. For ease of use, it also features an gentle-glide zipper with a secure top stop and roomy pockets that guarantee you'll always have what you need on hand."
+        },
+        {
+          "chave": "item_Desc_hdh_jacket_05_01_07,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nThis Tulsi jacket features an outer shell designed to cut down on wind shear and an inner shell made to retain warmth without sacrificing comfort. For ease of use, it also features an gentle-glide zipper with a secure top stop and roomy pockets that guarantee you'll always have what you need on hand."
+        },
+        {
+          "chave": "item_Desc_hdh_jacket_05_01_11,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nThis Tulsi jacket features an outer shell designed to cut down on wind shear and an inner shell made to retain warmth without sacrificing comfort. For ease of use, it also features an gentle-glide zipper with a secure top stop and roomy pockets that guarantee you'll always have what you need on hand."
+        },
+        {
+          "chave": "item_Desc_hdh_jacket_11_01_04,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nThe Sharud is an ideal top for staying cool in hot weather. Advanced production techniques allow Habidash to make a light yet absorbent shawl that looks and feels like handspun natural cotton but at a fraction of the cost. The three arm band pieces provide stylish accents."
+        },
+        {
+          "chave": "item_Desc_hdh_jacket_11_01_13,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nThe Sharud is an ideal top for staying cool in hot weather. Advanced production techniques allow Habidash to make a light yet absorbent shawl that looks and feels like handspun natural cotton but at a fraction of the cost. The three arm band pieces provide stylish accents."
+        },
+        {
+          "chave": "item_Desc_hdh_jacket_11_01_17,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nThe Sharud is an ideal top for staying cool in hot weather. Advanced production techniques allow Habidash to make a light yet absorbent shawl that looks and feels like handspun natural cotton but at a fraction of the cost. The three arm band pieces provide stylish accents."
+        },
+        {
+          "chave": "item_Desc_hdh_pants_01_01_02,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nStay warm and dry on rainy days in the Zelena pants and the Bisbee boots. Both made with water-repellant materials and built-in sweat-wicking technology, they'll be your go-to choice for adventures on even the most hostile worlds."
+        },
+        {
+          "chave": "item_Desc_hdh_pants_01_01_03,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nStay warm and dry on rainy days in the Zelena pants and the Bisbee boots. Both made with water-repellant materials and built-in sweat-wicking technology, they'll be your go-to choice for adventures on even the most hostile worlds."
+        },
+        {
+          "chave": "item_Desc_hdh_pants_01_01_07,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nStay warm and dry on rainy days in the Zelena pants and the Bisbee boots. Both made with water-repellant materials and built-in sweat-wicking technology, they'll be your go-to choice for adventures on even the most hostile worlds."
+        },
+        {
+          "chave": "item_Desc_hdh_pants_01_01_11,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nStay warm and dry on rainy days in the Zelena pants and the Bisbee boots. Both made with water-repellant materials and built-in sweat-wicking technology, they'll be your go-to choice for adventures on even the most hostile worlds."
+        },
+        {
+          "chave": "item_Desc_r6p_boots_04_01_04,P",
+          "texto": "These trail-rated Cerrado Boots from R6 Pro are comfortable, waterproof, and built to last. The tall cuff and lacing at the top provide a seamless combination of exceptional ankle support and the stability. "
+        },
+        {
+          "chave": "item_Desc_r6p_boots_04_01_16,P",
+          "texto": "These trail-rated Cerrado Boots from R6 Pro are comfortable, waterproof, and built to last. The tall cuff and lacing at the top provide a seamless combination of exceptional ankle support and the stability. "
+        },
+        {
+          "chave": "item_Desc_r6p_boots_04_01_18,P",
+          "texto": "These trail-rated Cerrado Boots from R6 Pro are comfortable, waterproof, and built to last. The tall cuff and lacing at the top provide a seamless combination of exceptional ankle support and the stability. "
+        },
+        {
+          "chave": "item_Desc_r6p_boots_04_01_19,P",
+          "texto": "These trail-rated Cerrado Boots from R6 Pro are comfortable, waterproof, and built to last. The tall cuff and lacing at the top provide a seamless combination of exceptional ankle support and the stability. "
+        },
+        {
+          "chave": "item_Desc_r6p_gloves_01_01_04,P",
+          "texto": "Ensure you hands are always dry and at the right temperature with the Baru gloves. An advanced sensor system protected by a metal plate on the back of the hand monitors and regulates conditions within the glove. A patented synthetic leather woven with special microfibers works with the sensors and a strap cuff provides a snug fit."
+        },
+        {
+          "chave": "item_Desc_r6p_gloves_01_01_13,P",
+          "texto": "Ensure you hands are always dry and at the right temperature with the Baru gloves. An advanced sensor system protected by a metal plate on the back of the hand monitors and regulates conditions within the glove. A patented synthetic leather woven with special microfibers works with the sensors and a strap cuff provides a snug fit."
+        },
+        {
+          "chave": "item_Desc_r6p_gloves_01_01_17,P",
+          "texto": "Ensure you hands are always dry and at the right temperature with the Baru gloves. An advanced sensor system protected by a metal plate on the back of the hand monitors and regulates conditions within the glove. A patented synthetic leather woven with special microfibers works with the sensors and a strap cuff provides a snug fit."
+        },
+        {
+          "chave": "item_Desc_r6p_gloves_02_01_04,P",
+          "texto": "Pros at keeping your hands safe without sacrificing dexterity, the slip-resistant Aster Gloves deliver solid protection and lasting warmth during chilly or hostile conditions. The tough synthetic leather breaks in well and will stand up to years of frequent use."
+        },
+        {
+          "chave": "item_Desc_r6p_gloves_02_01_16,P",
+          "texto": "Pros at keeping your hands safe without sacrificing dexterity, the slip-resistant Aster Gloves deliver solid protection and lasting warmth during chilly or hostile conditions. The tough synthetic leather breaks in well and will stand up to years of frequent use."
+        },
+        {
+          "chave": "item_Desc_r6p_gloves_02_01_18,P",
+          "texto": "Pros at keeping your hands safe without sacrificing dexterity, the slip-resistant Aster Gloves deliver solid protection and lasting warmth during chilly or hostile conditions. The tough synthetic leather breaks in well and will stand up to years of frequent use."
+        },
+        {
+          "chave": "item_Desc_r6p_gloves_02_01_19,P",
+          "texto": "Pros at keeping your hands safe without sacrificing dexterity, the slip-resistant Aster Gloves deliver solid protection and lasting warmth during chilly or hostile conditions. The tough synthetic leather breaks in well and will stand up to years of frequent use."
+        },
+        {
+          "chave": "item_Desc_r6p_shoes_04_01_04,P",
+          "texto": "Slip into comfort with the Campo shoes, which have a supportive midsole, cushioned footbed, and a molded, slip-resistant outsole. These ankle high slip-ons deliver an ideal fit thanks to two adjustable straps with metal clasps."
+        },
+        {
+          "chave": "item_Desc_r6p_shoes_04_01_13,P",
+          "texto": "Slip into comfort with the Campo shoes, which have a supportive midsole, cushioned footbed, and a molded, slip-resistant outsole. These ankle high slip-ons deliver an ideal fit thanks to two adjustable straps with metal clasps."
+        },
+        {
+          "chave": "item_Desc_r6p_shoes_04_01_17,P",
+          "texto": "Slip into comfort with the Campo shoes, which have a supportive midsole, cushioned footbed, and a molded, slip-resistant outsole. These ankle high slip-ons deliver an ideal fit thanks to two adjustable straps with metal clasps."
+        },
+        {
+          "chave": "item_Desc_srvl_jacket_01_01_04,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nAssembled from an old fabric, salvaged armor, and derelict ship parts, this serviceable jacket is secured to its wearer via sturdy leather straps. "
+        },
+        {
+          "chave": "item_Desc_srvl_jacket_01_01_16,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nAssembled from an old fabric, salvaged armor, and derelict ship parts, this serviceable jacket is secured to its wearer via sturdy leather straps. "
+        },
+        {
+          "chave": "item_Desc_srvl_jacket_01_01_18,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nAssembled from an old fabric, salvaged armor, and derelict ship parts, this serviceable jacket is secured to its wearer via sturdy leather straps. "
+        },
+        {
+          "chave": "item_Desc_srvl_jacket_01_01_19,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nAssembled from an old fabric, salvaged armor, and derelict ship parts, this serviceable jacket is secured to its wearer via sturdy leather straps. "
+        },
+        {
+          "chave": "item_Desc_srvl_pants_01_01_04,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nThese pants may have seen better days, but they've got a lot of life left in them yet. Years of use have made them more comfortable than the day they were purchased. "
+        },
+        {
+          "chave": "item_Desc_srvl_pants_01_01_16,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nThese pants may have seen better days, but they've got a lot of life left in them yet. Years of use have made them more comfortable than the day they were purchased. "
+        },
+        {
+          "chave": "item_Desc_srvl_pants_01_01_18,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nThese pants may have seen better days, but they've got a lot of life left in them yet. Years of use have made them more comfortable than the day they were purchased. "
+        },
+        {
+          "chave": "item_Desc_srvl_pants_01_01_19,P",
+          "texto": "Carrying Capacity: 1K µSCU\\n\\nThese pants may have seen better days, but they've got a lot of life left in them yet. Years of use have made them more comfortable than the day they were purchased. "
+        },
+        {
+          "chave": "item_Desc_srvl_shirt_01_01_04,P",
+          "texto": "This shirt from an unknown manufacturer has been mended and refashioned to give it a second life. Half of the right sleeve was beyond repair, so the rest of it was turned into an elbow cuff. "
+        },
+        {
+          "chave": "item_Desc_srvl_shirt_01_01_16,P",
+          "texto": "This shirt from an unknown manufacturer has been mended and refashioned to give it a second life. Half of the right sleeve was beyond repair, so the rest of it was turned into an elbow cuff. "
+        },
+        {
+          "chave": "item_Desc_srvl_shirt_01_01_18,P",
+          "texto": "This shirt from an unknown manufacturer has been mended and refashioned to give it a second life. Half of the right sleeve was beyond repair, so the rest of it was turned into an elbow cuff. "
+        },
+        {
+          "chave": "item_Desc_srvl_shirt_01_01_19,P",
+          "texto": "This shirt from an unknown manufacturer has been mended and refashioned to give it a second life. Half of the right sleeve was beyond repair, so the rest of it was turned into an elbow cuff. "
+        },
+        {
+          "chave": "item_Name_Turret_Automated_TALN_AA_Ground_Missiles_Destructible_SecurityNetwork_Super",
+          "texto": "MTX-AA Turret"
+        },
+        {
+          "chave": "ui_interactor_start_brushes",
+          "texto": "Start Brushes"
+        },
+        {
+          "chave": "ui_interactor_stop_brushes",
+          "texto": "Stop Brushes"
+        }
+      ],
+      "removidos": [],
+      "alterados": [
+        {
+          "chave": "Journal_General_Harvestables_Content",
+          "de": "This guide will help you identify what's useful, what's edible, and what's deadly.\\n\\n*STANTON SYSTEM*\\nIt may seem completely corporate, but the Stanton system is rich with resources for the enterprising forager.\\n\\nDEGNOUS ROOT\\nA type of macroalgae that has acclimated to much of the Stanton system, the degnous root is originally from Terra III, where it grows in abundance along shallow coastlines. It was introduced to some planets and moons of Stanton when they were first being terraformed as a part of their artificially constructed ecosystems. Powdered degnous root is a popular additive to multiple medical and health products thanks to its unique blend of amino acids.\\nWhere to Find: Grasslands of Hurston (Stanton I)\\n\\nGOLDEN MEDMON\\nFirst cultivated on Jalan, the maru ebony tree is most notable for the fruit that it produces, the curiously-shaped golden medmon. When they are harvested, golden medmon are extremely firm and astringent, with tough orange skin. They only become palatable if allowed to soften through ethylene ripening, after which they take on a flavor similar to caramel and develop a creamy consistency. At this point, the yellow-orange skin becomes wrinkled and dark, which sometimes leads those unfamiliar with the fruit to mistakenly dismiss it as rotten.\\nWhere to Find: Grasslands of Hurston (Stanton I), Tundras of microTech (Stanton IV)\\n\\nPITAMBU\\nA leafy plant that was first discovered on Reisse, the pitambu bears a fruit of the same name that has a mild, nutty taste. While it is cultivated as a commercial crop, it is often found in the wild thanks to its ability to survive in a wide variety of climates. The fruit is crisp and watery underneath its skin and is filled with tiny seeds that can be consumed alongside the flesh. The blossom of the pitambu can be cooked and eaten as well, or it can be steeped in hot water to create a tea that can help ease digestive distress.\\nWhere to Find: Grasslands of Hurston (Stanton I), Tundras of microTech (Stanton IV)\\n\\nPROTA\\nResilient and prolific, prota is a type of slime mold able to grow in extreme environments. In general, it prefers acid-rich conditions and has been known to thrive in areas affected by industrial pollution. When it is ready to reproduce, the prota creates spore pods which sprout on short stalks from the surface of the mold. These pods have innate adhesive properties, which has led to their use as an ingredient in multiple types of commercial glue.\\nWhere to Find: Grasslands of Hurston (Stanton I)\\n\\nREVENANT POD\\nThe seed pods of the revenant tree are typically collected because the pollen is processed and turned into the drug altruciatoxin which is illegal in many jurisdictions. A variety of the altrucia tree from Terra III, the revenant tree arose from the harsh, windy climate of Hyperion, where it was introduced by geoengineers in an attempt to create shelterbelts against dust. It is important not to consume the seeds or the pollen found in the pods, as they can induce an allergic reaction and can cause unwelcome sensory and muscular effects. Transport of the pods may be restricted in some areas.\\nWhere to Find: Deserts of Hurston (Stanton I)\\n\\nSTONE BUG SHELL\\nThe stone bug isn't actually a bug – it's a crustacean that lives on land and inhabits dry and rocky areas. On average, it is about 45 cm long and can be identified by its multi-jointed legs and tough outer shell. When threatened, it curls into a tight ball, using its durable carapace to keep its soft insides safe from the jaws of predators. Processed stone bug shells are used as an ingredient in certain types of armor composites.\\nWhere to Find: Deserts of Daymar (Stanton 2b)\\n\\n*PYRO SYSTEM*\\nBetween the rampant outlaws and harsh environment, the Pyro system can be difficult to navigate but may yet still be rewarding for the resourceful forager willing to take on a bit of risk.\\n\\nAMIANT POD\\nHarvested from the amiant tree, the fibrous husks of these seed pods are used to make heat resistant textiles. Once removed, the husks must first be soaked in a chemical solution before the fibers can be separated out.\\nWhere to Find: Bloom (Pyro III)\\n\\nDECARI POD\\nThe decari is a type of fungus that produces a large spore pod. It anchors itself to rocks and soil using long, filament-like rhizoids that are capable of regrowing the decari's main body if it is destroyed. The pods can be collected and used for various scientific pursuits or even as a food source. However, the decari pod cannot be consumed directly. It must have its thick outer layer and spiny filaments removed, and the fibrous hymenium cooked for a long time before it can be safely digested by Humans.\\nWhere to Find: Pyro I\\n\\nFLAREWEED STALK\\nFlareweed is a hearty plant that can survive in harsh environments. With a natural ability to filter out harmful elements from its water supply, flareweed stalks are frequently harvested to be used in filtration systems.\\nWhere to Find: Bloom (Pyro III)\\n\\nFOTIA SEEDPOD\\nThe fotia scrub relies on solar flares for its reproduction. Rather than having traditional stamen and pollen, it allows radiation from flares to mutate its genetics before releasing its seedpod. Some enterprising individuals seek out and collect the seedpods because of their natural radiological properties that can be utilized in various ways.\\nWhere to Find: Pyro I\\n\\nPINGALA SEEDS\\nEvery aspect of the pingala follows the golden ratio resulting in a visually arresting plant. This includes its seeds which are highly sought after by plant collectors. Especially since attempts to cultivate the pingala in greenhouse environments has proven extremely difficult.\\nWhere to Find: Monox (Pyro II)\\n\\nWUOTAN SEED\\nThe wuotan is a woody plant indigenous to the Pyro system. Able to thrive in stormy environments, it has evolved to withstand gale-force winds and weather lightning strikes. It produces a seed that becomes bioluminescent when ripe to draw attention and encourage their spread. They are often collected to utilize as a natural light source.\\nWhere to Find: Pyro I\\n\\n\\n*NYX SYSTEM*\\n\\nGATALA FUNGI\\nA mycorrhizal fungi that forms a symbiotic relationship with nearby plants, the Gatala connect to other flora via a network of roots that sends chemical warnings and nutrients between them. What distinguishes these fungi from similar mycorrhiza is their unique clotting function, used as a defense mechanism to prevent their roots from being severed. Ongoing research is investigating how this clotting effect can could find application in Human medicine.\\nWhere to Find: Nyx I\\n\\nLUMBORB POD\\nThese sphere-shaped plants grow in soils rich in natural metals which are absorbed and used to form the Lumborbs' bulbous, durable seed pods. These pods have a weak stem but a resilient head, allowing them to detach easily and travel great distances propagating the areas they settle in. Due to the unique properties of these seed pods, some metallurgists are researching possible applications in creating improved alloys.\\nWhere to Find: Nyx I\\n\\nMINER’S HORN\\nFirst discovered in the sewer lines at the QV Mining Station built into the Delamar asteroid in Nyx, this quick growing fungus has become a useful manufacturing component for the settlers of Levski thanks to the strong mycelium fibers that can be dried and used in a variety of ways.\\nWhere to Find: Levski\\n\\nPOUCHWEED \\nTypically found on the edges of water, Pouchweed is a slimy, knotted, aquatic weed. A highly resilient plant, it's commonly gets tangled on passing water-based fauna allowing it to be easily transported between different environments. As it filters water through its structure, it naturally collects ambient bacteria that it converts into polyphenol-rich nutrients. Scientists are exploring these unique polyphenols' potential metallurgical applications as a way to enhance refining processes.\\nWhere to Find: Nyx I\\n\\n*MULTIPLE SYSTEMS*\\n\\nAMIOSHI PLAGUE\\nNot nearly as ominous as its name, the amioshi plague is an invasive lichen that grows in the cracks of rocks. While the core of the lichen burrows out of sight to try and absorb as much moisture as it can find, the part near the surface sprouts hooded scales that eject spores to spread to other rocks. Its relatively short maturation period is the origin of its name.\\nWhere to Find: Caves on all of Pyro’s Planets and Moons, Caves on Hurston (Stanton I) and its Moons, Caves on Cellin (Stanton 2a), Caves on Daymar (Stanton 2b), Caves on Wala (Stanton 3b), Caves on microTech (Stanton IV), Caves on Euterpe (Stanton 4c)\\n\\nBLUEMOON FUNGUS\\nPreferring to spore in the depths of dark caves, the fruiting mushrooms of the bluemoon fungus are often collected for manufacturing a highly-valued petroleum-free lubricant used across a wide-variety of industries.\\nWhere to Find: Caves on all of Pyro’s Planets and Moons, Caves on Hurston (Stanton I) and its Moons, Caves on Cellin (Stanton 2a), Caves on Daymar (Stanton 2b), Caves on Wala (Stanton 3b), Caves on microTech (Stanton IV), Caves on Euterpe (Stanton 4c), Nyx I\\n\\nHEART OF THE WOODS\\nThis reddish-brown, mushroom-like fungus can be found in cold climates where it grows on trees and decaying logs. Prized by epicureans for its complex taste, heart of the woods has yet to be commercially cultivated and can thus fetch a high price in the right markets. It should be noted that the mushroom is mildly toxic until it is fully cooked, so it should not be eaten raw.\\nWhere to Find: Forests of microTech (Stanton IV), Nyx I\\n\\nRANTA DUNG\\nA dry cube-shaped dung that comes from the ranta, a large isopod-like crustacean. It has recently been discovered that the dung contains a unique bacterial biome that helps the ranta process and digest minerals and some researchers are hopeful its study will lead to industrial or medical innovations.\\nWhere to Find: Caves on all of Pyro’s Planets and Moons, Caves on Hurston (Stanton I) and its Moons, Caves on Cellin (Stanton 2a), Caves on Daymar (Stanton 2b), Caves on Wala (Stanton 3b), Caves on microTech (Stanton IV), Caves on Euterpe (Stanton 4c)\\n\\nSUNSET BERRIES\\nThe sunset berry shrub can be found growing wild in perpetually cold environments. It can be identified by its lovely red berries, which grow year-round in clusters on the plant's woody branches. Although they may look enticing, if consumed, these very bitter, tannic berries can cause vomiting, extreme cramping, and muscle spasms. Multiple pharmaceutical companies are conducting research studies on the potential medical applications of the berry, and have been known to purchase them from individual collectors.\\nWhere to Find: Tundras of microTech (Stanton IV), Nyx I\\n\\n",
+          "para": "This guide will help you identify what's useful, what's edible, and what's deadly.\\n\\n*STANTON SYSTEM*\\nIt may seem completely corporate, but the Stanton system is rich with resources for the enterprising forager.\\n\\nDEGNOUS ROOT\\nA type of macroalgae that has acclimated to much of the Stanton system, the degnous root is originally from Terra III, where it grows in abundance along shallow coastlines. It was introduced to some planets and moons of Stanton when they were first being terraformed as a part of their artificially constructed ecosystems. Powdered degnous root is a popular additive to multiple medical and health products thanks to its unique blend of amino acids.\\nWhere to Find: Grasslands of Hurston (Stanton I)\\n\\nGOLDEN MEDMON\\nFirst cultivated on Jalan, the maru ebony tree is most notable for the fruit that it produces, the curiously-shaped golden medmon. When they are harvested, golden medmon are extremely firm and astringent, with tough orange skin. They only become palatable if allowed to soften through ethylene ripening, after which they take on a flavor similar to caramel and develop a creamy consistency. At this point, the yellow-orange skin becomes wrinkled and dark, which sometimes leads those unfamiliar with the fruit to mistakenly dismiss it as rotten.\\nWhere to Find: Grasslands of Hurston (Stanton I), Tundras of microTech (Stanton IV)\\n\\nPITAMBU\\nA leafy plant that was first discovered on Reisse, the pitambu bears a fruit of the same name that has a mild, nutty taste. While it is cultivated as a commercial crop, it is often found in the wild thanks to its ability to survive in a wide variety of climates. The fruit is crisp and watery underneath its skin and is filled with tiny seeds that can be consumed alongside the flesh. The blossom of the pitambu can be cooked and eaten as well, or it can be steeped in hot water to create a tea that can help ease digestive distress.\\nWhere to Find: Grasslands of Hurston (Stanton I), Tundras of microTech (Stanton IV)\\n\\nPROTA\\nResilient and prolific, prota is a type of slime mold able to grow in extreme environments. In general, it prefers acid-rich conditions and has been known to thrive in areas affected by industrial pollution. When it is ready to reproduce, the prota creates spore pods which sprout on short stalks from the surface of the mold. These pods have innate adhesive properties, which has led to their use as an ingredient in multiple types of commercial glue.\\nWhere to Find: Grasslands of Hurston (Stanton I)\\n\\nREVENANT POD\\nThe seed pods of the revenant tree are typically collected because the pollen is processed and turned into the drug altruciatoxin which is illegal in many jurisdictions. A variety of the altrucia tree from Terra III, the revenant tree arose from the harsh, windy climate of Hyperion, where it was introduced by geoengineers in an attempt to create shelterbelts against dust. It is important not to consume the seeds or the pollen found in the pods, as they can induce an allergic reaction and can cause unwelcome sensory and muscular effects. Transport of the pods may be restricted in some areas.\\nWhere to Find: Deserts of Hurston (Stanton I)\\n\\nSTONE BUG SHELL\\nThe stone bug isn't actually a bug – it's a crustacean that lives on land and inhabits dry and rocky areas. On average, it is about 45 cm long and can be identified by its multi-jointed legs and tough outer shell. When threatened, it curls into a tight ball, using its durable carapace to keep its soft insides safe from the jaws of predators. Processed stone bug shells are used as an ingredient in certain types of armor composites.\\nWhere to Find: Deserts of Daymar (Stanton 2b)\\n\\n*PYRO SYSTEM*\\nBetween the rampant outlaws and harsh environment, the Pyro system can be difficult to navigate but may yet still be rewarding for the resourceful forager willing to take on a bit of risk.\\n\\nAMIANT POD\\nHarvested from the amiant tree, the fibrous husks of these seed pods are used to make heat resistant textiles. Once removed, the husks must first be soaked in a chemical solution before the fibers can be separated out.\\nWhere to Find: Bloom (Pyro III)\\n\\nDECARI POD\\nThe decari is a type of fungus that produces a large spore pod. It anchors itself to rocks and soil using long, filament-like rhizoids that are capable of regrowing the decari's main body if it is destroyed. The pods can be collected and used for various scientific pursuits or even as a food source. However, the decari pod cannot be consumed directly. It must have its thick outer layer and spiny filaments removed, and the fibrous hymenium cooked for a long time before it can be safely digested by Humans.\\nWhere to Find: Pyro I\\n\\nFLAREWEED STALK\\nFlareweed is a hearty plant that can survive in harsh environments. With a natural ability to filter out harmful elements from its water supply, flareweed stalks are frequently harvested to be used in filtration systems.\\nWhere to Find: Bloom (Pyro III)\\n\\nFOTIA SEEDPOD\\nThe fotia scrub relies on solar flares for its reproduction. Rather than having traditional stamen and pollen, it allows radiation from flares to mutate its genetics before releasing its seedpod. Some enterprising individuals seek out and collect the seedpods because of their natural radiological properties that can be utilized in various ways.\\nWhere to Find: Pyro I\\n\\nWUOTAN SEED\\nThe wuotan is a woody plant indigenous to the Pyro system. Able to thrive in stormy environments, it has evolved to withstand gale-force winds and weather lightning strikes. It produces a seed that becomes bioluminescent when ripe to draw attention and encourage their spread. They are often collected to utilize as a natural light source.\\nWhere to Find: Pyro I\\n\\n\\n*NYX SYSTEM*\\n\\nGATALA FUNGI\\nA mycorrhizal fungi that forms a symbiotic relationship with nearby plants, the Gatala connect to other flora via a network of roots that sends chemical warnings and nutrients between them. What distinguishes these fungi from similar mycorrhiza is their unique clotting function, used as a defense mechanism to prevent their roots from being severed. Ongoing research is investigating how this clotting effect can could find application in Human medicine.\\nWhere to Find: Nyx I\\n\\nLUMBORB POD\\nThese sphere-shaped plants grow in soils rich in natural metals which are absorbed and used to form the Lumborbs' bulbous, durable seed pods. These pods have a weak stem but a resilient head, allowing them to detach easily and travel great distances propagating the areas they settle in. Due to the unique properties of these seed pods, some metallurgists are researching possible applications in creating improved alloys.\\nWhere to Find: Nyx I\\n\\nMINER’S HORN\\nFirst discovered in the sewer lines at the QV Mining Station built into the Delamar asteroid in Nyx, this quick growing fungus has become a useful manufacturing component for the settlers of Levski thanks to the strong mycelium fibers that can be dried and used in a variety of ways.\\nWhere to Find: Levski\\n\\nPOUCHWEED \\nTypically found on the edges of water, Pouchweed is a slimy, knotted, aquatic weed. A highly resilient plant, it's commonly gets tangled on passing water-based fauna allowing it to be easily transported between different environments. As it filters water through its structure, it naturally collects ambient bacteria that it converts into polyphenol-rich nutrients. Scientists are exploring these unique polyphenols' potential metallurgical applications as a way to enhance refining processes.\\nWhere to Find: Nyx I\\n\\n*MULTIPLE SYSTEMS*\\n\\nAMIOSHI PLAGUE\\nNot nearly as ominous as its name, the amioshi plague is an invasive lichen that grows in the cracks of rocks. While the core of the lichen burrows out of sight to try and absorb as much moisture as it can find, the part near the surface sprouts hooded scales that eject spores to spread to other rocks. Its relatively short maturation period is the origin of its name.\\nWhere to Find: Caves on all of Pyro’s Planets and Moons, Caves on Hurston (Stanton I) and its Moons, Caves on Cellin (Stanton 2a), Caves on Daymar (Stanton 2b), Caves on Wala (Stanton 3b), Caves on microTech (Stanton IV), Caves on Euterpe (Stanton 4c)\\n\\nBLUEMOON FUNGUS\\nPreferring to spore in the depths of dark caves, the fruiting mushrooms of the bluemoon fungus are often collected for manufacturing a highly-valued petroleum-free lubricant used across a wide-variety of industries.\\nWhere to Find: Caves on all of Pyro’s Planets and Moons, Caves on Hurston (Stanton I) and its Moons, Caves on Cellin (Stanton 2a), Caves on Daymar (Stanton 2b), Caves on Wala (Stanton 3b), Caves on microTech (Stanton IV), Caves on Euterpe (Stanton 4c), Nyx I\\n\\nHEART OF THE WOODS\\nThis reddish-brown, mushroom-like fungus can be found in cold climates where it grows on trees and decaying logs. Prized by epicureans for its complex taste, heart of the woods has yet to be commercially cultivated and can thus fetch a high price in the right markets. It should be noted that the mushroom is mildly toxic until it is fully cooked, so it should not be eaten raw.\\nWhere to Find: Forests of microTech (Stanton IV), Nyx I\\n\\nPINGALA SEEDS\\nEvery aspect of the pingala follows the golden ratio resulting in a visually arresting plant. This includes its seeds which are highly sought after by plant collectors. Especially since attempts to cultivate the pingala in greenhouse environments has proven extremely difficult.\\nWhere to Find: Monox (Pyro II), Nyx I\\n\\nRANTA DUNG\\nA dry cube-shaped dung that comes from the ranta, a large isopod-like crustacean. It has recently been discovered that the dung contains a unique bacterial biome that helps the ranta process and digest minerals and some researchers are hopeful its study will lead to industrial or medical innovations.\\nWhere to Find: Caves on all of Pyro’s Planets and Moons, Caves on Hurston (Stanton I) and its Moons, Caves on Cellin (Stanton 2a), Caves on Daymar (Stanton 2b), Caves on Wala (Stanton 3b), Caves on microTech (Stanton IV), Caves on Euterpe (Stanton 4c)\\n\\nSUNSET BERRIES\\nThe sunset berry shrub can be found growing wild in perpetually cold environments. It can be identified by its lovely red berries, which grow year-round in clusters on the plant's woody branches. Although they may look enticing, if consumed, these very bitter, tannic berries can cause vomiting, extreme cramping, and muscle spasms. Multiple pharmaceutical companies are conducting research studies on the potential medical applications of the berry, and have been known to purchase them from individual collectors.\\nWhere to Find: Tundras of microTech (Stanton IV), Nyx I\\n\\n"
+        },
+        {
+          "chave": "Journal_General_Mining_Compendium_Content,P",
+          "de": "To promote the entrepreneurial spirit of the modern miner, the United Resource Workers have put together a handy guide listing the most common locations to find minerals, ores, and gemstones across the ‘verse.\\n\\nAgricium - ARC-L3, Cellin, CRU-L5, Daymar, MIC-L4, Nyx I, Pyro Asteroid Clusters, Terminus, Vuur, Yela\\n\\nAluminium - Aaron Halo, Aberdeen, ARC-L1, ARC-L2, Arial, CRU-L3, HUR-L1, HUR-L2, HUR-L4, HUR-L5, Ita, Keeger Belt, Magda, MIC-L1, MIC-L2, MIC-L5, Nyx I, Pyro Asteroid Clusters\\n\\nAphorite - All Moons/Planets/Caves\\n\\nAslarite - Aaron Halo, ARC-L5, CRU-L4, Fuego, Ita, Magda, MIC-L4, Nyx I, Pyro Asteroid Clusters, Vuur\\n\\nBeradon - Bloom, Pyro I\\n\\nBeryl - Aaron Halo, ARC-L3, CRU-L5, MIC-L4, Nyx I, Pyro Asteroid Clusters, Wala\\n\\nBexalite - CRU-L1, CRU-L2, Fairo, Fuego, Glaciem Ring, HUR-L3, Keeger Belt, Nyx I, Pyro Asteroid Clusters, Vuur\\n\\nBorase - Adir, Bloom, Fuego, HUR-L1, HUR-L4, HUR-L5, Pyro Asteroid Clusters, Pyro IV\\n\\nCaranite - Aberdeen, Daymar\\n\\nCopper - Aaron Halo, Akiro Cluster, ARC-L3, ARC-L5, Clio, CRU-L1, CRU-L2, CRU-L4, CRU-L5, Euterpe, Lyria, MIC-L3, MIC-L4, Nyx I, Pyro Asteroid Clusters, Pyro I, Pyro IV, Terminus, Wala, Yela Ring\\n\\nCorundum - Aberdeen, ARC-L1, ARC-L2, ARC-L4, Arial, CRU-L3, Hurston, HUR-L1, HUR-L2, HUR-L4, HUR-L5, MIC-L1, MIC-L2, MIC-L5, Pyro Asteroid Clusters\\n\\nDolivine - All Moons/Planets/Caves\\n\\nFeynmaline - Pyro IV\\n\\nGlacosite - Monox\\n\\nGold - ARC-L5, CRU-L4, Fairo, Ignis, MIC-L3, Nyx I, Pyro Asteroid Clusters, Terminus, Vatra\\n\\nHadanite - All Moons/Planets/Caves\\n\\nHephaestanite - Arial, ARC-L1, ARC-L2, ARC-L4, Calliope, CRU-L3, Fuego, HUR-L1, HUR-L2, HUR-L4, HUR-L5, MIC-L1, microTech, MIC-L2, MIC-L5, Monox, Nyx I, Pyro Asteroid Clusters, Vuur\\n\\nIce - Aaron Halo, Akiro Cluster, ARC-L3, ARC-L5, Calliope, Clio, Euterpe, Glaciem Ring, HUR-L3, Keeger Belt, microTech, MIC-L3, MIC-L4, Pyro Asteroid Clusters, Yela Ring\\n\\nIron - Aaron Halo, Adir, Akiro Cluster, ARC-L3, ARC-L5, Bloom, Calliope, CRU-L1, CRU-L2, CRU-L4, CRU-L5, Fairo, Fuego, Glaciem Ring, HUR-L3, Lyria, Magda, microTech, MIC-L3, MIC-L4, Monox, Pyro Asteroid Clusters, Pyro I, Pyro IV, Vatra, Vuur, Wala, Yela Ring\\n\\nJanalite - Daymar, Hurston, Ita, Magda Sand Caves, Wala\\n\\nLaranite - HUR-L1, HUR-L4, HUR-L5, Lyria, Nyx I, Pyro IV, Wala\\n\\nLindinium - Glaciem Ring, Keeger Belt\\n\\nOuratite - Aberdeen, Arial, Hurston, Yela Ring\\n\\nQuantainium - Found in All Stanton Deposits (Rare)\\n\\nQuartz - Bloom, Cellin, Daymar, Nyx I, Pyro Asteroid Clusters, Yela\\n\\nRiccite - Adir, Akiro Cluster, Bloom, Ignis, Pyro Asteroid Clusters, Terminus, Vatra\\n\\nSadaryx - Nyx I, QV Breaker Stations (Nyx)\\n\\nSavrilium - Glaciem Ring, Keeger Belt, Nyx I, QV Breaker Stations (Nyx)\\n\\nSilicon - Aaron Halo, Akiro Cluster, Cellin, Daymar, Fairo, Ignis, Pyro Asteroid Clusters, Vatra, Yela\\n\\nStileron - All Pyro Planets, Akiro Cluster, Pyro Asteroid Clusters\\n\\nTaranite - ARC-L1, ARC-L2, ARC-L4, Cellin, Clio, Euterpe, HUR-L2, Pyro Asteroid Clusters, Yela\\n\\nTin - Arial, Hurston, Ignis, Ita, Monox, Nyx I, Pyro Asteroid Clusters, Pyro I\\n\\nTitanium - Aaron Halo, Aberdeen, CRU-L1, CRU-L2, HUR-L3, Magda, Nyx I, Pyro Asteroid Clusters, Terminus, Yela Ring\\n\\nTorite - Akiro Cluster, CRU-L3, Glaciem Ring, Keeger Belt, MIC-L1, MIC-L2, MIC-L5, Nyx I, Pyro Asteroid Clusters, QV Breaker Stations (Nyx)\\n\\nTungsten - Adir, ARC-L1, ARC-L2, ARC-L4, Fairo, HUR-L2, Pyro Asteroid Clusters",
+          "para": "To promote the entrepreneurial spirit of the modern miner, the United Resource Workers have put together a handy guide listing the most common locations to find minerals, ores, and gemstones across the ‘verse.\\n\\nAgricium - ARC-L3, Cellin, CRU-L5, Daymar, MIC-L4, Nyx I, Pyro Asteroid Clusters, Terminus, Vuur, Yela\\n\\nAluminium - Aaron Halo, Aberdeen, ARC-L1, ARC-L2, Arial, CRU-L3, HUR-L1, HUR-L2, HUR-L4, HUR-L5, Ita, Keeger Belt, Magda, MIC-L1, MIC-L2, MIC-L5, Nyx I, Pyro Asteroid Clusters\\n\\nAphorite - All Moons/Planets/Caves\\n\\nAslarite - Aaron Halo, ARC-L5, CRU-L4, Fuego, Ita, Magda, MIC-L4, Nyx I, Pyro Asteroid Clusters, Vuur\\n\\nBeradon - Bloom, Pyro I\\n\\nBeryl - Aaron Halo, ARC-L3, CRU-L5, MIC-L4, Nyx I, Pyro Asteroid Clusters, Wala\\n\\nBexalite - CRU-L1, CRU-L2, Fairo, Fuego, Glaciem Ring, HUR-L3, Keeger Belt, Nyx I, Pyro Asteroid Clusters, Vuur\\n\\nBorase - Adir, Bloom, Fuego, HUR-L1, HUR-L4, HUR-L5, Pyro Asteroid Clusters, Pyro IV\\n\\nCaranite - Aberdeen, Daymar\\n\\nCopper - Aaron Halo, Akiro Cluster, ARC-L3, ARC-L5, Clio, CRU-L1, CRU-L2, CRU-L4, CRU-L5, Euterpe, Lyria, MIC-L3, MIC-L4, Nyx I, Pyro Asteroid Clusters, Pyro I, Pyro IV, Terminus, Wala, Yela Ring\\n\\nCorundum - Aberdeen, ARC-L1, ARC-L2, ARC-L4, Arial, CRU-L3, Hurston, HUR-L1, HUR-L2, HUR-L4, HUR-L5, MIC-L1, MIC-L2, MIC-L5, Pyro Asteroid Clusters\\n\\nDolivine - All Moons/Planets/Caves\\n\\nFeynmaline - Pyro IV, Nyx I\\n\\nGlacosite - Monox, Nyx I\\n\\nGold - ARC-L5, CRU-L4, Fairo, Ignis, MIC-L3, Nyx I, Pyro Asteroid Clusters, Terminus, Vatra\\n\\nHadanite - All Moons/Planets/Caves\\n\\nHephaestanite - Arial, ARC-L1, ARC-L2, ARC-L4, Calliope, CRU-L3, Fuego, HUR-L1, HUR-L2, HUR-L4, HUR-L5, MIC-L1, microTech, MIC-L2, MIC-L5, Monox, Nyx I, Pyro Asteroid Clusters, Vuur\\n\\nIce - Aaron Halo, Akiro Cluster, ARC-L3, ARC-L5, Calliope, Clio, Euterpe, Glaciem Ring, HUR-L3, Keeger Belt, microTech, MIC-L3, MIC-L4, Pyro Asteroid Clusters, Yela Ring\\n\\nIron - Aaron Halo, Adir, Akiro Cluster, ARC-L3, ARC-L5, Bloom, Calliope, CRU-L1, CRU-L2, CRU-L4, CRU-L5, Fairo, Fuego, Glaciem Ring, HUR-L3, Lyria, Magda, microTech, MIC-L3, MIC-L4, Monox, Pyro Asteroid Clusters, Pyro I, Pyro IV, Vatra, Vuur, Wala, Yela Ring\\n\\nJanalite - Daymar, Hurston, Ita, Magda Sand Caves, Wala\\n\\nLaranite - HUR-L1, HUR-L4, HUR-L5, Lyria, Nyx I, Pyro IV, Wala\\n\\nLindinium - Glaciem Ring, Keeger Belt\\n\\nOuratite - Aberdeen, Arial, Hurston, Yela Ring\\n\\nQuantainium - Found in All Stanton Deposits (Rare)\\n\\nQuartz - Bloom, Cellin, Daymar, Nyx I, Pyro Asteroid Clusters, Yela\\n\\nRiccite - Adir, Akiro Cluster, Bloom, Ignis, Pyro Asteroid Clusters, Terminus, Vatra\\n\\nSadaryx - Nyx I, QV Breaker Stations (Nyx)\\n\\nSavrilium - Glaciem Ring, Keeger Belt, Nyx I, QV Breaker Stations (Nyx)\\n\\nSilicon - Aaron Halo, Akiro Cluster, Cellin, Daymar, Fairo, Ignis, Pyro Asteroid Clusters, Vatra, Yela\\n\\nStileron - All Pyro Planets, Akiro Cluster, Pyro Asteroid Clusters\\n\\nTaranite - ARC-L1, ARC-L2, ARC-L4, Cellin, Clio, Euterpe, HUR-L2, Pyro Asteroid Clusters, Yela\\n\\nTin - Arial, Hurston, Ignis, Ita, Monox, Nyx I, Pyro Asteroid Clusters, Pyro I\\n\\nTitanium - Aaron Halo, Aberdeen, CRU-L1, CRU-L2, HUR-L3, Magda, Nyx I, Pyro Asteroid Clusters, Terminus, Yela Ring\\n\\nTorite - Akiro Cluster, CRU-L3, Glaciem Ring, Keeger Belt, MIC-L1, MIC-L2, MIC-L5, Nyx I, Pyro Asteroid Clusters, QV Breaker Stations (Nyx)\\n\\nTungsten - Adir, ARC-L1, ARC-L2, ARC-L4, Fairo, HUR-L2, Pyro Asteroid Clusters"
+        },
+        {
+          "chave": "Nyx1_Desc",
+          "de": "Nyx I is a coreless planet that orbits closest to the sun in the Nyx system. Once considered impossible to terraform, Nyx I has undergone a drastic transformation thanks to new experimental technology developed by Genesis Terraforming.\\n\\nPotential Ship Mineables:\\nAgricium\\nAluminum\\nAslarite\\nBeryl\\nBexalite\\nCopper\\nGold\\nHephaestanite\\nLaranite\\nQuartz\\nSavrillium\\nTin\\nTitanium\\nTorite\\n\\nPotential Hand Mineables:\\nAphorite\\nDolivine\\nSadaryx\\n\\nPotential Harvestables:\\nGatala Fungus\\nBluemoon Fungus\\nHeart of the Woods\\nPingala Seeds\\nPouchweed\\nRanta Dung\\nStone Bug shell\\nSunset Berry\\n\\n\\n\\n\\n\\n\\n\\n",
+          "para": "Nyx I is a coreless planet that orbits closest to the sun in the Nyx system. Once considered impossible to terraform, Nyx I has undergone a drastic transformation thanks to new experimental technology developed by Genesis Terraforming.\\n\\nPotential Ship Mineables:\\nAgricium\\nAluminum\\nAslarite\\nBeryl\\nBexalite\\nCopper\\nGold\\nHephaestanite\\nLaranite\\nQuartz\\nSavrillium\\nTin\\nTitanium\\nTorite\\n\\nPotential Ground Vehicle Mineables:\\nFeynmaline\\nGlacosite\\n\\nPotential Hand Mineables:\\nAphorite\\nDolivine\\nHadanite\\nJanalite\\nSadaryx\\n\\nPotential Harvestables:\\nAmioshi Plague\\nGatala Fungus\\nBluemoon Fungus\\nHeart of the Woods\\nPingala Seeds\\nPouchweed\\nSunset Berry\\n\\n\\n\\n\\n\\n\\n\\n"
+        },
+        {
+          "chave": "item_Desc_hdh_jacket_11",
+          "de": "Carrying Capacity: 1K µSCU\\n\\nThe Sharud is an ideal top for staying cool in hot weather. Advanced production techniques allow Habidash to make a light yet absorbent shawl that looks and feels like handspun natural cotton but at a fraction of the cost. The three arm band pieces provide stylish accents and come embedded with microchips that tracks body temperature and other vitals. ",
+          "para": "Carrying Capacity: 1K µSCU\\n\\nThe Sharud is an ideal top for staying cool in hot weather. Advanced production techniques allow Habidash to make a light yet absorbent shawl that looks and feels like handspun natural cotton but at a fraction of the cost. The three arm band pieces provide stylish accents."
+        }
+      ]
+    },
+    "pt": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    },
+    "es": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    }
+  }
+}
