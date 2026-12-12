@@ -1,0 +1,15 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Lawful_Light_Sniper_Elite_DoorAccessKeycard_Covalex",
+  "_RecordId_": "fc4b853d-a505-4d61-a896-3792dd2bc416",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 50.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_lawful_light_sniper_elite_dooraccesskeycard_covalex.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 35.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_lawful_light_sniper_elite_dooraccesskeycard_covalex_mediumsec.json"}]}}

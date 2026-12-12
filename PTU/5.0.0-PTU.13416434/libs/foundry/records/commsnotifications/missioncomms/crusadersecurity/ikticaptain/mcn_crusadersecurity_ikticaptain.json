@@ -1,0 +1,21 @@
+{
+  "_RecordName_": "CommsNotification.MCN_CrusaderSecurity_IKTICaptain",
+  "_RecordId_": "fd7962bd-5c11-467f-b9ca-ebeded257805",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.bcd638fd-40df-47a5-9ada-20805046107b",
+          "_RecordId_": "bcd638fd-40df-47a5-9ada-20805046107b"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.11bf1d4e-a588-4e99-9852-19b4ae9905b1",
+          "_RecordId_": "11bf1d4e-a588-4e99-9852-19b4ae9905b1"}]},
+    "communicationName": "file://./../../../../../../../libs/foundry/records/communicationname/missioncommunications/soo/soo_ikticaptain_intro.json",
+    "characterEntityClass": "file://./../../../../../../../libs/foundry/records/actor/actors/crusader/pu_human-crusader-guard-female-heavy_03-ikticaptaintemp.json",
+    "fakeCommsAudioEntityClass": null,
+    "stage": "file://./../../../../../../../libs/foundry/records/commsnotificationstages/cns_test.json"}}

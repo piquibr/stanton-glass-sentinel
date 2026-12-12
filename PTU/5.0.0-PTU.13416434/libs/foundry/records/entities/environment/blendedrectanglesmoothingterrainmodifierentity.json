@@ -1,0 +1,29 @@
+{
+  "_RecordName_": "EntityClassDefinition.BlendedRectangleSmoothingTerrainModifierEntity",
+  "_RecordId_": "37edf963-be88-4b2b-bfaf-25c752dc5267",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "EntityClassDefinition",
+    "Category": "Environment",
+    "Icon": "Default.bmp",
+    "Invisible": false,
+    "BBoxSelection": true,
+    "defaultEditorColor": {
+      "_Type_": "RGB",
+      "r": 1.0,
+      "g": 1.0,
+      "b": 0.0},
+    "entityDensityClass": null,
+    "tags": [],
+    "StaticEntityClassData": [],
+    "Components": [
+      {
+        "_Type_": "SEntityComponentBlendedRectangleSmoothingTerrainModifierParams",
+        "lengthX": 10.0,
+        "lengthY": 10.0,
+        "cornerRadius": 2.0,
+        "falloffWidth": 5.0,
+        "threshold": 1.0,
+        "noiseAmount": 0.2,
+        "noiseFrequency": 15.0,
+        "seed": 3636}]}}

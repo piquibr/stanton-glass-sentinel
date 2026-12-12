@@ -1,0 +1,29 @@
+{
+  "_RecordName_": "BlueprintPoolRecord.BP_MISSIONREWARD_NYX_Missionboard_12",
+  "_RecordId_": "09210765-500d-4ced-aacc-71178cd243d0",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "BlueprintPoolRecord",
+    "blueprintPoolDisplayName": "@BP_MISSIONREWARD_NYX_Missionboard_12",
+    "useFirstElementAsDisplayName": false,
+    "blueprintRewards": [
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/attachments/underbarrel/bp_craft_klwe_ubarrel_lasr_s1_02.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/attachments/underbarrel/bp_craft_klwe_ubarrel_lasr_s1.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/attachments/optics/bp_craft_klwe_optics_rdot_x1_s1.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/attachments/optics/bp_craft_klwe_optics_tsco_2_5x_s2.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/attachments/optics/bp_craft_nvtc_optics_holo_x3_s1.json"}]}}

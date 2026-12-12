@@ -1,0 +1,11 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_NonCombatant_Medic_HighWealth_Generic",
+  "_RecordId_": "6c1ef503-daa8-4d87-99fc-b6ac6996f91e",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_male_midwealth_engineer_genericlawful.json"}]}}

@@ -1,0 +1,13 @@
+{
+  "_RecordName_": "BlueprintPoolRecord.BP_MISSIONREWARD_NYX_Missionboard_02",
+  "_RecordId_": "bdc37187-612f-4224-a7e5-545a2d5053b7",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "BlueprintPoolRecord",
+    "blueprintPoolDisplayName": "@BP_MISSIONREWARD_NYX_Missionboard_02",
+    "useFirstElementAsDisplayName": false,
+    "blueprintRewards": [
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/ammo/ballistic/bp_craft_gmni_pistol_ballistic_01_mag.json"}]}}

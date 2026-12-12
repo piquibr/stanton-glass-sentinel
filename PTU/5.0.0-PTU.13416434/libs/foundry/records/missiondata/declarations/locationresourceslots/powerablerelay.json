@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "LocationResourceSlot.PowerableRelay",
+  "_RecordId_": "163d6230-ddd9-4f84-bc6b-3f6bbbba1506",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationResourceSlot",
+    "autoConsumeIfPlayerAtLocation": true,
+    "numberOfResourceSlotsPerEntity": 1}}

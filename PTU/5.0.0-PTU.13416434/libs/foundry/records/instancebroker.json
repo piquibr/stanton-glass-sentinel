@@ -1,0 +1,29 @@
+{
+  "_RecordName_": "EntityClassDefinition.InstanceBroker",
+  "_RecordId_": "a9821c00-5def-442d-8918-a6bd0e0b0b1a",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "EntityClassDefinition",
+    "Category": "Default",
+    "Icon": "Default.bmp",
+    "Invisible": false,
+    "BBoxSelection": false,
+    "defaultEditorColor": {
+      "_Type_": "RGB",
+      "r": 1.0,
+      "g": 1.0,
+      "b": 0.0},
+    "entityDensityClass": null,
+    "tags": [],
+    "StaticEntityClassData": [],
+    "Components": [
+      {
+        "_Type_": "InstanceBrokerParams",
+        "lostEligibilityTitleLocString": "@mobiGlas_ui_notification_Instance_Eligibility_Lost_Title",
+        "lostEligibilityBodyLocString": "@mobiGlas_ui_notification_Instance_Eligibility_Lost_Body",
+        "enteredWithoutEligibilityTitleLocString": "@mobiGlas_ui_notification_Instance_Entered_Ineligible_Title",
+        "enteredWithoutEligibilityBodyLocString": "@mobiGlas_ui_notification_Instance_Entered_Ineligible_Body",
+        "travellingToInstanceWithoutEligibilityTitleLocString": "@mobiGlas_ui_notification_Instance_Travelling_To_Ineligible_Title",
+        "travellingToInstanceWithoutEligibilityBodyLocString": "@mobiGlas_ui_notification_Instance_Travelling_To_Ineligible_Body",
+        "failedToEnsureInstanceTitleLocString": "@mobiGlas_ui_notification_Instance_Ensure_Failed_Title",
+        "failedToEnsureInstanceBodyLocString": "@mobiGlas_ui_notification_Instance_Ensure_Failed_Body"}]}}

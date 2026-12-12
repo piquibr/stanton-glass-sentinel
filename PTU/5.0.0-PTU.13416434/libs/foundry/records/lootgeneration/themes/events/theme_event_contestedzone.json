@@ -1,0 +1,47 @@
+{
+  "_RecordName_": "LootThemeRecord.Theme_Event_ContestedZone",
+  "_RecordId_": "56c608b9-c942-4aef-952c-72ccac1d0db4",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "LootThemeRecord",
+    "theme": {
+      "_Type_": "LootTheme_Manual",
+      "tags": {
+        "_Type_": "TagList",
+        "tags": [
+          {
+            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.8b494c6f-d29d-41ee-8c84-e85b62f55669",
+            "_RecordId_": "8b494c6f-d29d-41ee-8c84-e85b62f55669"}]},
+      "poolFilters": {
+        "_Type_": "PoolFilter_Sequence",
+        "filters": [
+          {
+            "_Type_": "PoolFilterInstance",
+            "name": "Remove all events",
+            "mode": "Cumulative",
+            "filter": {
+              "_Type_": "PoolFilter_Tags",
+              "tagFilter": {
+                "_Type_": "TagsDNFTerm",
+                "positiveTags": [],
+                "negativeTags": [
+                  {
+                    "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                    "_RecordName_": "Tag.85e008e3-cc4e-4d13-98f6-b33c234dd82c",
+                    "_RecordId_": "85e008e3-cc4e-4d13-98f6-b33c234dd82c"}]}}},
+          {
+            "_Type_": "PoolFilterInstance",
+            "name": "Add back in specific event",
+            "mode": "Additive",
+            "filter": {
+              "_Type_": "PoolFilter_Tags",
+              "tagFilter": {
+                "_Type_": "TagsDNFTerm",
+                "positiveTags": [
+                  {
+                    "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                    "_RecordName_": "Tag.e2489168-748e-4b8d-bcd2-b93292b4ad3f",
+                    "_RecordId_": "e2489168-748e-4b8d-bcd2-b93292b4ad3f"}],
+                "negativeTags": []}}}]},
+      "secondaryChoices": []}}}

@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LoadoutKit.RSI_Hermes_Disco_Blue_Black_Red",
+  "_RecordId_": "e56bf92c-e569-4786-a07f-bbd19bf90656",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LoadoutKit",
+    "name": "@item_NameHermes_Paint_Blue_Black_Red",
+    "description": "@item_DescHermes_Paint_Blue_Black_Red",
+    "loadout": {
+      "_Type_": "SItemPortLoadoutManualParams",
+      "WearRange": null,
+      "DirtRange": null,
+      "SkipInventoryItemsOnMissionEntities": false,
+      "InventoryItems": [],
+      "entries": [
+        {
+          "_Type_": "SItemPortLoadoutEntryParams",
+          "itemPortName": "hardpoint_paint",
+          "entityClassName": "",
+          "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/paints/paint_hermes_blue_black_red.json",
+          "inventoryContainer": null,
+          "loadout": null}]}}}

@@ -1,0 +1,10 @@
+{
+  "_RecordName_": "AutoSpawns.AutoSpawns_Combatant_Clothing_Pistol_Single_Starchitect",
+  "_RecordId_": "3bb87a40-01d3-41a1-8bd4-92ef38a4f2da",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawns",
+    "autoSpawnData": [
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_clothing_pistol.json"}]}}

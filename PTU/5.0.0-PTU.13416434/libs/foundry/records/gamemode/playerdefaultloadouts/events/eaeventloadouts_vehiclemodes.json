@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "SEAGlobalEventLoadouts.EAEventLoadouts_VehicleModes",
+  "_RecordId_": "5919078f-6ece-4166-aad8-0a83c4024680",
+  "_RecordTag_": "CGP5",
+  "_RecordValue_": {
+    "_Type_": "SEAGlobalEventLoadouts",
+    "loadouts": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "file://./../../../../../../libs/foundry/records/gamemode/playerdefaultloadouts/events/holidayspirit.json",
+      null,
+      null,
+      null]}}

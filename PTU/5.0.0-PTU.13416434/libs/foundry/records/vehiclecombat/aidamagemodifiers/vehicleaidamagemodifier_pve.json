@@ -1,0 +1,13 @@
+{
+  "_RecordName_": "SVehicleAiDamageModifiers.VehicleAiDamageModifier_PVE",
+  "_RecordId_": "8402ec28-2826-4aa0-be80-31dfc0153e5b",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "SVehicleAiDamageModifiers",
+    "modifiers": [
+      1.0,
+      1.4,
+      1.0,
+      1.0,
+      1.0,
+      1.0]}}

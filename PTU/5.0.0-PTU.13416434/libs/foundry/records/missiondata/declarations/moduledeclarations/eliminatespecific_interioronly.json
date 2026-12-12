@@ -1,0 +1,43 @@
+{
+  "_RecordName_": "ModuleDeclaration.EliminateSpecific_InteriorOnly",
+  "_RecordId_": "fe361b78-992b-4d23-a18a-346bfb0a57bf",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "ModuleDeclaration",
+    "module": "Libs/Subsumption/Missions/PU/Missions/InfiltrateAndDefend/PU_EliminateSpecific.xml",
+    "moduleType": {
+      "_Type_": "ModuleDeclarationType_Mission",
+      "requiredLocationModules": [],
+      "requiredResourceSlot": "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/fpscombat.json",
+      "pausesLocationNPCAutospawns": false},
+    "locationEntities": [
+      {
+        "_Pointer_": "ptr:1",
+        "_Type_": "ModuleLocationEntities_Static",
+        "debugName": "SpawnClosetManager",
+        "requiredForInit": true,
+        "optional": false,
+        "acquiringStrategy": {
+          "_Type_": "ModuleLocationEntitiesAcquiringStrategy_ExactCount",
+          "count": 1},
+        "entityDeclarations": [
+          "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationentitytypes/spawnclosetmanager.json"]},
+      {
+        "_Type_": "ModuleLocationEntities_Static",
+        "debugName": "SpawnCloset",
+        "requiredForInit": false,
+        "optional": false,
+        "acquiringStrategy": {
+          "_Type_": "ModuleLocationEntitiesAcquiringStrategy_ExactCount",
+          "count": 1},
+        "entityDeclarations": [
+          "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationentitytypes/spawncloset_interior.json"]}],
+    "properties": [],
+    "spawnedEntities": [],
+    "declaredObjectives": [],
+    "declaredVariables": [
+      {
+        "_Type_": "VariableDeclaration_LocationEntities",
+        "subsumptionVariableName": "O_SpawnClosetManager",
+        "locationEntities": [
+          "_PointsTo_:ptr:1"]}]}}

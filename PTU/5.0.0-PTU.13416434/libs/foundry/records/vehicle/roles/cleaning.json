@@ -1,0 +1,7 @@
+{
+  "_RecordName_": "VehicleRole.Cleaning",
+  "_RecordId_": "cb8a1b80-0486-4b29-9d60-b3fe54daf9fd",
+  "_RecordTag_": "Ship",
+  "_RecordValue_": {
+    "_Type_": "VehicleRole",
+    "displayName": "@vehicle_class_cleaning"}}

@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Amenity_NoticeBoard",
+  "_RecordId_": "c34d0e40-1c2c-43ce-a251-3d7ce2133367",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.6ec740ac-12fc-486f-b161-b7e5ef6b96d2",
+          "_RecordId_": "6ec740ac-12fc-486f-b161-b7e5ef6b96d2"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": null}}

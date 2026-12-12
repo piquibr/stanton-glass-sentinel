@@ -1,0 +1,71 @@
+{
+  "_RecordName_": "MissionLocationFunctions.MissionLocationFunctions",
+  "_RecordId_": "69b41e5a-59a6-4cff-aadb-f56bb0070c06",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "MissionLocationFunctions",
+    "locationFunctions": [
+      {
+        "_RecordId_": "c41f3654-1667-4385-a6f0-bd805b7c62f8",
+        "_RecordName_": "MissionLocationFunction.Compound",
+        "_Type_": "MissionLocationFunction"},
+      {
+        "_RecordId_": "69455d93-08ea-44ae-92e5-ba3e0c087008",
+        "_RecordName_": "MissionLocationFunction.Habitation",
+        "_Type_": "MissionLocationFunction"},
+      {
+        "_RecordId_": "571475f3-a296-4670-bb41-e90433bae503",
+        "_RecordName_": "MissionLocationFunction.Agriculture",
+        "_Type_": "MissionLocationFunction"},
+      {
+        "_RecordId_": "1420c43f-3237-42c3-a1e1-49c10be0afc2",
+        "_RecordName_": "MissionLocationFunction.Extraction",
+        "_Type_": "MissionLocationFunction"},
+      {
+        "_RecordId_": "6e1d9f93-beb8-4968-b9ad-b05dd20991a9",
+        "_RecordName_": "MissionLocationFunction.Logistics",
+        "_Type_": "MissionLocationFunction"},
+      {
+        "_RecordId_": "59d8b2c6-2434-49dd-bf0c-e6c44de5cc0a",
+        "_RecordName_": "MissionLocationFunction.Security",
+        "_Type_": "MissionLocationFunction"},
+      {
+        "_RecordId_": "58445275-7b7d-4566-add9-5414430ef382",
+        "_RecordName_": "MissionLocationFunction.Surveyance",
+        "_Type_": "MissionLocationFunction"},
+      {
+        "_RecordId_": "21f099bc-f48a-48d9-b7dd-607af91ff86b",
+        "_RecordName_": "MissionLocationFunction.Science",
+        "_Type_": "MissionLocationFunction"},
+      {
+        "_RecordId_": "1c2283a6-30b7-43b0-9979-06a9e5e7940c",
+        "_RecordName_": "MissionLocationFunction.Comms",
+        "_Type_": "MissionLocationFunction"},
+      {
+        "_RecordId_": "b4047e3e-19b8-499c-a6de-f9ad19efe074",
+        "_RecordName_": "MissionLocationFunction.Depot",
+        "_Type_": "MissionLocationFunction"},
+      {
+        "_RecordId_": "e0b3bcf3-a7a1-409b-817f-a37cdd86bd77",
+        "_RecordName_": "MissionLocationFunction.Exploration",
+        "_Type_": "MissionLocationFunction"},
+      {
+        "_RecordId_": "3c42efc6-6a8d-42c4-a8aa-12ffe947872c",
+        "_RecordName_": "MissionLocationFunction.Encounter",
+        "_Type_": "MissionLocationFunction"},
+      {
+        "_RecordId_": "6ca9ec05-63e8-4811-8509-3192b4acd95e",
+        "_RecordName_": "MissionLocationFunction.Meteor",
+        "_Type_": "MissionLocationFunction"},
+      {
+        "_RecordId_": "ebccf617-ff9c-4532-bc14-f2d4d9c66b72",
+        "_RecordName_": "MissionLocationFunction.Probe",
+        "_Type_": "MissionLocationFunction"},
+      {
+        "_RecordId_": "e714ef32-7ea7-4a24-8dcc-4f3838f12ba5",
+        "_RecordName_": "MissionLocationFunction.GameLogic",
+        "_Type_": "MissionLocationFunction"},
+      {
+        "_RecordId_": "d7be09bf-691d-4533-8307-b5d5e85c8137",
+        "_RecordName_": "MissionLocationFunction.CaveNatural",
+        "_Type_": "MissionLocationFunction"}]}}

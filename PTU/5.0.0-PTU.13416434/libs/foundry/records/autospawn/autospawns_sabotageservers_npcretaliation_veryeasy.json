@@ -1,0 +1,19 @@
+{
+  "_RecordName_": "AutoSpawns.AutoSpawns_SabotageServers_NPCRetaliation_VeryEasy",
+  "_RecordId_": "65939d4c-ceb8-404e-af4d-5b674603550a",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawns",
+    "autoSpawnData": [
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_clothing_pistol_target.json"},
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_clothing_pistol_target.json"},
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_light_smg_target.json"},
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_medium_shotgun_target.json"}]}}

@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Powerables",
+  "_RecordId_": "12b62605-d36d-4220-978b-4e50ab933c85",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.872b6ba4-ce91-461a-a66d-c739f7f5dd3d",
+          "_RecordId_": "872b6ba4-ce91-461a-a66d-c739f7f5dd3d"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": null}}
