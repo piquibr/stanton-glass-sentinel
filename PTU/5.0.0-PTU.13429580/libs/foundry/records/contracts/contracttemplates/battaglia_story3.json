@@ -1,0 +1,1257 @@
+{
+  "_RecordName_": "ContractTemplate.Battaglia_Story3",
+  "_RecordId_": "33b89d7f-ea47-4672-83bf-11bdb862ab18",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "ContractTemplate",
+    "notForRelease": false,
+    "workInProgress": false,
+    "owner": "file://./../../../../../libs/foundry/records/devowners/devteams/mdt.json",
+    "contractClass": {
+      "_Type_": "ContractClass_Contract",
+      "additionalParams": {
+        "_Type_": "ActiveContractSettings",
+        "hasCompleteButton": false,
+        "handlesAbandonRequest": false,
+        "canBeShared": true,
+        "displayAlliedMarkers": true,
+        "onlyOwnerCanComplete": false},
+      "autoFinishSettings": {
+        "_Type_": "ContractAutoFinishSettings",
+        "contractDeadline": {
+          "_Type_": "MissionDeadline",
+          "missionCompletionTime": 0.0,
+          "missionAutoEnd": false,
+          "missionResultAfterTimerEnd": "Failed",
+          "remainingTimeToShowTimer": 0.0,
+          "missionEndReason": "@LOC_EMPTY"},
+        "failIfSentToPrison": true,
+        "failIfBecameCriminal": true,
+        "failIfLeavePrison": false}},
+    "contractDisplayInfo": {
+      "_Type_": "ContractDisplayInfo",
+      "displayString": [
+        "@LOC_UNINITIALIZED",
+        "@LOC_UNINITIALIZED",
+        "@LOC_UNINITIALIZED",
+        "@LOC_UNINITIALIZED",
+        "@LOC_UNINITIALIZED"],
+      "type": "file://./../../../../../libs/foundry/records/missiontype/pu/local.json",
+      "illegal": false,
+      "showLifeTimeInMobiGlas": false,
+      "preShowObjectives": false},
+    "modifiers": [],
+    "contractProperties": [
+      {
+        "_Pointer_": "ptr:1",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "BattagliaLocation_BP",
+        "extendedTextToken": "BattagliaLocation",
+        "value": {
+          "_Type_": "MissionPropertyValue_Location",
+          "matchConditions": [
+            {
+              "_Type_": "DataSetMatchCondition_TagSearch",
+              "tagSearch": [],
+              "tagType": "General"}],
+          "resourceTags": []}},
+      {
+        "_Pointer_": "ptr:6",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "",
+        "extendedTextToken": "Contractor",
+        "value": {
+          "_Type_": "MissionPropertyValue_Organization",
+          "matchConditions": [
+            {
+              "_Type_": "DataSetMatchCondition_SpecificOrganizationsDef",
+              "organizations": []}],
+          "debugForceChosenOrganization": null}},
+      {
+        "_Pointer_": "ptr:7",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "DataDrive_BP",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_MissionItem",
+          "minItemsToFind": 1,
+          "maxItemsToFind": 1,
+          "matchConditions": [
+            {
+              "_Type_": "DataSetMatchCondition_SpecificItemsDef",
+              "items": []}],
+          "debugForceChosenItem": null}},
+      {
+        "_Pointer_": "ptr:5",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CreateUplinkLocation_BP",
+        "extendedTextToken": "CreateUplinkLocation",
+        "value": {
+          "_Type_": "MissionPropertyValue_Location",
+          "matchConditions": [
+            {
+              "_Type_": "DataSetMatchCondition_TagSearch",
+              "tagSearch": [],
+              "tagType": "General"}],
+          "resourceTags": []}},
+      {
+        "_Pointer_": "ptr:14",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "MarkEntrance_BP",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Boolean",
+          "value": false}},
+      {
+        "_Pointer_": "ptr:32",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "AmbuscadeLocation_BP",
+        "extendedTextToken": "AmbuscadeLocation",
+        "value": {
+          "_Type_": "MissionPropertyValue_Location",
+          "matchConditions": [
+            null],
+          "resourceTags": []}},
+      {
+        "_Pointer_": "ptr:33",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "AmbuscadeKickoffRange_BP",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Float",
+          "options": [
+            {
+              "_Type_": "MissionPropertyValueOption_Float",
+              "textId": "@LOC_UNINITIALIZED",
+              "weighting": 1.0,
+              "DEBUG_forceChooseThisOption": false,
+              "dependentProperties": [],
+              "value": 0.0,
+              "variation": 0.0}]}},
+      {
+        "_Pointer_": "ptr:34",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "AmbuscadeShips_BP",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_ShipSpawnDescriptions",
+          "spawnDescriptions": [
+            {
+              "_Type_": "SpawnDescription_ShipGroup",
+              "Name": "",
+              "embeddedName": null,
+              "ships": []}],
+          "allowedForMissionRestrictedDeliveries": false}},
+      {
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_MissionHook",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ArriveBorehole",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:2",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_MissionAccept",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:8",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ArriveAtBase",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:9",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_UplinkInstalled",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:16",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationLine01",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:17",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationLine02",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:18",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationLine03",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:19",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationLine04",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:20",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationLine05",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:21",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationLine06",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:22",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationLine07",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:23",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationLine08",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:24",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationLine09",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:25",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationLine10",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:26",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationLine11",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:27",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationLine12",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:28",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationLine13",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:29",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationLine14",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:30",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationLine15",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:31",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ConversationEnd",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:35",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ArriveAmbuscade1",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:36",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ArriveAmbuscade2",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:37",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_ArriveAmbuscade3",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:38",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_Death",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:39",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_AmbuscadeOver",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:46",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "CN_MissionComplete",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}},
+      {
+        "_Pointer_": "ptr:40",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "AltObjectives_BP",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Boolean",
+          "value": false}},
+      {
+        "_Pointer_": "ptr:41",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "",
+        "extendedTextToken": "AmbuscadeLong",
+        "value": {
+          "_Type_": "MissionPropertyValue_StringHash",
+          "options": [
+            {
+              "_Type_": "MissionPropertyValueOption_StringHash",
+              "textId": "@LOC_UNINITIALIZED",
+              "weighting": 1.0,
+              "DEBUG_forceChooseThisOption": false,
+              "dependentProperties": [],
+              "value": ""}]}},
+      {
+        "_Pointer_": "ptr:42",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "",
+        "extendedTextToken": "AmbuscadeShort",
+        "value": {
+          "_Type_": "MissionPropertyValue_StringHash",
+          "options": [
+            {
+              "_Type_": "MissionPropertyValueOption_StringHash",
+              "textId": "@LOC_UNINITIALIZED",
+              "weighting": 1.0,
+              "DEBUG_forceChooseThisOption": false,
+              "dependentProperties": [],
+              "value": ""}]}},
+      {
+        "_Pointer_": "ptr:43",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "",
+        "extendedTextToken": "AmbuscadeHUD",
+        "value": {
+          "_Type_": "MissionPropertyValue_StringHash",
+          "options": [
+            {
+              "_Type_": "MissionPropertyValueOption_StringHash",
+              "textId": "@LOC_UNINITIALIZED",
+              "weighting": 1.0,
+              "DEBUG_forceChooseThisOption": false,
+              "dependentProperties": [],
+              "value": ""}]}},
+      {
+        "_Pointer_": "ptr:44",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "",
+        "extendedTextToken": "AmbuscadeMarker",
+        "value": {
+          "_Type_": "MissionPropertyValue_StringHash",
+          "options": [
+            {
+              "_Type_": "MissionPropertyValueOption_StringHash",
+              "textId": "@LOC_UNINITIALIZED",
+              "weighting": 1.0,
+              "DEBUG_forceChooseThisOption": false,
+              "dependentProperties": [],
+              "value": ""}]}},
+      {
+        "_Pointer_": "ptr:54",
+        "_Type_": "MissionProperty",
+        "missionVariableName": "MissionFail_CN",
+        "extendedTextToken": "",
+        "value": {
+          "_Type_": "MissionPropertyValue_Tags",
+          "tags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "negativeTags": {
+            "_Type_": "TagList",
+            "tags": []},
+          "options": []}}],
+    "objectiveTokens": [
+      {
+        "_Pointer_": "ptr:48",
+        "_Type_": "ObjectiveToken",
+        "id": "6f40e0c2-6c54-4ca9-b568-d5f682eec121",
+        "debugName": "Meet And Talk Briefing",
+        "startsActive": true,
+        "properties": [
+          {
+            "_Pointer_": "ptr:3",
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "MissionLocation_BP",
+            "extendedTextToken": "Location",
+            "property": "_PointsTo_:ptr:1"},
+          {
+            "_Pointer_": "ptr:4",
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_MissionAccept",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:2"}],
+        "objectiveHandler": {
+          "_Type_": "ObjectiveHandler_TransitToInstance",
+          "location": "_PointsTo_:ptr:3",
+          "ocTagsToSearchInstanceEnter": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.aa0b21fa-4c7c-422e-9002-9b695f7d05e0",
+              "_RecordId_": "aa0b21fa-4c7c-422e-9002-9b695f7d05e0"}],
+          "completePhaseOnPlayerEnterInstance": false,
+          "instanceTagIdentifier": {
+            "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.7b5b9b45-ef01-446e-be08-668d98cc44b1",
+            "_RecordId_": "7b5b9b45-ef01-446e-be08-668d98cc44b1"},
+          "instanceEnterTravelRadiusKM": 0.003,
+          "transitToInstanceObjectiveMarker": "@mg_battaglia_location_sign",
+          "instanceHUDObjectiveText": "@Battaglia_MeetAndTalk_TTI",
+          "travelObjectiveInfo": {
+            "_Type_": "ObjectiveDisplayInfo",
+            "shortDescription": "@Battaglia_MeetAndTalk_Short",
+            "longDescription": "@Battaglia_MeetAndTalk_Long",
+            "objectiveMarkerLabel": "@Delamar_Levski",
+            "category": "Primary",
+            "hideOnHUD": false}},
+        "rewardContribution": null,
+        "displayInfo": {
+          "_Type_": "ObjectiveDisplayInfo",
+          "shortDescription": "@LOC_UNINITIALIZED",
+          "longDescription": "@LOC_UNINITIALIZED",
+          "objectiveMarkerLabel": "@LOC_UNINITIALIZED",
+          "category": "Primary",
+          "hideOnHUD": false},
+        "overrideMissionDetailsDisplayInfo": {
+          "_Type_": "OverrideMissionDetailsDisplayInfo",
+          "titleOverride": "@LOC_UNINITIALIZED",
+          "descriptionOverride": "@LOC_UNINITIALIZED"},
+        "commsNotifications": [
+          {
+            "_Type_": "CommsNotificationSelector",
+            "trigger": "Active",
+            "communicationTags": "_PointsTo_:ptr:4",
+            "commsTiming": "Simultaneous",
+            "delay": 0.0}],
+        "missionPhaseIdentifierTag": {
+          "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.5c8a74bd-92b7-44bd-a251-2374debff095",
+          "_RecordId_": "5c8a74bd-92b7-44bd-a251-2374debff095"},
+        "childMissionPhases": []},
+      {
+        "_Pointer_": "ptr:49",
+        "_Type_": "ObjectiveToken",
+        "id": "bbef3deb-08a0-4e7f-a86b-55e7a3768d85",
+        "debugName": "Create Uplink",
+        "startsActive": false,
+        "properties": [
+          {
+            "_Pointer_": "ptr:11",
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "PickupLocation_BP",
+            "extendedTextToken": "Location",
+            "property": "_PointsTo_:ptr:1"},
+          {
+            "_Pointer_": "ptr:12",
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "DropoffLocation_BP",
+            "extendedTextToken": "Destination",
+            "property": "_PointsTo_:ptr:5"},
+          {
+            "_Pointer_": "ptr:10",
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "",
+            "extendedTextToken": "Contractor",
+            "property": "_PointsTo_:ptr:6"},
+          {
+            "_Pointer_": "ptr:13",
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "Item1",
+            "extendedTextToken": "item",
+            "property": "_PointsTo_:ptr:7"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_MissionAccept",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:2"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ArriveAtBase",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:8"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_UplinkInstalled",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:9"}],
+        "objectiveHandler": {
+          "_Type_": "ObjectiveHandler_Hauling",
+          "organization": "_PointsTo_:ptr:10",
+          "objectiveSettings": {
+            "_Type_": "Hauling_ObjectiveSettings",
+            "collectObjective": {
+              "_Type_": "ObjectiveDisplayInfo",
+              "shortDescription": "@CreateUplink_obj_short_02",
+              "longDescription": "@LOC_UNINITIALIZED",
+              "objectiveMarkerLabel": "@CreateUplink_obj_marker_01b",
+              "category": "Primary",
+              "hideOnHUD": false},
+            "resourceDeliverObjective": {
+              "_Type_": "ObjectiveDisplayInfo",
+              "shortDescription": "@LOC_UNINITIALIZED",
+              "longDescription": "@LOC_UNINITIALIZED",
+              "objectiveMarkerLabel": "@CreateUplink_obj_marker_01a",
+              "category": "Primary",
+              "hideOnHUD": false},
+            "collectAndDeliverObjective": {
+              "_Type_": "ObjectiveDisplayInfo",
+              "shortDescription": "@LOC_UNINITIALIZED",
+              "longDescription": "@LOC_UNINITIALIZED",
+              "objectiveMarkerLabel": "@LOC_UNINITIALIZED",
+              "category": "Primary",
+              "hideOnHUD": true},
+            "itemDeliverObjective": {
+              "_Type_": "ObjectiveDisplayInfo",
+              "shortDescription": "@CreateUplink_obj_short_01",
+              "longDescription": "@CreateUplink_obj_long_01",
+              "objectiveMarkerLabel": "@LOC_UNINITIALIZED",
+              "category": "Primary",
+              "hideOnHUD": false},
+            "orObjective": {
+              "_Type_": "ObjectiveDisplayInfo",
+              "shortDescription": "@Industrial_GenericCollect_Short_Or",
+              "longDescription": "@Industrial_GenericCollect_Long_Or",
+              "objectiveMarkerLabel": "@LOC_UNINITIALIZED",
+              "category": "Primary",
+              "hideOnHUD": false},
+            "andObjective": {
+              "_Type_": "ObjectiveDisplayInfo",
+              "shortDescription": "@Industrial_GenericCollect_Short_And",
+              "longDescription": "@Industrial_GenericCollect_Long_And",
+              "objectiveMarkerLabel": "@LOC_UNINITIALIZED",
+              "category": "Primary",
+              "hideOnHUD": false},
+            "listItemObjective": {
+              "_Type_": "ObjectiveDisplayInfo",
+              "shortDescription": "@Industrial_GenericCollect_Short_ListItem",
+              "longDescription": "@Industrial_GenericCollect_Long_ListItem",
+              "objectiveMarkerLabel": "@LOC_UNINITIALIZED",
+              "category": "Primary",
+              "hideOnHUD": false},
+            "itemExtendedTextToken": "item",
+            "pickupLocationExtendedTextToken": "Location",
+            "amountExtendedTextToken": "amount",
+            "totalExtendedTextToken": "total",
+            "dropOffLocationExtendedTextToken": "Destination",
+            "mobiglasDisplayLayout": null},
+          "hideMarkers": false,
+          "haulingOrders": [
+            {
+              "_Type_": "HaulingOrder_MissionItem",
+              "pickUpLocation": "_PointsTo_:ptr:11",
+              "dropOffLocation": "_PointsTo_:ptr:12",
+              "pickUpTargetTypes": [
+                "file://./../../../../../libs/foundry/records/missiondata/declarations/locationentitytypes/deliverytargets/deliverytarget_locker_borehole.json"],
+              "dropOffTargetTypes": [
+                "file://./../../../../../libs/foundry/records/missiondata/declarations/locationentitytypes/deliverytargets/deliverytarget_itemport_1h_dropoff_cardreader.json"],
+              "item": "_PointsTo_:ptr:13",
+              "minAmount": 1,
+              "maxAmount": 0}],
+          "haulingLimitProperty": null},
+        "rewardContribution": null,
+        "displayInfo": {
+          "_Type_": "ObjectiveDisplayInfo",
+          "shortDescription": "@LOC_UNINITIALIZED",
+          "longDescription": "@LOC_UNINITIALIZED",
+          "objectiveMarkerLabel": "@LOC_UNINITIALIZED",
+          "category": "Primary",
+          "hideOnHUD": false},
+        "overrideMissionDetailsDisplayInfo": {
+          "_Type_": "OverrideMissionDetailsDisplayInfo",
+          "titleOverride": "@Battaglia_Story03_title",
+          "descriptionOverride": "@Battaglia_Story03_desc"},
+        "commsNotifications": [],
+        "missionPhaseIdentifierTag": null,
+        "childMissionPhases": []},
+      {
+        "_Pointer_": "ptr:50",
+        "_Type_": "ObjectiveToken",
+        "id": "2ccc9f7e-7ad0-4c11-bcce-8b8ea6bdcb84",
+        "debugName": "Create Uplink Entrance",
+        "startsActive": false,
+        "properties": [
+          {
+            "_Pointer_": "ptr:15",
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "MissionLocation_BP",
+            "extendedTextToken": "Location",
+            "property": "_PointsTo_:ptr:5"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "MarkEntrance_BP",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:14"}],
+        "objectiveHandler": {
+          "_Type_": "ObjectiveHandler_Local",
+          "moduleDeclaration": null,
+          "module": "Libs/Subsumption/Missions/PU/Missions/CreateUplink/CreateUplink.xml",
+          "moduleHierarchy": null,
+          "disableTravelObjectives": true,
+          "disableReturnObjectives": true,
+          "travelRadiusKM": 20.0,
+          "allPlayersLeftGracePeriod": -1.0,
+          "travelObjectiveInfo": {
+            "_Type_": "ObjectiveDisplayInfo",
+            "shortDescription": "@TravelObjective_Short",
+            "longDescription": "@TravelObjective_Long",
+            "objectiveMarkerLabel": "@TravelObjective_Short",
+            "category": "Primary",
+            "hideOnHUD": true},
+          "returnObjectiveInfo": {
+            "_Type_": "ObjectiveDisplayInfo",
+            "shortDescription": "@ReturnObjective_Short",
+            "longDescription": "@ReturnObjective_Long",
+            "objectiveMarkerLabel": "@ReturnObjective_Short",
+            "category": "Primary",
+            "hideOnHUD": true},
+          "navPointSpawnInfo": {
+            "_Type_": "NavPointSpawnInformation",
+            "entityClassDefinition": "file://./../../../../../libs/foundry/records/entities/scitem/mission_entities/mission_qt_quantum_beacon.json",
+            "name": "@mission_items_QTQuantumBeacon",
+            "extendedTextTokens": []},
+          "location": "_PointsTo_:ptr:15",
+          "securityManifestToOverride": null},
+        "rewardContribution": null,
+        "displayInfo": {
+          "_Type_": "ObjectiveDisplayInfo",
+          "shortDescription": "@LOC_UNINITIALIZED",
+          "longDescription": "@LOC_UNINITIALIZED",
+          "objectiveMarkerLabel": "@LOC_UNINITIALIZED",
+          "category": "Primary",
+          "hideOnHUD": true},
+        "overrideMissionDetailsDisplayInfo": {
+          "_Type_": "OverrideMissionDetailsDisplayInfo",
+          "titleOverride": "@LOC_UNINITIALIZED",
+          "descriptionOverride": "@LOC_UNINITIALIZED"},
+        "commsNotifications": [],
+        "missionPhaseIdentifierTag": null,
+        "childMissionPhases": []},
+      {
+        "_Pointer_": "ptr:51",
+        "_Type_": "ObjectiveToken",
+        "id": "1dd8d8df-cc35-4295-9e11-e4c951d43b12",
+        "debugName": "Conversation",
+        "startsActive": false,
+        "properties": [
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationLine01",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:16"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationLine02",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:17"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationLine03",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:18"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationLine04",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:19"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationLine05",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:20"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationLine06",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:21"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationLine07",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:22"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationLine08",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:23"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationLine09",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:24"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationLine10",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:25"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationLine11",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:26"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationLine12",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:27"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationLine13",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:28"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationLine14",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:29"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationLine15",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:30"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ConversationEnd",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:31"}],
+        "objectiveHandler": {
+          "_Type_": "ObjectiveHandler_PlayerAttached",
+          "moduleDeclaration": null,
+          "module": "Libs/Subsumption/Missions/PU/Modules/MissionProviderDebugging/Battaglia_Story3_Conversation/Battaglia_Story3_Conversation.xml",
+          "moduleHierarchy": null,
+          "disableTravelObjectives": true,
+          "disableReturnObjectives": true,
+          "travelRadiusKM": 0.0,
+          "allPlayersLeftGracePeriod": -1.0,
+          "travelObjectiveInfo": {
+            "_Type_": "ObjectiveDisplayInfo",
+            "shortDescription": "@TravelObjective_Short",
+            "longDescription": "@TravelObjective_Long",
+            "objectiveMarkerLabel": "@TravelObjective_Short",
+            "category": "Primary",
+            "hideOnHUD": false},
+          "returnObjectiveInfo": {
+            "_Type_": "ObjectiveDisplayInfo",
+            "shortDescription": "@ReturnObjective_Short",
+            "longDescription": "@ReturnObjective_Long",
+            "objectiveMarkerLabel": "@ReturnObjective_Short",
+            "category": "Primary",
+            "hideOnHUD": false},
+          "navPointSpawnInfo": null},
+        "rewardContribution": null,
+        "displayInfo": {
+          "_Type_": "ObjectiveDisplayInfo",
+          "shortDescription": "@LOC_UNINITIALIZED",
+          "longDescription": "@LOC_UNINITIALIZED",
+          "objectiveMarkerLabel": "@LOC_UNINITIALIZED",
+          "category": "Primary",
+          "hideOnHUD": false},
+        "overrideMissionDetailsDisplayInfo": {
+          "_Type_": "OverrideMissionDetailsDisplayInfo",
+          "titleOverride": "@LOC_UNINITIALIZED",
+          "descriptionOverride": "@LOC_UNINITIALIZED"},
+        "commsNotifications": [],
+        "missionPhaseIdentifierTag": null,
+        "childMissionPhases": []},
+      {
+        "_Pointer_": "ptr:52",
+        "_Type_": "ObjectiveToken",
+        "id": "d55e5a9f-26d6-455e-8096-d8e6f7140dac",
+        "debugName": "Ambuscade",
+        "startsActive": false,
+        "properties": [
+          {
+            "_Pointer_": "ptr:45",
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "MissionLocation_BP",
+            "extendedTextToken": "Location",
+            "property": "_PointsTo_:ptr:32"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "AmbuscadeKickoffRange_BP",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:33"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "AmbuscadeShips_BP",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:34"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ArriveAmbuscade1",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:35"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ArriveAmbuscade2",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:36"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_ArriveAmbuscade3",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:37"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_Death",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:38"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_AmbuscadeOver",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:39"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "",
+            "extendedTextToken": "AltObjectives_BP",
+            "property": "_PointsTo_:ptr:40"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "",
+            "extendedTextToken": "AmbuscadeLong",
+            "property": "_PointsTo_:ptr:41"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "",
+            "extendedTextToken": "AmbuscadeShort",
+            "property": "_PointsTo_:ptr:42"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "",
+            "extendedTextToken": "AmbuscadeHUD",
+            "property": "_PointsTo_:ptr:43"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "",
+            "extendedTextToken": "AmbuscadeMarker",
+            "property": "_PointsTo_:ptr:44"}],
+        "objectiveHandler": {
+          "_Type_": "ObjectiveHandler_Local",
+          "moduleDeclaration": null,
+          "module": "Libs/Subsumption/Missions/PU/Missions/ShipAmbuscade/ShipAmbuscade.xml",
+          "moduleHierarchy": null,
+          "disableTravelObjectives": false,
+          "disableReturnObjectives": false,
+          "travelRadiusKM": 0.0,
+          "allPlayersLeftGracePeriod": -1.0,
+          "travelObjectiveInfo": {
+            "_Type_": "ObjectiveDisplayInfo",
+            "shortDescription": "@Battaglia_Story03_obj_short_01",
+            "longDescription": "@Battaglia_Story03_obj_long_01",
+            "objectiveMarkerLabel": "@Battaglia_Story03_obj_marker_01",
+            "category": "Primary",
+            "hideOnHUD": false},
+          "returnObjectiveInfo": {
+            "_Type_": "ObjectiveDisplayInfo",
+            "shortDescription": "@ReturnObjective_Short",
+            "longDescription": "@ReturnObjective_Long",
+            "objectiveMarkerLabel": "@ReturnObjective_Short",
+            "category": "Primary",
+            "hideOnHUD": false},
+          "navPointSpawnInfo": {
+            "_Type_": "NavPointSpawnInformation",
+            "entityClassDefinition": "file://./../../../../../libs/foundry/records/entities/scitem/mission_entities/mission_qt_quantum_beacon.json",
+            "name": "@mission_items_QTQuantumBeacon",
+            "extendedTextTokens": []},
+          "location": "_PointsTo_:ptr:45",
+          "securityManifestToOverride": null},
+        "rewardContribution": null,
+        "displayInfo": {
+          "_Type_": "ObjectiveDisplayInfo",
+          "shortDescription": "@LOC_UNINITIALIZED",
+          "longDescription": "@LOC_UNINITIALIZED",
+          "objectiveMarkerLabel": "@LOC_UNINITIALIZED",
+          "category": "Primary",
+          "hideOnHUD": false},
+        "overrideMissionDetailsDisplayInfo": {
+          "_Type_": "OverrideMissionDetailsDisplayInfo",
+          "titleOverride": "@LOC_UNINITIALIZED",
+          "descriptionOverride": "@LOC_UNINITIALIZED"},
+        "commsNotifications": [],
+        "missionPhaseIdentifierTag": null,
+        "childMissionPhases": []},
+      {
+        "_Pointer_": "ptr:53",
+        "_Type_": "ObjectiveToken",
+        "id": "948515d2-aa92-44c5-bf50-65c4d92609a6",
+        "debugName": "Meet And Talk Debrief",
+        "startsActive": false,
+        "properties": [
+          {
+            "_Pointer_": "ptr:47",
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "MissionLocation_BP",
+            "extendedTextToken": "Location",
+            "property": "_PointsTo_:ptr:1"},
+          {
+            "_Type_": "ObjectiveProperty_Referenced",
+            "missionVariableName": "CN_MissionComplete",
+            "extendedTextToken": "",
+            "property": "_PointsTo_:ptr:46"}],
+        "objectiveHandler": {
+          "_Type_": "ObjectiveHandler_TransitToInstance",
+          "location": "_PointsTo_:ptr:47",
+          "ocTagsToSearchInstanceEnter": [
+            {
+              "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.aa0b21fa-4c7c-422e-9002-9b695f7d05e0",
+              "_RecordId_": "aa0b21fa-4c7c-422e-9002-9b695f7d05e0"}],
+          "completePhaseOnPlayerEnterInstance": false,
+          "instanceTagIdentifier": {
+            "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.7b5b9b45-ef01-446e-be08-668d98cc44b1",
+            "_RecordId_": "7b5b9b45-ef01-446e-be08-668d98cc44b1"},
+          "instanceEnterTravelRadiusKM": 0.003,
+          "transitToInstanceObjectiveMarker": "@mg_battaglia_location_sign",
+          "instanceHUDObjectiveText": "@Battaglia_MeetAndTalk_TTI",
+          "travelObjectiveInfo": {
+            "_Type_": "ObjectiveDisplayInfo",
+            "shortDescription": "@Battaglia_MeetAndTalk_Short",
+            "longDescription": "@Battaglia_MeetAndTalk_Long",
+            "objectiveMarkerLabel": "@Delamar_Levski",
+            "category": "Primary",
+            "hideOnHUD": false}},
+        "rewardContribution": null,
+        "displayInfo": {
+          "_Type_": "ObjectiveDisplayInfo",
+          "shortDescription": "@LOC_UNINITIALIZED",
+          "longDescription": "@LOC_UNINITIALIZED",
+          "objectiveMarkerLabel": "@LOC_UNINITIALIZED",
+          "category": "Primary",
+          "hideOnHUD": false},
+        "overrideMissionDetailsDisplayInfo": {
+          "_Type_": "OverrideMissionDetailsDisplayInfo",
+          "titleOverride": "@LOC_UNINITIALIZED",
+          "descriptionOverride": "@LOC_UNINITIALIZED"},
+        "commsNotifications": [],
+        "missionPhaseIdentifierTag": {
+          "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.0309793b-0123-4d8b-ace8-5f6ba6a01739",
+          "_RecordId_": "0309793b-0123-4d8b-ace8-5f6ba6a01739"},
+        "childMissionPhases": []}],
+    "partialRewardPayout": null,
+    "missionFlow": {
+      "_Type_": "MissionFlow",
+      "triggers": [
+        {
+          "_Type_": "MissionFlowTrigger",
+          "description": "Briefing Complete -> Start CreateUplink",
+          "condition": {
+            "_Type_": "MissionFlowCondition_TokenState",
+            "objectiveToken": "_PointsTo_:ptr:48",
+            "tokenState": "Completed"},
+          "action": {
+            "_Type_": "MissionFlowAction_TokenStateChange",
+            "objectiveToken": "_PointsTo_:ptr:49",
+            "toState": "Active"}},
+        {
+          "_Type_": "MissionFlowTrigger",
+          "description": "CreateUplink Start -> Start CreateUplink Beacon",
+          "condition": {
+            "_Type_": "MissionFlowCondition_TokenState",
+            "objectiveToken": "_PointsTo_:ptr:48",
+            "tokenState": "Completed"},
+          "action": {
+            "_Type_": "MissionFlowAction_TokenStateChange",
+            "objectiveToken": "_PointsTo_:ptr:50",
+            "toState": "Active"}},
+        {
+          "_Type_": "MissionFlowTrigger",
+          "description": "Uplink Complete -> Complete Beacon",
+          "condition": {
+            "_Type_": "MissionFlowCondition_TokenState",
+            "objectiveToken": "_PointsTo_:ptr:49",
+            "tokenState": "Completed"},
+          "action": {
+            "_Type_": "MissionFlowAction_TokenStateChange",
+            "objectiveToken": "_PointsTo_:ptr:50",
+            "toState": "Completed"}},
+        {
+          "_Type_": "MissionFlowTrigger",
+          "description": "Uplink Complete -> Start Conversation",
+          "condition": {
+            "_Type_": "MissionFlowCondition_TokenState",
+            "objectiveToken": "_PointsTo_:ptr:49",
+            "tokenState": "Completed"},
+          "action": {
+            "_Type_": "MissionFlowAction_TokenStateChange",
+            "objectiveToken": "_PointsTo_:ptr:51",
+            "toState": "Active"}},
+        {
+          "_Type_": "MissionFlowTrigger",
+          "description": "Uplink Complete -> Start Ambuscade",
+          "condition": {
+            "_Type_": "MissionFlowCondition_TokenState",
+            "objectiveToken": "_PointsTo_:ptr:49",
+            "tokenState": "Completed"},
+          "action": {
+            "_Type_": "MissionFlowAction_TokenStateChange",
+            "objectiveToken": "_PointsTo_:ptr:52",
+            "toState": "Active"}},
+        {
+          "_Type_": "MissionFlowTrigger",
+          "description": "Ambuscade Complete -> Start Debrief",
+          "condition": {
+            "_Type_": "MissionFlowCondition_TokenState",
+            "objectiveToken": "_PointsTo_:ptr:52",
+            "tokenState": "Completed"},
+          "action": {
+            "_Type_": "MissionFlowAction_TokenStateChange",
+            "objectiveToken": "_PointsTo_:ptr:53",
+            "toState": "Active"}},
+        {
+          "_Type_": "MissionFlowTrigger",
+          "description": "Debrief Complete -> Mission Complete",
+          "condition": {
+            "_Type_": "MissionFlowCondition_TokenState",
+            "objectiveToken": "_PointsTo_:ptr:53",
+            "tokenState": "Completed"},
+          "action": {
+            "_Type_": "MissionFlowAction_StateChange",
+            "toState": "Completed"}}]},
+    "contractStartCommsNotification": null,
+    "contractEndCommsNotifications": [
+      {
+        "_Type_": "ContractEndCommsNotification",
+        "reason": "Fail",
+        "communicationTags": "_PointsTo_:ptr:54",
+        "delay": 0.0}]}}

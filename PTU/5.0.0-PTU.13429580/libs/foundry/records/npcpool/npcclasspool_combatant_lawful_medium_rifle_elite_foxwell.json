@@ -1,0 +1,11 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Lawful_Medium_Rifle_Elite_Foxwell",
+  "_RecordId_": "96df4e76-7a2b-4884-98a9-93890177667e",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_lawful_medium_rifle_elite_foxwell.json"}]}}

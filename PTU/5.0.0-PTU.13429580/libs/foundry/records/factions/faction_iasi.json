@@ -1,0 +1,18 @@
+{
+  "_RecordName_": "Faction.Faction_Iasi",
+  "_RecordId_": "4a2485d7-6e01-4791-b394-776186a71ce1",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "Faction",
+    "name": "@iasi_faction_name",
+    "description": "@LOC_UNINITIALIZED",
+    "defaultReaction": "Neutral",
+    "alliedFactions": [],
+    "enemyFactions": [],
+    "friendlyFireBehaviorOverrides": [],
+    "factionType": "Lawful",
+    "ableToArrest": false,
+    "policesLawfulTrespass": false,
+    "policesCriminality": false,
+    "noLegalRights": false,
+    "factionReputationRef": "file://./../../../../libs/foundry/records/factions/factionreputation/factionreputation_iasi.json"}}

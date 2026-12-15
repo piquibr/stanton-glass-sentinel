@@ -1,0 +1,11 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Criminal_Medium_Rifle_TEMPLATE",
+  "_RecordId_": "e0b0a1af-693f-4167-9a49-d36c1316c3a4",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_medium_rifle_ninetails.json"}]}}

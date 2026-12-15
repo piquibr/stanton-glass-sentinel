@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "SReputationStandingParams.ReputationStanding_MissionProviderRep_Battaglia_Rank1",
+  "_RecordId_": "637f8a61-9702-4eea-97a7-9d28950da767",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "SReputationStandingParams",
+    "name": "MissionProviderRep_Battaglia_Rank1",
+    "description": "desc",
+    "displayName": "@mg_battaglia_RepScope_Rank1",
+    "perkDescription": "@blank_space",
+    "icon": "UI/Textures/Vector/MobiGlas/App_ReputationManager/icon_reputation_generic_Rank1.svg",
+    "missionBoardIcon": "",
+    "minReputation": 2400,
+    "driftReputation": 0,
+    "driftTimeHours": 0.0,
+    "gated": false}}

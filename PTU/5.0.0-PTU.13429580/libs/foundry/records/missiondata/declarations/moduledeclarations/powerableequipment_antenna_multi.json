@@ -1,0 +1,34 @@
+{
+  "_RecordName_": "ModuleDeclaration.PowerableEquipment_Antenna_Multi",
+  "_RecordId_": "f623c870-6d0c-4deb-9d72-d3a15f10e624",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "ModuleDeclaration",
+    "module": "Libs/Subsumption/Missions/PU/Missions/Powerables/Powerables.xml",
+    "moduleType": {
+      "_Type_": "ModuleDeclarationType_Mission",
+      "requiredLocationModules": [],
+      "requiredResourceSlot": null,
+      "pausesLocationNPCAutospawns": false},
+    "locationEntities": [
+      {
+        "_Pointer_": "ptr:1",
+        "_Type_": "ModuleLocationEntities_Static",
+        "debugName": "Equipment",
+        "requiredForInit": true,
+        "optional": false,
+        "acquiringStrategy": {
+          "_Type_": "ModuleLocationEntitiesAcquiringStrategy_AllSuitable",
+          "minCount": 3,
+          "maxCount": 5},
+        "entityDeclarations": [
+          "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationentitytypes/powerable_antenna.json"]}],
+    "properties": [],
+    "spawnedEntities": [],
+    "declaredObjectives": [],
+    "declaredVariables": [
+      {
+        "_Type_": "VariableDeclaration_LocationEntities",
+        "subsumptionVariableName": "Equipment_BP",
+        "locationEntities": [
+          "_PointsTo_:ptr:1"]}]}}

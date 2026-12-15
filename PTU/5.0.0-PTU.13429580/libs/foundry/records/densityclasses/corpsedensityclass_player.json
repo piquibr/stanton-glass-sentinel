@@ -1,0 +1,18 @@
+{
+  "_RecordName_": "SEntityDensityClass.CorpseDensityClass_Player",
+  "_RecordId_": "87d058dc-523f-4b22-b2f8-4a7457721dd6",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "SEntityDensityClass",
+    "clusterDetectionRadius": 15.0,
+    "clusterUpperObjectCountDGS": 20,
+    "clusterUpperObjectCountPersistence": 5,
+    "clusterPersistenceTimeout": 10.0,
+    "entityMaxIdleLifeTime": {
+      "_Type_": "TimeValue_Partitioned",
+      "days": 0,
+      "hours": 12,
+      "minutes": 0,
+      "seconds": 0.0},
+    "resetLifetimeOnMove": false,
+    "entityIdleBuryOnly": false}}

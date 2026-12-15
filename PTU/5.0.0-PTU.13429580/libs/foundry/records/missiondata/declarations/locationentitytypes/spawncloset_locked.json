@@ -1,0 +1,20 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.SpawnCloset_Locked",
+  "_RecordId_": "390abe41-6a9c-47d7-927e-e64d9f43157c",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.91dd2b69-68d2-410d-a7a3-d3aa55363afc",
+          "_RecordId_": "91dd2b69-68d2-410d-a7a3-d3aa55363afc"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.88b18d01-6749-473b-8462-7cfa9a5c6dd7",
+          "_RecordId_": "88b18d01-6749-473b-8462-7cfa9a5c6dd7"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": null}}

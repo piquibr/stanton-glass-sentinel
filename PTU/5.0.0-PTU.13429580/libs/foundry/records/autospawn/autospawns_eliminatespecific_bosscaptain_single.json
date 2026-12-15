@@ -1,0 +1,10 @@
+{
+  "_RecordName_": "AutoSpawns.AutoSpawns_EliminateSpecific_BossCaptain_Single",
+  "_RecordId_": "fb1e1550-31f6-443d-a9d9-147f8c7b2ca0",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawns",
+    "autoSpawnData": [
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_captain_target.json"}]}}

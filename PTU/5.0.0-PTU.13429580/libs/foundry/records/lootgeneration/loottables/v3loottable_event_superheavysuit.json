@@ -1,0 +1,42 @@
+{
+  "_RecordName_": "LootTableV3Record.V3LootTable_Event_SuperHeavySuit",
+  "_RecordId_": "b7bc9b6f-98ca-4687-b8c4-179c9bac734d",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LootTableV3Record",
+    "lootTable": {
+      "_Type_": "LootTableV3",
+      "lootArchetypes": [
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Suit",
+          "weight": 1.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3",
+            "entries": [
+              {
+                "_Type_": "LootArchetypeV3Entry",
+                "name": "Suit",
+                "weight": 1.0,
+                "selector": {
+                  "_Type_": "LootArchetypeV3Selector_Tags",
+                  "tags": {
+                    "_Type_": "TagsDNFTerm",
+                    "positiveTags": [
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.7857cd96-b161-4f56-a076-32ab859778bc",
+                        "_RecordId_": "7857cd96-b161-4f56-a076-32ab859778bc"},
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.85e008e3-cc4e-4d13-98f6-b33c234dd82c",
+                        "_RecordId_": "85e008e3-cc4e-4d13-98f6-b33c234dd82c"}],
+                    "negativeTags": []}},
+                "optionalData": []}]},
+          "optionalData": [
+            {
+              "_Type_": "LootTableOptionalDataV3_PriorityChoice",
+              "priorityCount": 1},
+            {
+              "_Type_": "LootTableOptionalDataV3_ChoiceLimit",
+              "choiceLimit": 1}]}]}}}

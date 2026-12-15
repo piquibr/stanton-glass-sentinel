@@ -1,0 +1,69 @@
+{
+  "_RecordName_": "EntityClassDefinition.steel",
+  "_RecordId_": "08e30ea3-0b36-4945-a57e-91bf3608f1b4",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "EntityClassDefinition",
+    "Category": "Default",
+    "Icon": "Default.bmp",
+    "Invisible": true,
+    "BBoxSelection": false,
+    "defaultEditorColor": {
+      "_Type_": "RGB",
+      "r": 1.0,
+      "g": 1.0,
+      "b": 0.0},
+    "entityDensityClass": null,
+    "tags": [
+      {
+        "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.d9c5ad1a-96c0-4289-8675-b5199a4e6f2f",
+        "_RecordId_": "d9c5ad1a-96c0-4289-8675-b5199a4e6f2f"}],
+    "StaticEntityClassData": [
+      {
+        "_Type_": "EntityUIDisplayParams",
+        "displayName": "@LOC_UNINITIALIZED",
+        "displayDescription": "@LOC_UNINITIALIZED",
+        "displayThumbnail": "",
+        "displayImage": "ui/sharedassets/commodityicons/cargo_comm_050x3_gas_astatine_a_diff.tif",
+        "displayIcon": "",
+        "sortString": "",
+        "trackerProperties": {
+          "_Type_": "SObjectDataBankEntryTrackerParams"}}],
+    "Components": [
+      {
+        "_Type_": "SCItemPurchasableParams",
+        "Display": null,
+        "displayName": "@items_commodities_steel",
+        "displayType": "@items_commodities_type_alloy",
+        "displayThumbnail": "",
+        "allowTryOn": false,
+        "allowQuickBuy": false,
+        "tryOnInteractionText": "@shop_ui_item_action_try",
+        "defaultAttachToPortName": "",
+        "interactionPointTemplate": null,
+        "disabledLoadoutInteractions": [],
+        "tutorialParams": null,
+        "interactionPoints": []},
+      {
+        "_Type_": "ResourceContainer",
+        "capacity": {
+          "_Type_": "SCentiCargoUnit",
+          "centiSCU": 1},
+        "immutable": true,
+        "mutabilityLevel": "ReadWrite",
+        "generateRandomQuality": false,
+        "inclusiveResources": [],
+        "exclusiveResources": [],
+        "inclusiveGroups": [],
+        "exclusiveGroups": [],
+        "defaultComposition": [
+          {
+            "_Type_": "ResourceContainerDefaultCompositionEntry",
+            "entry": {
+              "_RecordPath_": "file://./../../../../../../libs/foundry/records/resourcetypedatabase/resourcetypedatabase.json",
+              "_RecordName_": "ResourceType.Steel",
+              "_RecordId_": "97f623df-e359-4d51-b819-91644b31ead2"},
+            "weight": 1.0}],
+        "defaultCompositionFillFactor": 1.0,
+        "hideFromUI": false}]}}

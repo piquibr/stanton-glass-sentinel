@@ -1,0 +1,45 @@
+{
+  "_RecordName_": "EntityClassDefinition.ObjectContainerItemportContainer",
+  "_RecordId_": "8a5b1393-dda5-4731-8f4c-0ce70b3022b5",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "EntityClassDefinition",
+    "Category": "Default",
+    "Icon": "ObjectContainer.bmp",
+    "Invisible": false,
+    "BBoxSelection": true,
+    "defaultEditorColor": {
+      "_Type_": "RGB",
+      "r": 1.0,
+      "g": 1.0,
+      "b": 0.0},
+    "entityDensityClass": null,
+    "tags": [],
+    "StaticEntityClassData": [],
+    "Components": [
+      {
+        "_Type_": "SObjectContainerComponentParams",
+        "objectContainer": ""},
+      {
+        "_Type_": "SSuperGUIDComponentParams"},
+      {
+        "_Type_": "SubsumptionPlatformComponentParams",
+        "missionLocation": null,
+        "additionalLocations": []},
+      {
+        "_Type_": "SItemPortContainerComponentParams",
+        "masterController": null,
+        "Ports": [],
+        "PortFlags": "",
+        "PortTags": "",
+        "RequiredItemTags": "",
+        "InternalResourceLinks": [],
+        "InternalHardpointLinks": [],
+        "LinkAllItemsToResourceNetwork": true,
+        "cheatResourceNetworkUpdate": false,
+        "doorsIgnorePower": true,
+        "destroyEntitiesOnItemportList": [],
+        "resourceNetworkPowerPools": {
+          "_Type_": "ResourceNetworkPowerPoolSetup",
+          "itemPools": [],
+          "maxDefaultDistribution": false}}]}}

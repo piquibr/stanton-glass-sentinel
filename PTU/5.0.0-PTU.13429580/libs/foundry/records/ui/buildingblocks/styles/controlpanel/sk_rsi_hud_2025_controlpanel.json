@@ -1,0 +1,1240 @@
+{
+  "_RecordName_": "BuildingBlocks_Style.SK_RSI_HUD_2025_ControlPanel",
+  "_RecordId_": "ac930f02-bb8c-4c9c-a18a-4bb5931f7fed",
+  "_RecordTag_": "UI",
+  "_RecordValue_": {
+    "_Type_": "BuildingBlocks_Style",
+    "entries": [
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "Font Override",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.295223fa-f17e-48c7-aff0-cec34148be12",
+                  "_RecordId_": "295223fa-f17e-48c7-aff0-cec34148be12"}}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierRecordRef",
+            "field": {
+              "_Type_": "BuildingBlocks_FieldModifierRecordRefTypeFontStyleRecord",
+              "value": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/fontstyles/aldrich.json"}}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "Buttons SVG NineSliceScale Override",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAnyOfTag",
+                "tags": [
+                  {
+                    "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                    "_RecordName_": "Tag.eeee142b-53c2-422e-a23f-c9ffe93105c7",
+                    "_RecordId_": "eeee142b-53c2-422e-a23f-c9ffe93105c7"},
+                  {
+                    "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                    "_RecordName_": "Tag.a6843df6-a090-484b-9181-d2bdb7d11fae",
+                    "_RecordId_": "a6843df6-a090-484b-9181-d2bdb7d11fae"}]}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "NineSliceScale",
+            "value": 1.7}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "BodyBackgroundWidget",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.4386fed5-efdf-442f-95e4-123701d7f616",
+                  "_RecordId_": "4386fed5-efdf-442f-95e4-123701d7f616"}}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierInteger",
+            "field": "ParamInput3",
+            "value": 1}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "Background",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.6bae027d-e170-4f1f-a759-a51eff9cfac2",
+                  "_RecordId_": "6bae027d-e170-4f1f-a759-a51eff9cfac2"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.cc37cf84-f93a-4a60-82a6-efea090069b1",
+                  "_RecordId_": "cc37cf84-f93a-4a60-82a6-efea090069b1"}}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierString",
+            "field": "ImagePath",
+            "value": "UI/Textures/ModularKitStyles/RSI_2025/RSI_2025_Background_H.tif"},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "Alpha",
+            "value": 0.3}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "Background Portrait (9:16)",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.6bae027d-e170-4f1f-a759-a51eff9cfac2",
+                  "_RecordId_": "6bae027d-e170-4f1f-a759-a51eff9cfac2"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.cc37cf84-f93a-4a60-82a6-efea090069b1",
+                  "_RecordId_": "cc37cf84-f93a-4a60-82a6-efea090069b1"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.6d4d75e0-ca84-4cf0-aa51-a4d976ec7d7f",
+                  "_RecordId_": "6d4d75e0-ca84-4cf0-aa51-a4d976ec7d7f"}}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierString",
+            "field": "ImagePath",
+            "value": "UI/Textures/ModularKitStyles/RSI_2025/RSI_2025_Background_V.tif"}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "Root",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.0319e99c-d216-4311-9fe9-0d13f342e3b3",
+                  "_RecordId_": "0319e99c-d216-4311-9fe9-0d13f342e3b3"}}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "AnchorY",
+            "value": 0.025},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "SizeX",
+            "value": 0.88},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "SizeY",
+            "value": 0.92},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "PivotY",
+            "value": 0.0}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "Layout",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.960352b0-7f97-4906-8be1-cfbb99829553",
+                  "_RecordId_": "960352b0-7f97-4906-8be1-cfbb99829553"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.6d4d75e0-ca84-4cf0-aa51-a4d976ec7d7f",
+                  "_RecordId_": "6d4d75e0-ca84-4cf0-aa51-a4d976ec7d7f"}}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "FlexRowSpacing",
+            "value": 20.0}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "Title",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.5a939ece-cb84-46bf-be8f-097ce95a5c29",
+                  "_RecordId_": "5a939ece-cb84-46bf-be8f-097ce95a5c29"}}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierBoolean",
+            "field": "EnableBackground",
+            "value": false},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierColor",
+            "field": "BackgroundColor",
+            "color": {
+              "_Type_": "BuildingBlocks_ColorRecordReference",
+              "color": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/styles/controlpanel/swatches/c_rsi_hud_2025_controlpanel_background.json",
+              "alpha": 1.0}},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierString",
+            "field": "SvgPath",
+            "value": "UI/Textures/Vector/I_InteractiveScreens/I_Door/RSI_2025/RSI_2025_doorpanel_greeble1.svg"},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "NineSliceTop",
+            "value": 0.45},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "NineSliceRight",
+            "value": 0.6},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "NineSliceBottom",
+            "value": 0.55},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "NineSliceLeft",
+            "value": 0.4},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "NineSliceScale",
+            "value": 0.6},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierBoolean",
+            "field": "EnableColorOverlay",
+            "value": false},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierInteger",
+            "field": "SvgScalingBehavior",
+            "value": 4},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "SizeY",
+            "value": 0.082}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "Title TextElementInstance",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.295223fa-f17e-48c7-aff0-cec34148be12",
+                  "_RecordId_": "295223fa-f17e-48c7-aff0-cec34148be12"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.5a939ece-cb84-46bf-be8f-097ce95a5c29",
+                      "_RecordId_": "5a939ece-cb84-46bf-be8f-097ce95a5c29"}}],
+                "conditions": []}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "FontSize",
+            "value": 39.0},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierColor",
+            "field": "FillColor",
+            "color": {
+              "_Type_": "BuildingBlocks_ColorRecordReference",
+              "color": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/styles/controlpanel/swatches/c_rsi_hud_2025_controlpanel_accent2.json",
+              "alpha": 1.0}}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "LightButtons",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.308bcc1d-f014-4d31-851a-a39d2b326588",
+                  "_RecordId_": "308bcc1d-f014-4d31-851a-a39d2b326588"}}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "SizeY",
+            "value": 0.154}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "LightButtons Background Emergency",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAnyOfTag",
+                "tags": [
+                  {
+                    "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                    "_RecordName_": "Tag.eeee142b-53c2-422e-a23f-c9ffe93105c7",
+                    "_RecordId_": "eeee142b-53c2-422e-a23f-c9ffe93105c7"}]},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.21788313-6aff-45b4-a3ad-fdc62b1cf849",
+                      "_RecordId_": "21788313-6aff-45b4-a3ad-fdc62b1cf849"}},
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionParent",
+                    "conditions": [
+                      {
+                        "_Type_": "BuildingBlocks_StyleSelectorConditionAnyOfTag",
+                        "tags": [
+                          {
+                            "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                            "_RecordName_": "Tag.d7680210-ea70-4a7a-9d6e-333cbe57d043",
+                            "_RecordId_": "d7680210-ea70-4a7a-9d6e-333cbe57d043"},
+                          {
+                            "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                            "_RecordName_": "Tag.1d21c62c-0169-47eb-b715-2e6a64ce2ed3",
+                            "_RecordId_": "1d21c62c-0169-47eb-b715-2e6a64ce2ed3"}]}]}],
+                "conditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.308bf0ed-91b3-4259-8cfc-118fa1402eb1",
+                      "_RecordId_": "308bf0ed-91b3-4259-8cfc-118fa1402eb1"}}]},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionAnyOfCondition",
+                    "conditions": [
+                      {
+                        "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                        "tag": {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                          "_RecordName_": "Tag.308bcc1d-f014-4d31-851a-a39d2b326588",
+                          "_RecordId_": "308bcc1d-f014-4d31-851a-a39d2b326588"}},
+                      {
+                        "_Type_": "BuildingBlocks_StyleSelectorConditionAllOfTag",
+                        "tags": [
+                          {
+                            "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                            "_RecordName_": "Tag.960352b0-7f97-4906-8be1-cfbb99829553",
+                            "_RecordId_": "960352b0-7f97-4906-8be1-cfbb99829553"},
+                          {
+                            "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                            "_RecordName_": "Tag.135f3670-b489-4727-b58d-7fb2570db0c1",
+                            "_RecordId_": "135f3670-b489-4727-b58d-7fb2570db0c1"}]}]}],
+                "conditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.66dfecdb-a611-4e54-ae35-dd78b4b0a57d",
+                      "_RecordId_": "66dfecdb-a611-4e54-ae35-dd78b4b0a57d"}}]}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierColor",
+            "field": "FillColor",
+            "color": {
+              "_Type_": "BuildingBlocks_ColorRecordReference",
+              "color": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/styles/controlpanel/swatches/c_rsi_hud_2025_controlpanel_critical1.json",
+              "alpha": 1.0}},
+          {
+            "_Type_": "BuidlingBlocks_FieldModifierAnimation",
+            "value": {
+              "_Type_": "BuildingBlocks_Animation",
+              "animationTimeline": {
+                "_Type_": "BuildingBlocks_TimelineTypeEmbedded",
+                "keyframes": [
+                  {
+                    "_Type_": "BuildingBlocks_Keyframe",
+                    "percent": 0.0,
+                    "modifiers": [
+                      {
+                        "_Type_": "BuildingBlocks_KeyframeModifierData",
+                        "timingFunction": {
+                          "_Type_": "BuildingBlocks_TimingFunctionPreset",
+                          "preset": "Linear"},
+                        "modifier": {
+                          "_Type_": "BuildingBlocks_FieldModifierColor",
+                          "field": "FillColor",
+                          "color": {
+                            "_Type_": "BuildingBlocks_ColorRecordReference",
+                            "color": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/styles/controlpanel/swatches/c_rsi_hud_2025_controlpanel_critical1.json",
+                            "alpha": 0.4}}}]},
+                  {
+                    "_Type_": "BuildingBlocks_Keyframe",
+                    "percent": 0.5,
+                    "modifiers": [
+                      {
+                        "_Type_": "BuildingBlocks_KeyframeModifierData",
+                        "timingFunction": {
+                          "_Type_": "BuildingBlocks_TimingFunctionPreset",
+                          "preset": "Linear"},
+                        "modifier": {
+                          "_Type_": "BuildingBlocks_FieldModifierColor",
+                          "field": "FillColor",
+                          "color": {
+                            "_Type_": "BuildingBlocks_ColorRecordReference",
+                            "color": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/styles/controlpanel/swatches/c_rsi_hud_2025_controlpanel_critical1.json",
+                            "alpha": 0.0}}}]},
+                  {
+                    "_Type_": "BuildingBlocks_Keyframe",
+                    "percent": 1.0,
+                    "modifiers": [
+                      {
+                        "_Type_": "BuildingBlocks_KeyframeModifierData",
+                        "timingFunction": {
+                          "_Type_": "BuildingBlocks_TimingFunctionPreset",
+                          "preset": "Linear"},
+                        "modifier": {
+                          "_Type_": "BuildingBlocks_FieldModifierColor",
+                          "field": "FillColor",
+                          "color": {
+                            "_Type_": "BuildingBlocks_ColorRecordReference",
+                            "color": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/styles/controlpanel/swatches/c_rsi_hud_2025_controlpanel_critical1.json",
+                            "alpha": 0.4}}}]}]},
+              "dynamicStartTimeVariableName": "",
+              "duration": 1.0,
+              "delay": 0.0,
+              "delayRandomRange": 0.0,
+              "direction": "Forward",
+              "fillMode": "None",
+              "iterationCount": 1,
+              "loopIndefinitely": true,
+              "timeSync": false,
+              "additive": true,
+              "timescaleIndependent": false}}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "LightButtons IconWidget",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.8b9ef179-6e50-456f-a67f-21de88e96f51",
+                  "_RecordId_": "8b9ef179-6e50-456f-a67f-21de88e96f51"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.308bcc1d-f014-4d31-851a-a39d2b326588",
+                      "_RecordId_": "308bcc1d-f014-4d31-851a-a39d2b326588"}}],
+                "conditions": []},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.1d21c62c-0169-47eb-b715-2e6a64ce2ed3",
+                      "_RecordId_": "1d21c62c-0169-47eb-b715-2e6a64ce2ed3"}}],
+                "conditions": []}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "MaxSizeX",
+            "value": 66.0},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "MaxSizeY",
+            "value": 66.0}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "LightButtons IconElement Emergency",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.f530a994-2947-4fba-bd86-c4046c471ba2",
+                  "_RecordId_": "f530a994-2947-4fba-bd86-c4046c471ba2"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionAnyOfCondition",
+                    "conditions": [
+                      {
+                        "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                        "tag": {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                          "_RecordName_": "Tag.308bcc1d-f014-4d31-851a-a39d2b326588",
+                          "_RecordId_": "308bcc1d-f014-4d31-851a-a39d2b326588"}},
+                      {
+                        "_Type_": "BuildingBlocks_StyleSelectorConditionAllOfTag",
+                        "tags": [
+                          {
+                            "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                            "_RecordName_": "Tag.960352b0-7f97-4906-8be1-cfbb99829553",
+                            "_RecordId_": "960352b0-7f97-4906-8be1-cfbb99829553"},
+                          {
+                            "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                            "_RecordName_": "Tag.135f3670-b489-4727-b58d-7fb2570db0c1",
+                            "_RecordId_": "135f3670-b489-4727-b58d-7fb2570db0c1"}]}]}],
+                "conditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.66dfecdb-a611-4e54-ae35-dd78b4b0a57d",
+                      "_RecordId_": "66dfecdb-a611-4e54-ae35-dd78b4b0a57d"}}]}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierColor",
+            "field": "FillColor",
+            "color": {
+              "_Type_": "BuildingBlocks_ColorRecordReference",
+              "color": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/styles/controlpanel/swatches/c_rsi_hud_2025_controlpanel_critical1.json",
+              "alpha": 1.0}}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "LightButtons TextField - SizeY to clip word to 5 characters",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.655c1682-3225-4bfe-b4c1-b5d8ced817e1",
+                  "_RecordId_": "655c1682-3225-4bfe-b4c1-b5d8ced817e1"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.308bcc1d-f014-4d31-851a-a39d2b326588",
+                      "_RecordId_": "308bcc1d-f014-4d31-851a-a39d2b326588"}}],
+                "conditions": []},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.1d21c62c-0169-47eb-b715-2e6a64ce2ed3",
+                      "_RecordId_": "1d21c62c-0169-47eb-b715-2e6a64ce2ed3"}}],
+                "conditions": []}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierEnumerated",
+            "field": {
+              "_Type_": "BuildingBlocks_FieldModifierEnumeratedTypeTextFieldWidgetStylePreset",
+              "value": "Heading5",
+              "paramField": "ParamInput1"}},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierEnumerated",
+            "field": {
+              "_Type_": "BuildingBlocks_FieldModifierEnumeratedTypeModularKitCaseModifier",
+              "value": "Upper",
+              "paramField": "ParamInput0"}},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "SizeX",
+            "value": 0.75}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "LightButtons TextElement",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.295223fa-f17e-48c7-aff0-cec34148be12",
+                  "_RecordId_": "295223fa-f17e-48c7-aff0-cec34148be12"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.308bcc1d-f014-4d31-851a-a39d2b326588",
+                      "_RecordId_": "308bcc1d-f014-4d31-851a-a39d2b326588"}}],
+                "conditions": []},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.1d21c62c-0169-47eb-b715-2e6a64ce2ed3",
+                      "_RecordId_": "1d21c62c-0169-47eb-b715-2e6a64ce2ed3"}}],
+                "conditions": []}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierBoolean",
+            "field": "WordWrap",
+            "value": false}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "LightButtons TextElement Emergency",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.295223fa-f17e-48c7-aff0-cec34148be12",
+                  "_RecordId_": "295223fa-f17e-48c7-aff0-cec34148be12"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionAnyOfCondition",
+                    "conditions": [
+                      {
+                        "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                        "tag": {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                          "_RecordName_": "Tag.308bcc1d-f014-4d31-851a-a39d2b326588",
+                          "_RecordId_": "308bcc1d-f014-4d31-851a-a39d2b326588"}},
+                      {
+                        "_Type_": "BuildingBlocks_StyleSelectorConditionAllOfTag",
+                        "tags": [
+                          {
+                            "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                            "_RecordName_": "Tag.960352b0-7f97-4906-8be1-cfbb99829553",
+                            "_RecordId_": "960352b0-7f97-4906-8be1-cfbb99829553"},
+                          {
+                            "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                            "_RecordName_": "Tag.135f3670-b489-4727-b58d-7fb2570db0c1",
+                            "_RecordId_": "135f3670-b489-4727-b58d-7fb2570db0c1"}]}]}],
+                "conditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.66dfecdb-a611-4e54-ae35-dd78b4b0a57d",
+                      "_RecordId_": "66dfecdb-a611-4e54-ae35-dd78b4b0a57d"}}]}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierColor",
+            "field": "FillColor",
+            "color": {
+              "_Type_": "BuildingBlocks_ColorRecordReference",
+              "color": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/styles/controlpanel/swatches/c_rsi_hud_2025_controlpanel_critical1.json",
+              "alpha": 1.0}}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "DoorStates",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.0c16cf56-44a0-4a35-afc1-b09faf41b46a",
+                  "_RecordId_": "0c16cf56-44a0-4a35-afc1-b09faf41b46a"}}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "MarginTop",
+            "value": 4.0},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "SizeY",
+            "value": 0.118},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierString",
+            "field": "SvgPath",
+            "value": "UI/Textures/ModularKitStyles/RSI_2025/RSI_2025_container_horizontal_small.svg"},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "NineSliceScale",
+            "value": 2.2},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "Alpha",
+            "value": 1.0},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierBoolean",
+            "field": "EnableColorOverlay",
+            "value": false}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "DoorStates Padding",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.420fe0be-8d58-4c50-b251-048dbd757446",
+                  "_RecordId_": "420fe0be-8d58-4c50-b251-048dbd757446"}}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "PaddingTop",
+            "value": 12.0},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "PaddingRight",
+            "value": 15.0},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "PaddingBottom",
+            "value": 12.0},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "PaddingLeft",
+            "value": 39.0}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "DoorStates TextElementInstance",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.295223fa-f17e-48c7-aff0-cec34148be12",
+                  "_RecordId_": "295223fa-f17e-48c7-aff0-cec34148be12"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.0c16cf56-44a0-4a35-afc1-b09faf41b46a",
+                      "_RecordId_": "0c16cf56-44a0-4a35-afc1-b09faf41b46a"}}],
+                "conditions": []}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "FontSize",
+            "value": 50.0},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierRecordRef",
+            "field": {
+              "_Type_": "BuildingBlocks_FieldModifierRecordRefTypeFontStyleRecord",
+              "value": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/fontstyles/aldrich.json"}},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierColor",
+            "field": "FillColor",
+            "color": {
+              "_Type_": "BuildingBlocks_ColorRecordReference",
+              "color": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/styles/controlpanel/swatches/c_rsi_hud_2025_controlpanel_critical1.json",
+              "alpha": 1.0}}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "DoorStates TextField Pulse",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.655c1682-3225-4bfe-b4c1-b5d8ced817e1",
+                  "_RecordId_": "655c1682-3225-4bfe-b4c1-b5d8ced817e1"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.0c16cf56-44a0-4a35-afc1-b09faf41b46a",
+                      "_RecordId_": "0c16cf56-44a0-4a35-afc1-b09faf41b46a"}}],
+                "conditions": []},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.888423a5-eae7-49f2-9761-09e254279fc0",
+                  "_RecordId_": "888423a5-eae7-49f2-9761-09e254279fc0"}}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuidlingBlocks_FieldModifierAnimation",
+            "value": {
+              "_Type_": "BuildingBlocks_Animation",
+              "animationTimeline": {
+                "_Type_": "BuildingBlocks_TimelineTypeReference",
+                "timelineRecord": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/animationtimelines/common/ac_pulsefade_alpha_b.json"},
+              "dynamicStartTimeVariableName": "",
+              "duration": 0.5,
+              "delay": 0.0,
+              "delayRandomRange": 0.0,
+              "direction": "Alternate",
+              "fillMode": "Both",
+              "iterationCount": 1,
+              "loopIndefinitely": true,
+              "timeSync": false,
+              "additive": true,
+              "timescaleIndependent": false}}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "DoorStates Icon",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.f530a994-2947-4fba-bd86-c4046c471ba2",
+                  "_RecordId_": "f530a994-2947-4fba-bd86-c4046c471ba2"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.0c16cf56-44a0-4a35-afc1-b09faf41b46a",
+                      "_RecordId_": "0c16cf56-44a0-4a35-afc1-b09faf41b46a"}}],
+                "conditions": []}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierColor",
+            "field": "FillColor",
+            "color": {
+              "_Type_": "BuildingBlocks_ColorRecordReference",
+              "color": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/styles/controlpanel/swatches/c_rsi_hud_2025_controlpanel_critical1.json",
+              "alpha": 1.0}}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "DoorButton",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.2a0c71dc-4a44-4f65-9267-c18ce0d37814",
+                  "_RecordId_": "2a0c71dc-4a44-4f65-9267-c18ce0d37814"}}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "MarginTop",
+            "value": 4.0},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "SizeY",
+            "value": 1.0},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierEnumerated",
+            "field": {
+              "_Type_": "BuildingBlocks_FieldModifierEnumeratedTypeTextFieldWidgetStylePreset",
+              "value": "Heading1",
+              "paramField": "ParamInput1"}}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "DoorButton TextFieldWidget",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.655c1682-3225-4bfe-b4c1-b5d8ced817e1",
+                  "_RecordId_": "655c1682-3225-4bfe-b4c1-b5d8ced817e1"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.1d21c62c-0169-47eb-b715-2e6a64ce2ed3",
+                      "_RecordId_": "1d21c62c-0169-47eb-b715-2e6a64ce2ed3"}}],
+                "conditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.2a0c71dc-4a44-4f65-9267-c18ce0d37814",
+                      "_RecordId_": "2a0c71dc-4a44-4f65-9267-c18ce0d37814"}}]}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "PaddingLeft",
+            "value": 48.0},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "PaddingRight",
+            "value": 48.0}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "DoorButtonTextElement",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.295223fa-f17e-48c7-aff0-cec34148be12",
+                  "_RecordId_": "295223fa-f17e-48c7-aff0-cec34148be12"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.1d21c62c-0169-47eb-b715-2e6a64ce2ed3",
+                      "_RecordId_": "1d21c62c-0169-47eb-b715-2e6a64ce2ed3"}}],
+                "conditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.2a0c71dc-4a44-4f65-9267-c18ce0d37814",
+                      "_RecordId_": "2a0c71dc-4a44-4f65-9267-c18ce0d37814"}}]}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "FontSize",
+            "value": 67.0}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "LockButton",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.1513d876-4a79-4eb1-8e85-b723a373a613",
+                  "_RecordId_": "1513d876-4a79-4eb1-8e85-b723a373a613"}}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "MarginTop",
+            "value": 2.0},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "SizeY",
+            "value": 0.153},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierEnumerated",
+            "field": {
+              "_Type_": "BuildingBlocks_FieldModifierEnumeratedTypeTextFieldWidgetStylePreset",
+              "value": "Heading1",
+              "paramField": "ParamInput1"}}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "LockButton ComponentRoot",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.21788313-6aff-45b4-a3ad-fdc62b1cf849",
+                  "_RecordId_": "21788313-6aff-45b4-a3ad-fdc62b1cf849"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAnyOfTag",
+                "tags": [
+                  {
+                    "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                    "_RecordName_": "Tag.b3e16d5b-1481-41cc-9604-3ae105b88b1c",
+                    "_RecordId_": "b3e16d5b-1481-41cc-9604-3ae105b88b1c"},
+                  {
+                    "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                    "_RecordName_": "Tag.69341c16-cc24-456c-88ef-6d30f93d2010",
+                    "_RecordId_": "69341c16-cc24-456c-88ef-6d30f93d2010"}]}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "FlexColumnSpacing",
+            "value": 19.0}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "LockButton IconWidget",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.91fd1afb-05f3-4736-bfbe-704b9e16fef1",
+                  "_RecordId_": "91fd1afb-05f3-4736-bfbe-704b9e16fef1"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.1d21c62c-0169-47eb-b715-2e6a64ce2ed3",
+                      "_RecordId_": "1d21c62c-0169-47eb-b715-2e6a64ce2ed3"}}],
+                "conditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.1513d876-4a79-4eb1-8e85-b723a373a613",
+                      "_RecordId_": "1513d876-4a79-4eb1-8e85-b723a373a613"}}]}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "MaxSizeX",
+            "value": 66.0},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierBoolean",
+            "field": "EnableMaxWidth",
+            "value": true}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "LockButton TextField",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.295223fa-f17e-48c7-aff0-cec34148be12",
+                  "_RecordId_": "295223fa-f17e-48c7-aff0-cec34148be12"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionAncestor",
+                "breakConditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.1d21c62c-0169-47eb-b715-2e6a64ce2ed3",
+                      "_RecordId_": "1d21c62c-0169-47eb-b715-2e6a64ce2ed3"}}],
+                "conditions": [
+                  {
+                    "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                    "tag": {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.1513d876-4a79-4eb1-8e85-b723a373a613",
+                      "_RecordId_": "1513d876-4a79-4eb1-8e85-b723a373a613"}}]}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "FontSize",
+            "value": 67.0}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "Overlay_Spotlight",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.ba5f9fc6-e89c-4357-a880-3d5c8d2a8058",
+                  "_RecordId_": "ba5f9fc6-e89c-4357-a880-3d5c8d2a8058"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.4ad431d8-5b1a-4b34-a0bc-c934848483e8",
+                  "_RecordId_": "4ad431d8-5b1a-4b34-a0bc-c934848483e8"}}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierString",
+            "field": "ImagePath",
+            "value": "UI/Textures/ModularKitStyles/RSI_2025/RSI_2025_Panel_Spotlight_V.tif"},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierColor",
+            "field": "FillColor",
+            "color": {
+              "_Type_": "BuildingBlocks_ColorSolid",
+              "color": {
+                "_Type_": "SRGBA8",
+                "r": 102,
+                "g": 130,
+                "b": 217,
+                "a": 255}}},
+          {
+            "_Type_": "BuildingBlocks_FieldModifierNumber",
+            "field": "Alpha",
+            "value": 0.15}],
+        "transitions": []},
+      {
+        "_Type_": "BuildingBlocks_StyleEntry",
+        "name": "Overlay_Spotlight Emergency",
+        "conditionsList": [
+          {
+            "_Type_": "BuildingBlocks_StyleConditionList",
+            "name": "New Condition List",
+            "conditions": [
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.ba5f9fc6-e89c-4357-a880-3d5c8d2a8058",
+                  "_RecordId_": "ba5f9fc6-e89c-4357-a880-3d5c8d2a8058"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.4ad431d8-5b1a-4b34-a0bc-c934848483e8",
+                  "_RecordId_": "4ad431d8-5b1a-4b34-a0bc-c934848483e8"}},
+              {
+                "_Type_": "BuildingBlocks_StyleSelectorConditionTag",
+                "tag": {
+                  "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.66dfecdb-a611-4e54-ae35-dd78b4b0a57d",
+                  "_RecordId_": "66dfecdb-a611-4e54-ae35-dd78b4b0a57d"}}]}],
+        "modifiers": [
+          {
+            "_Type_": "BuildingBlocks_FieldModifierColor",
+            "field": "FillColor",
+            "color": {
+              "_Type_": "BuildingBlocks_ColorRecordReference",
+              "color": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/styles/controlpanel/swatches/c_rsi_hud_2025_controlpanel_critical1.json",
+              "alpha": 0.2}}],
+        "transitions": []}],
+    "colorStyles": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null],
+    "textFieldModifiers": []}}

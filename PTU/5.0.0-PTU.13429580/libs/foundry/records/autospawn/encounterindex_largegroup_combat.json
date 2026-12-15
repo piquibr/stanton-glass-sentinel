@@ -1,0 +1,37 @@
+{
+  "_RecordName_": "EncounterIndex.EncounterIndex_LargeGroup_Combat",
+  "_RecordId_": "92b710cd-7b4b-475e-8e3b-8c3cbda803d8",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "EncounterIndex",
+    "encounters": [
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_rifle_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_shotgun_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_clothing_pistol_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_rifle_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_clothing_pistol_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combat_light_smg_single_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatMedium",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_rifle_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_shotgun_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_clothing_pistol_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_rifle_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_clothing_pistol_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combat_light_smg_single_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatHard",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_rifle_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_shotgun_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_clothing_pistol_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_rifle_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_clothing_pistol_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combat_light_smg_single_starchitect.json"]}]}}

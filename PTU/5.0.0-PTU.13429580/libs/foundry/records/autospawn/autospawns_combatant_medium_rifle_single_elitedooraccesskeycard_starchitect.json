@@ -1,0 +1,10 @@
+{
+  "_RecordName_": "AutoSpawns.AutoSpawns_Combatant_Medium_Rifle_Single_EliteDoorAccessKeycard_Starchitect",
+  "_RecordId_": "e67465f5-f133-487c-8c95-c908c5ba5c24",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawns",
+    "autoSpawnData": [
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_medium_rifle_elite_dooraccesskeycard.json"}]}}

@@ -1,0 +1,83 @@
+{
+  "_RecordName_": "LootThemeRecord.Theme_Rarity_Uncommon",
+  "_RecordId_": "67e822fd-b1ed-44a4-8b69-bd2c48513d9b",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "LootThemeRecord",
+    "theme": {
+      "_Type_": "LootTheme_Manual",
+      "tags": {
+        "_Type_": "TagList",
+        "tags": [
+          {
+            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.031a3034-56ae-4125-a500-8134e1125151",
+            "_RecordId_": "031a3034-56ae-4125-a500-8134e1125151"}]},
+      "poolFilters": {
+        "_Type_": "PoolFilter_Sequence",
+        "filters": []},
+      "secondaryChoices": [
+        {
+          "_Type_": "LootV3SecondaryChoicesLayer",
+          "name": "",
+          "choices": [
+            {
+              "_Type_": "LootV3SecondaryChoiceEntry",
+              "name": "Common",
+              "weight": 10.0,
+              "selector": {
+                "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+                "tags": {
+                  "_Type_": "TagsDNFTerm",
+                  "positiveTags": [
+                    {
+                      "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.59ca5e36-b9a2-4459-ad0e-5745bcf5d899",
+                      "_RecordId_": "59ca5e36-b9a2-4459-ad0e-5745bcf5d899"}],
+                  "negativeTags": []}},
+              "subThemeModifier": null},
+            {
+              "_Type_": "LootV3SecondaryChoiceEntry",
+              "name": "Uncommon",
+              "weight": 100.0,
+              "selector": {
+                "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+                "tags": {
+                  "_Type_": "TagsDNFTerm",
+                  "positiveTags": [
+                    {
+                      "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.9a46e2f3-6651-4283-8447-c01e6dd778e8",
+                      "_RecordId_": "9a46e2f3-6651-4283-8447-c01e6dd778e8"}],
+                  "negativeTags": []}},
+              "subThemeModifier": null},
+            {
+              "_Type_": "LootV3SecondaryChoiceEntry",
+              "name": "Rare",
+              "weight": 10.0,
+              "selector": {
+                "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+                "tags": {
+                  "_Type_": "TagsDNFTerm",
+                  "positiveTags": [
+                    {
+                      "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.dfbc6af5-6211-4d71-8d10-b64c66ea95a9",
+                      "_RecordId_": "dfbc6af5-6211-4d71-8d10-b64c66ea95a9"}],
+                  "negativeTags": []}},
+              "subThemeModifier": null},
+            {
+              "_Type_": "LootV3SecondaryChoiceEntry",
+              "name": "Epic",
+              "weight": 1.0,
+              "selector": {
+                "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+                "tags": {
+                  "_Type_": "TagsDNFTerm",
+                  "positiveTags": [
+                    {
+                      "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.b285311b-1f68-4a69-b73f-1295e83a3909",
+                      "_RecordId_": "b285311b-1f68-4a69-b73f-1295e83a3909"}],
+                  "negativeTags": []}},
+              "subThemeModifier": null}]}]}}}

@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.DeliveryTarget_Locker_Borehole",
+  "_RecordId_": "36e9b37a-7420-415b-a48c-18cc40d47d71",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.984285ee-9b94-48c9-b11a-915fc11643a4",
+          "_RecordId_": "984285ee-9b94-48c9-b11a-915fc11643a4"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.f7ddd514-e89b-4f01-ae27-d10cd5b1b475",
+          "_RecordId_": "f7ddd514-e89b-4f01-ae27-d10cd5b1b475"}]},
+    "type": {
+      "_Type_": "LocationEntityType_DeliveryTarget",
+      "type": "Locker_Entity",
+      "targetDescription": "@location_delivery_target_locker"},
+    "resourceSlot": null}}

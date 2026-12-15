@@ -1,0 +1,575 @@
+{
+  "_RecordName_": "ItemRecoveryConfigurationParams.GlobalItemRecovery",
+  "_RecordId_": "c4ac0f5a-c072-4666-b3a0-5aef0cf3ff65",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "ItemRecoveryConfigurationParams",
+    "Insurable": [
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "NOITEM_Vehicle",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Cooler",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "PowerPlant",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "QuantumDrive",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Shield",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "MiningModifier",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "MissileLauncher",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Paints",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Turret",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "WeaponGun",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "WeaponMining",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "SalvageModifier",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "DockingCollar",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "ExternalFuelTank",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "TractorBeam",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "RemovableBlade",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "BombLauncher",
+        "subType": "BombRack"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "FlightController",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Radar",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Module",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "TurretBase",
+        "subType": "MannedTurret"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Flair_Cockpit",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "JumpDrive",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Container",
+        "subType": "Cargo"}],
+    "ReplenishOnRearm": [
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Missile",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Bomb",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_EntityClass",
+        "classDef": "file://./../../../../libs/foundry/records/entities/scitem/weapons/fps_weapons/kegr_fire_extinguisher_01.json"}],
+    "ReplenishOnClaimAndRepair": [
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "UNDEFINED",
+        "subType": "Fuse"}],
+    "NeverRepair": [
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "NOITEM_Vehicle",
+        "subType": "UNDEFINED"}],
+    "NeverLTP": [
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "NOITEM_Vehicle",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "NOITEM_Player",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Hangar",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Missile",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Bomb",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_EntityClass",
+        "classDef": "file://./../../../../libs/foundry/records/entities/scitem/weapons/fps_weapons/kegr_fire_extinguisher_01.json"}],
+    "ForceLTP": [
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "MobiGlas",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "WeaponAttachment",
+        "subType": "Barrel"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "WeaponAttachment",
+        "subType": "IronSight"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "WeaponAttachment",
+        "subType": "BottomAttachment"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "WeaponAttachment",
+        "subType": "Utility"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "WeaponPersonal",
+        "subType": "Large"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "WeaponPersonal",
+        "subType": "Medium"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "WeaponPersonal",
+        "subType": "Small"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "WeaponPersonal",
+        "subType": "Knife"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "WeaponPersonal",
+        "subType": "Gadget"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Misc",
+        "subType": "Harvestable"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Misc",
+        "subType": "Trophy"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Currency",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "InventoryContainer",
+        "subType": "Cargo"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Usable",
+        "subType": "Cargo"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "AttachedPart",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "RemovableChip",
+        "subType": "SystemAccess"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Crafter",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Clothing_Feet",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Clothing_Hands",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Clothing_Hat",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Clothing_Legs",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Clothing_Torso_0",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Clothing_Torso_1",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Clothing_Torso_2",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Armor_Arms",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Armor_Feet",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Armor_Helmet",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Armor_Legs",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Armor_Torso",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Armor_Backpack",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Armor_Undersuit",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Container",
+        "subType": "Personal"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Container",
+        "subType": "Box"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Container",
+        "subType": "Cargo"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Container",
+        "subType": "Medical"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Cargo",
+        "subType": "Cargo"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Cargo",
+        "subType": "Small"}],
+    "DontEquipWhenBricked": [
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Clothing_Feet",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Clothing_Hands",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Clothing_Hat",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Clothing_Legs",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Clothing_Torso_0",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Clothing_Torso_1",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Clothing_Torso_2",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Armor_Arms",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Armor_Feet",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Armor_Helmet",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Armor_Legs",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Armor_Torso",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Armor_Undersuit",
+        "subType": "UNDEFINED"},
+      {
+        "_Type_": "ItemRecoveryCondition_ItemType",
+        "type": "Char_Armor_Backpack",
+        "subType": "UNDEFINED"}],
+    "economyParams": {
+      "_Type_": "ItemRecoveryEconomyParams",
+      "globalBrickTimer": 60.0,
+      "claimCostMultiplier": 0.003,
+      "maxExpeditedClaimCostMultiplier": 0.006,
+      "cooldownParams": {
+        "_Type_": "ItemRecoveryCooldownParams",
+        "baseTime": 0.0,
+        "scalingPriceFloor": 0.0,
+        "aUECperSecond": 1000000.0,
+        "defaultLoadoutMultiplier": 200.0},
+      "deliveryParams": {
+        "_Type_": "ItemRecoveryDeliveryTimeParams",
+        "baseTime": 120.0,
+        "scalingPriceFloor": 12000.0,
+        "aUECperSecond": 6500.0,
+        "defaultLoadoutMultiplier": 5.0,
+        "expeditedTimeMultiplier": 0.05,
+        "expeditedDefaultTimeMultiplier": 1.0},
+      "repairParams": {
+        "_Type_": "ItemRecoveryRepairParams",
+        "vehicleChassisRepairCostMultiplier": 1.0,
+        "vehicleComponentRepairCostMultiplier": 1.0,
+        "vehicleRepairMissingItemCostMultiplier": 1.0},
+      "escalatingClaimsParams": {
+        "_Type_": "ItemRecoveryEscalatingClaimsParams",
+        "escalatingClaimChainLimit": 5,
+        "escalationTimerMultiplier": 2.4,
+        "escalatingClaimCostMultiplier": 1.75,
+        "escalatingDeliveryTimerMultiplier": 1.5},
+      "overrides": [
+        {
+          "_Type_": "ItemRecoveryOverrideGroupDef",
+          "claimCooldownMultiplier": 0.8,
+          "claimCostMultiplier": 0.8,
+          "deliveryTimeMultiplier": 0.8,
+          "maxExpediteCostMultiplier": 0.8,
+          "expeditedDeliveryTimeMultiplier": 0.8,
+          "escalationTimerMultiplier": 1.0,
+          "escalatingClaimCostMultiplier": 1.0,
+          "escalatingDeliveryTimerMultiplier": 1.0,
+          "classes": [
+            "file://./../../../../libs/foundry/records/entities/spaceships/anvl_c8_pisces.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/cnou_mustang_alpha.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/cnou_mustang_beta.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/cnou_mustang_delta.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/cnou_mustang_gamma.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/cnou_mustang_omega.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/rsi_aurora_mk2.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/drak_cutter.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/drak_cutter_rambler.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/drak_cutter_scout.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/drak_golem.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/drak_golem_ox.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/rsi_salvation.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/crus_intrepid.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/anvl_c8r_pisces.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/orig_100i.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/orig_125a.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/orig_135c.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_reliant.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_reliant_mako.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_reliant_sen.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_reliant_tana.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/drak_cutlass_black.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/gama_syulen.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/anvl_arrow.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/cnou_nomad.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_starlite.json"]},
+        {
+          "_Type_": "ItemRecoveryOverrideGroupDef",
+          "claimCooldownMultiplier": 0.8,
+          "claimCostMultiplier": 1.0,
+          "deliveryTimeMultiplier": 0.8,
+          "maxExpediteCostMultiplier": 1.0,
+          "expeditedDeliveryTimeMultiplier": 0.8,
+          "escalationTimerMultiplier": 1.0,
+          "escalatingClaimCostMultiplier": 1.0,
+          "escalatingDeliveryTimerMultiplier": 1.0,
+          "classes": [
+            "file://./../../../../libs/foundry/records/entities/spaceships/anvl_carrack.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/anvl_carrack_expedition.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/aegs_idris_m.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/aegs_idris_p.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/aegs_javelin.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/orig_890jump.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/rsi_polaris.json"]},
+        {
+          "_Type_": "ItemRecoveryOverrideGroupDef",
+          "claimCooldownMultiplier": 0.7,
+          "claimCostMultiplier": 0.7,
+          "deliveryTimeMultiplier": 0.7,
+          "maxExpediteCostMultiplier": 0.7,
+          "expeditedDeliveryTimeMultiplier": 0.7,
+          "escalationTimerMultiplier": 1.0,
+          "escalatingClaimCostMultiplier": 1.0,
+          "escalatingDeliveryTimerMultiplier": 1.0,
+          "classes": [
+            "file://./../../../../libs/foundry/records/entities/spaceships/vncl_glaive.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/vncl_blade.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/vncl_mauler.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/vncl_scythe.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/vncl_stinger.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/banu_defender.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/gama_syulen.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/xnaa_santokyai.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/gama_tyilui.json"]},
+        {
+          "_Type_": "ItemRecoveryOverrideGroupDef",
+          "claimCooldownMultiplier": 1.0,
+          "claimCostMultiplier": 1.0,
+          "deliveryTimeMultiplier": 1.0,
+          "maxExpediteCostMultiplier": 1.0,
+          "expeditedDeliveryTimeMultiplier": 1.0,
+          "escalationTimerMultiplier": 1.0,
+          "escalatingClaimCostMultiplier": 1.0,
+          "escalatingDeliveryTimerMultiplier": 1.0,
+          "classes": [
+            "file://./../../../../libs/foundry/records/entities/spaceships/anvl_c8x_pisces_expedition.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/argo_mpuv.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/argo_mpuv_1t.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/argo_mpuv_transport.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/argo_srv.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/drak_clipper.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_hull_a.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_hull_b.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_hull_c.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/argo_mole.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/argo_moth.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/argo_raft.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/drak_vulture.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_prospector.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/rsi_zeus_es.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/rsi_zeus_cl.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_fortune.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/rsi_apollo_medivac.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/rsi_apollo_triage.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/rsi_hermes.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/drak_caterpillar.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/drak_caterpillar_pirate.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_starfarer.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_starfarer_gemini.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_starlancer_tac.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_starlancer_max.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_freelancer_dur.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/misc_freelancer_max.json"]},
+        {
+          "_Type_": "ItemRecoveryOverrideGroupDef",
+          "claimCooldownMultiplier": 1.0,
+          "claimCostMultiplier": 1.0,
+          "deliveryTimeMultiplier": 1.0,
+          "maxExpediteCostMultiplier": 1.0,
+          "expeditedDeliveryTimeMultiplier": 1.0,
+          "escalationTimerMultiplier": 1.0,
+          "escalatingClaimCostMultiplier": 1.0,
+          "escalatingDeliveryTimerMultiplier": 1.0,
+          "classes": [
+            "file://./../../../../libs/foundry/records/entities/spaceships/orig_600i.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/orig_600i_touring.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/orig_600i_executive_edition.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/orig_890jump.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/rsi_constellation_phoenix.json",
+            null,
+            "file://./../../../../libs/foundry/records/entities/spaceships/orig_350r.json"]},
+        {
+          "_Type_": "ItemRecoveryOverrideGroupDef",
+          "claimCooldownMultiplier": 1.0,
+          "claimCostMultiplier": 1.0,
+          "deliveryTimeMultiplier": 1.0,
+          "maxExpediteCostMultiplier": 1.0,
+          "expeditedDeliveryTimeMultiplier": 1.0,
+          "escalationTimerMultiplier": 1.0,
+          "escalatingClaimCostMultiplier": 1.0,
+          "escalatingDeliveryTimerMultiplier": 1.0,
+          "classes": [
+            "file://./../../../../libs/foundry/records/entities/spaceships/aegs_vanguard_hoplite.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/anvl_valkyrie.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/anvl_asgard.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/anvl_terrapin.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/anvl_terrapin_medic.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/drak_cutlass_steel.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/espr_prowler.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/espr_prowler_utility.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/anvl_valkyrie_citizencon.json"]},
+        {
+          "_Type_": "ItemRecoveryOverrideGroupDef",
+          "claimCooldownMultiplier": 0.6,
+          "claimCostMultiplier": 1.0,
+          "deliveryTimeMultiplier": 0.6,
+          "maxExpediteCostMultiplier": 1.0,
+          "expeditedDeliveryTimeMultiplier": 0.6,
+          "escalationTimerMultiplier": 1.0,
+          "escalatingClaimCostMultiplier": 1.0,
+          "escalatingDeliveryTimerMultiplier": 1.0,
+          "classes": [
+            null,
+            "file://./../../../../libs/foundry/records/entities/spaceships/crus_starlifter_m2.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/crus_starlifter_c2.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/rsi_perseus.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/anvl_carrack.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/anvl_carrack_expedition.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/aegs_reclaimer.json",
+            "file://./../../../../libs/foundry/records/entities/spaceships/aegs_tiburon.json"]}]},
+    "notificationParams": {
+      "_Type_": "ItemRecoveryNotificationParams",
+      "itemBricked_Title": "@notification_hud_ItemBricked_Title",
+      "itemBricked_Body": "@notification_hud_ItemBricked_Body",
+      "vehicleBrickedWithItems_Body": "@notification_hud_VehicleBrickedWithItems_Body",
+      "itemBricking_Title": "@notification_hud_ItemBricking_Title",
+      "itemBricking_Body": "@notification_hud_ItemBricking_Body",
+      "vehicleBrickingWithItems_Body": "@notification_hud_VehicleBrickingWithItems_Body",
+      "onBrickedItemUseNotificationBuffer": 5.0,
+      "onBrickedItemUsed_Title": "@notification_hud_OnUseBrickedItem_Title",
+      "onBrickedItemUsed_CannotEquip": "@notification_hud_OnUseBrickedItem_Body_CannotEquip",
+      "onBrickedItemUsed_CannotFire": "@notification_hud_OnUseBrickedItem_Body_CannotFire",
+      "onBrickedItemUsed_CannotUse": "@notification_hud_OnUseBrickedItem_Body_CannotUse"}}}

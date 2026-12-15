@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "LocationResourceSlot.SpawnVehicle",
+  "_RecordId_": "12334302-20d4-44d3-91af-1b69e4893649",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationResourceSlot",
+    "autoConsumeIfPlayerAtLocation": false,
+    "numberOfResourceSlotsPerEntity": 1}}

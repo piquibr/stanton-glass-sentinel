@@ -1,0 +1,18 @@
+{
+  "_RecordName_": "CharacterSerializationSettingsPreset.CharacterSerializationParams_Loadout_Full",
+  "_RecordId_": "c3179c17-4fc4-4034-a229-dffa9221e78b",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CharacterSerializationSettingsPreset",
+    "modelTag": false,
+    "voiceTag": false,
+    "dna": false,
+    "loadout": true,
+    "customizationLoadoutOnly": false,
+    "fullLoadout": true,
+    "specifyLoadoutPorts": false,
+    "materials": false,
+    "fullMaterials": false,
+    "decals": false,
+    "materialSettings": [],
+    "loadoutPorts": []}}

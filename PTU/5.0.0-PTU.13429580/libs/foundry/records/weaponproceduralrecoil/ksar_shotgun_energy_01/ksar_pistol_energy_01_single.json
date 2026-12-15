@@ -1,0 +1,1337 @@
+{
+  "_RecordName_": "WeaponProceduralRecoilConfigDef.ksar_pistol_energy_01_single",
+  "_RecordId_": "e3b09cb9-38b2-4b36-9238-f177292b47f8",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "WeaponProceduralRecoilConfigDef",
+    "weaponProceduralHandsRecoil": {
+      "_Type_": "SWeaponProceduralHandsRecoilConfigDef",
+      "decay": 2.0,
+      "endDecay": 15.0,
+      "fireRecoilTime": 0.1,
+      "fireRecoilStrengthFirst": 0.0,
+      "fireRecoilStrength": 0.0,
+      "angleRecoilStrength": 0.0,
+      "useRandomRotation": false,
+      "rotation": {
+        "_Type_": "Ang3",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0},
+      "randomness": 0.0,
+      "randomnessBackPush": 0.0,
+      "frontalOscillationRotation": 0.0,
+      "frontalOscillationStrength": 0.0,
+      "frontalOscillationDecay": 0.0,
+      "frontalOscillationRandomness": 0.0,
+      "curveRecoil": {
+        "_Type_": "SWeaponProceduralHandsRecoilCurveConfigDef",
+        "totalRecoilTime": 0.5,
+        "positionRecoilTimeModifiers": {
+          "_Type_": "Vec3",
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0},
+        "rotationRecoilTimeModifiers": {
+          "_Type_": "Vec3",
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0},
+        "limitTransitionTime": 1.0,
+        "positionCurves": {
+          "_Type_": "SXYZCurvesWithMaxValues",
+          "xMaxValue": -0.0005,
+          "yMaxValue": -0.15,
+          "zMaxValue": 0.02,
+          "minLimits": {
+            "_Type_": "Vec3",
+            "x": -0.3,
+            "y": -0.3,
+            "z": -0.1},
+          "maxLimits": {
+            "_Type_": "Vec3",
+            "x": 0.3,
+            "y": 0.1,
+            "z": 0.1},
+          "curves": {
+            "_Type_": "SXYZCurvesArrays",
+            "xCurves": [
+              {
+                "_Type_": "SCurve",
+                "curve": {
+                  "_Type_": "BezierCurve",
+                  "points": [
+                    {
+                      "_Type_": "Vec2",
+                      "x": -0.4094155,
+                      "y": 0.01395889},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.0,
+                      "y": 0.0},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.4094155,
+                      "y": -0.01395889},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.06760865,
+                      "y": 0.9915048},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.4914491,
+                      "y": 0.9712216},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.7895047,
+                      "y": 0.9741192},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.4559012,
+                      "y": 0.01501701},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 1.014624,
+                      "y": 0.0},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 1.573347,
+                      "y": -0.01501701}],
+                  "useLUT": false}}],
+            "yCurves": [
+              {
+                "_Type_": "SCurve",
+                "curve": {
+                  "_Type_": "BezierCurve",
+                  "points": [
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.001526434,
+                      "y": -0.1394192},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.0,
+                      "y": 0.0},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.001526434,
+                      "y": 0.1704737},
+                    {
+                      "_Type_": "Vec2",
+                      "x": -0.006144745,
+                      "y": -0.04848482},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.1,
+                      "y": 0.9800797},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.243,
+                      "y": 0.733},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.3669867,
+                      "y": 0.2395338},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.449,
+                      "y": 0.218},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.5310128,
+                      "y": 0.1964662},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.655,
+                      "y": -0.099},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 1.0,
+                      "y": 0.0},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 1.372341,
+                      "y": 0.0002339875}],
+                  "useLUT": false}}],
+            "zCurves": [
+              {
+                "_Type_": "SCurve",
+                "curve": {
+                  "_Type_": "BezierCurve",
+                  "points": [
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.009,
+                      "y": -0.375},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.0,
+                      "y": 0.0},
+                    {
+                      "_Type_": "Vec2",
+                      "x": -0.009,
+                      "y": 0.375},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.077,
+                      "y": 0.933},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.1,
+                      "y": 1.002499},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.1910174,
+                      "y": 0.9991343},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.2663688,
+                      "y": 0.7770585},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.395,
+                      "y": 0.312},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.5289909,
+                      "y": 0.1722039},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.515,
+                      "y": -0.387},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 1.0,
+                      "y": 0.0},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 1.618716,
+                      "y": -0.01660094}],
+                  "useLUT": false}}]},
+          "noiseParams": {
+            "_Type_": "SHandsRecoilCurveNoiseParams",
+            "xNoise": 0.0,
+            "canInvertXCurve": true,
+            "yNoise": 0.01,
+            "canInvertYCurve": false,
+            "zNoise": 0.0,
+            "canInvertZCurve": false}},
+        "rotationCurves": {
+          "_Type_": "SXYZCurvesWithMaxValues",
+          "xMaxValue": 13.0,
+          "yMaxValue": 8.0,
+          "zMaxValue": 4.5,
+          "minLimits": {
+            "_Type_": "Vec3",
+            "x": -20.0,
+            "y": -8.0,
+            "z": -9.0},
+          "maxLimits": {
+            "_Type_": "Vec3",
+            "x": 20.0,
+            "y": 8.2,
+            "z": 9.0},
+          "curves": {
+            "_Type_": "SXYZCurvesArrays",
+            "xCurves": [
+              {
+                "_Type_": "SCurve",
+                "curve": {
+                  "_Type_": "BezierCurve",
+                  "points": [
+                    {
+                      "_Type_": "Vec2",
+                      "x": -0.1716829,
+                      "y": -0.9896651},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.0,
+                      "y": 0.0},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.1716829,
+                      "y": 0.9896651},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.08280262,
+                      "y": 0.995573},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.2,
+                      "y": 1.005291},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.349,
+                      "y": 0.381},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.4089994,
+                      "y": -0.212},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.509,
+                      "y": -0.212},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.609,
+                      "y": -0.212},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.761,
+                      "y": 0.063},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 1.0,
+                      "y": 0.0},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 1.092906,
+                      "y": 0.2136904}],
+                  "useLUT": false}}],
+            "yCurves": [
+              {
+                "_Type_": "SCurve",
+                "curve": {
+                  "_Type_": "BezierCurve",
+                  "points": [
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.3714859,
+                      "y": 0.2531915},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.0,
+                      "y": 0.0},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.115,
+                      "y": 0.619},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.00500015,
+                      "y": 0.687},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.145,
+                      "y": 0.996},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.2558119,
+                      "y": 0.505},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.4489993,
+                      "y": -0.192},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.549,
+                      "y": -0.192},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.649,
+                      "y": -0.192},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.581,
+                      "y": 0.039},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 1.0,
+                      "y": 0.0},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 1.405,
+                      "y": 0.089}],
+                  "useLUT": false}}],
+            "zCurves": [
+              {
+                "_Type_": "SCurve",
+                "curve": {
+                  "_Type_": "BezierCurve",
+                  "points": [
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.3714859,
+                      "y": 0.2531915},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.0,
+                      "y": 0.0},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.115,
+                      "y": 0.619},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.00500015,
+                      "y": 0.687},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.145,
+                      "y": 0.996},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.2558119,
+                      "y": 0.505},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.5949998,
+                      "y": -0.096},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.695,
+                      "y": -0.096},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.795,
+                      "y": -0.096},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 0.747,
+                      "y": 0.053},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 1.0,
+                      "y": 0.0},
+                    {
+                      "_Type_": "Vec2",
+                      "x": 1.405,
+                      "y": 0.089}],
+                  "useLUT": false}}]},
+          "noiseParams": {
+            "_Type_": "SHandsRecoilCurveNoiseParams",
+            "xNoise": 0.15,
+            "canInvertXCurve": false,
+            "yNoise": 0.5,
+            "canInvertYCurve": true,
+            "zNoise": 0.35,
+            "canInvertZCurve": true}},
+        "minDecayTime": 0.7,
+        "maxDecayTime": 0.75,
+        "positionDecay": {
+          "_Type_": "SDecayTimesAndCurves",
+          "decayTimeMultipliers": {
+            "_Type_": "Vec3",
+            "x": 3.0,
+            "y": 1.0,
+            "z": 1.0},
+          "decayCurveMaxValues": {
+            "_Type_": "SDecayCurveMaxValues",
+            "xMaxValueParams": {
+              "_Type_": "SDecayCurveMaxValueParams",
+              "maxValue": -0.0015,
+              "minScalingFactor": 0.5,
+              "useDecayScaling": true,
+              "useWeaponOrientation": true},
+            "yMaxValueParams": {
+              "_Type_": "SDecayCurveMaxValueParams",
+              "maxValue": 0.02,
+              "minScalingFactor": 0.6,
+              "useDecayScaling": true,
+              "useWeaponOrientation": true},
+            "zMaxValueParams": {
+              "_Type_": "SDecayCurveMaxValueParams",
+              "maxValue": 0.001,
+              "minScalingFactor": 0.3,
+              "useDecayScaling": true,
+              "useWeaponOrientation": true}},
+          "decayCurves": {
+            "_Type_": "SXYZCurves",
+            "xCurve": {
+              "_Type_": "BezierCurve",
+              "points": [
+                {
+                  "_Type_": "Vec2",
+                  "x": -0.3063365,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.0,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.3214941,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.113,
+                  "y": 0.004},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.213,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.313,
+                  "y": 0.004},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.288585,
+                  "y": 0.624},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.425,
+                  "y": 0.624},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.5715911,
+                  "y": 0.624},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.5433712,
+                  "y": 0.386359},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.629,
+                  "y": 0.356},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.7146288,
+                  "y": 0.3256411},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.6638082,
+                  "y": 0.02041758},
+                {
+                  "_Type_": "Vec2",
+                  "x": 1.0,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 1.336192,
+                  "y": -0.02041758}],
+              "useLUT": false},
+            "yCurve": {
+              "_Type_": "BezierCurve",
+              "points": [
+                {
+                  "_Type_": "Vec2",
+                  "x": -0.1425139,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.0,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.047,
+                  "y": 0.039},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.1009999,
+                  "y": 0.779},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.149,
+                  "y": 0.784},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.197,
+                  "y": 0.789},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.475001,
+                  "y": -0.13},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.575,
+                  "y": -0.13},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.6749991,
+                  "y": -0.13},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.775,
+                  "y": 0.002},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.875,
+                  "y": 0.002},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.975,
+                  "y": 0.002},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.921,
+                  "y": 0.009},
+                {
+                  "_Type_": "Vec2",
+                  "x": 1.0,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 1.448225,
+                  "y": 0.0}],
+              "useLUT": false},
+            "zCurve": {
+              "_Type_": "BezierCurve",
+              "points": [
+                {
+                  "_Type_": "Vec2",
+                  "x": -0.1425139,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.0,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.007,
+                  "y": 0.219},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.075,
+                  "y": 0.805},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.123,
+                  "y": 0.81},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.171,
+                  "y": 0.815},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.335,
+                  "y": -0.08},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.435,
+                  "y": -0.08},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.535,
+                  "y": -0.08},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.599,
+                  "y": 0.034},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.699,
+                  "y": 0.034},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.799,
+                  "y": 0.034},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.921,
+                  "y": 0.009},
+                {
+                  "_Type_": "Vec2",
+                  "x": 1.0,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 1.448225,
+                  "y": 0.0}],
+              "useLUT": false}}},
+        "rotationDecay": {
+          "_Type_": "SDecayTimesAndCurves",
+          "decayTimeMultipliers": {
+            "_Type_": "Vec3",
+            "x": 1.88,
+            "y": 2.0,
+            "z": 1.15},
+          "decayCurveMaxValues": {
+            "_Type_": "SDecayCurveMaxValues",
+            "xMaxValueParams": {
+              "_Type_": "SDecayCurveMaxValueParams",
+              "maxValue": 1.2,
+              "minScalingFactor": 0.28,
+              "useDecayScaling": true,
+              "useWeaponOrientation": false},
+            "yMaxValueParams": {
+              "_Type_": "SDecayCurveMaxValueParams",
+              "maxValue": 2.0,
+              "minScalingFactor": 0.66,
+              "useDecayScaling": true,
+              "useWeaponOrientation": true},
+            "zMaxValueParams": {
+              "_Type_": "SDecayCurveMaxValueParams",
+              "maxValue": 3.0,
+              "minScalingFactor": 0.15,
+              "useDecayScaling": true,
+              "useWeaponOrientation": false}},
+          "decayCurves": {
+            "_Type_": "SXYZCurves",
+            "xCurve": {
+              "_Type_": "BezierCurve",
+              "points": [
+                {
+                  "_Type_": "Vec2",
+                  "x": -0.081,
+                  "y": -0.001},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.0,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.02,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": -0.037,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.03,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.123,
+                  "y": 0.043},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.2123552,
+                  "y": 0.4072168},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.259,
+                  "y": 0.384},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.3056447,
+                  "y": 0.360783},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.4550006,
+                  "y": -0.417},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.501,
+                  "y": -0.412},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.5469993,
+                  "y": -0.407},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.655,
+                  "y": 0.084},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.755,
+                  "y": 0.084},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.855,
+                  "y": 0.084},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.915,
+                  "y": -0.093},
+                {
+                  "_Type_": "Vec2",
+                  "x": 1.0,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 1.043416,
+                  "y": 0.0}],
+              "useLUT": false},
+            "yCurve": {
+              "_Type_": "BezierCurve",
+              "points": [
+                {
+                  "_Type_": "Vec2",
+                  "x": -0.04364416,
+                  "y": -0.1678266},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.0,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.04364416,
+                  "y": 0.1678266},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.1664728,
+                  "y": 0.8930285},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.197,
+                  "y": 0.874},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.2275271,
+                  "y": 0.8549715},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.6349999,
+                  "y": -0.07300006},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.709,
+                  "y": -0.116},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.783,
+                  "y": -0.1590001},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.905,
+                  "y": 0.031},
+                {
+                  "_Type_": "Vec2",
+                  "x": 1.0,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 1.343591,
+                  "y": 0.3257632}],
+              "useLUT": false},
+            "zCurve": {
+              "_Type_": "BezierCurve",
+              "points": [
+                {
+                  "_Type_": "Vec2",
+                  "x": -0.027,
+                  "y": 0.003},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.0,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.01,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.047,
+                  "y": 0.373},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.099,
+                  "y": 0.392},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.3009984,
+                  "y": 0.3290002},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.655,
+                  "y": -0.06},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.755,
+                  "y": -0.06},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.855,
+                  "y": -0.06},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.901,
+                  "y": 0.005},
+                {
+                  "_Type_": "Vec2",
+                  "x": 1.0,
+                  "y": 0.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 1.600617,
+                  "y": 0.001036418}],
+              "useLUT": false}}},
+        "rotationOffset": {
+          "_Type_": "Vec3",
+          "x": 0.0,
+          "y": 0.125,
+          "z": 0.175},
+        "timeModifier": null}},
+    "weaponProceduralAimRecoil": {
+      "_Type_": "SWeaponProceduralAimRecoilConfigDef",
+      "max": {
+        "_Type_": "Vec2",
+        "x": 0.0,
+        "y": 0.0},
+      "pull_left_percentage": 0.0,
+      "shot_kick_first": {
+        "_Type_": "Vec2",
+        "x": 0.0,
+        "y": 0.0},
+      "shot_kick": {
+        "_Type_": "Vec2",
+        "x": 0.0,
+        "y": 0.0},
+      "random_pitch": 0.0,
+      "random_yaw": 0.0,
+      "decay": 20.0,
+      "end_decay": 20.0,
+      "recoil_time": 0.0,
+      "delay": 0.0,
+      "curveAimRecoil": {
+        "_Type_": "SWeaponProceduralAimRecoilCurveConfigDef",
+        "yawMaxDegrees": 2.0,
+        "pitchMaxDegrees": 4.0,
+        "rollMaxDegrees": 0.0,
+        "maxFireTime": 0.5,
+        "recoilSmoothTime": 0.12,
+        "minLimits": {
+          "_Type_": "Vec3",
+          "x": -1.5,
+          "y": -6.0,
+          "z": -2.0},
+        "maxLimits": {
+          "_Type_": "Vec3",
+          "x": 1.5,
+          "y": 4.0,
+          "z": 2.0},
+        "yawPitchRollCurves": {
+          "_Type_": "SYawPitchRollCurves",
+          "yawCurve": {
+            "_Type_": "BezierCurve",
+            "points": [
+              {
+                "_Type_": "Vec2",
+                "x": -0.04454875,
+                "y": 1.002879},
+              {
+                "_Type_": "Vec2",
+                "x": 0.0,
+                "y": 1.0},
+              {
+                "_Type_": "Vec2",
+                "x": 0.209,
+                "y": 1.013},
+              {
+                "_Type_": "Vec2",
+                "x": 0.283,
+                "y": 1.031},
+              {
+                "_Type_": "Vec2",
+                "x": 0.327,
+                "y": 0.986},
+              {
+                "_Type_": "Vec2",
+                "x": 0.371,
+                "y": 0.941},
+              {
+                "_Type_": "Vec2",
+                "x": 0.453,
+                "y": 1.216},
+              {
+                "_Type_": "Vec2",
+                "x": 0.603,
+                "y": 0.876},
+              {
+                "_Type_": "Vec2",
+                "x": 0.61,
+                "y": 1.021},
+              {
+                "_Type_": "Vec2",
+                "x": 0.803,
+                "y": -0.581},
+              {
+                "_Type_": "Vec2",
+                "x": 1.0,
+                "y": -1.0},
+              {
+                "_Type_": "Vec2",
+                "x": 1.037,
+                "y": 0.366}],
+            "useLUT": false},
+          "pitchCurve": {
+            "_Type_": "BezierCurve",
+            "points": [
+              {
+                "_Type_": "Vec2",
+                "x": -0.1146872,
+                "y": 1.805249},
+              {
+                "_Type_": "Vec2",
+                "x": 0.0,
+                "y": 1.0},
+              {
+                "_Type_": "Vec2",
+                "x": 0.419,
+                "y": 1.0},
+              {
+                "_Type_": "Vec2",
+                "x": 0.243,
+                "y": 1.0},
+              {
+                "_Type_": "Vec2",
+                "x": 1.0,
+                "y": 1.0},
+              {
+                "_Type_": "Vec2",
+                "x": 1.123,
+                "y": 0.625}],
+            "useLUT": false},
+          "rollCurve": {
+            "_Type_": "BezierCurve",
+            "points": [],
+            "useLUT": false}},
+        "decayStartTime": 0.088,
+        "minDecayTime": 0.9,
+        "maxDecayTime": 1.2,
+        "yawPitchRollDecayCurves": {
+          "_Type_": "SYawPitchRollCurves",
+          "yawCurve": {
+            "_Type_": "BezierCurve",
+            "points": [
+              {
+                "_Type_": "Vec2",
+                "x": -0.2041734,
+                "y": 0.9964204},
+              {
+                "_Type_": "Vec2",
+                "x": 0.0,
+                "y": 1.0},
+              {
+                "_Type_": "Vec2",
+                "x": 0.071,
+                "y": 1.023},
+              {
+                "_Type_": "Vec2",
+                "x": 0.127,
+                "y": 1.001},
+              {
+                "_Type_": "Vec2",
+                "x": 0.147,
+                "y": 0.994},
+              {
+                "_Type_": "Vec2",
+                "x": 0.167,
+                "y": 0.987},
+              {
+                "_Type_": "Vec2",
+                "x": 0.279,
+                "y": -0.033},
+              {
+                "_Type_": "Vec2",
+                "x": 0.423,
+                "y": -0.106},
+              {
+                "_Type_": "Vec2",
+                "x": 0.6941052,
+                "y": 0.1418113},
+              {
+                "_Type_": "Vec2",
+                "x": 0.786512,
+                "y": -0.001196728},
+              {
+                "_Type_": "Vec2",
+                "x": 1.0,
+                "y": 0.0},
+              {
+                "_Type_": "Vec2",
+                "x": 1.213488,
+                "y": 0.001196728}],
+            "useLUT": false},
+          "pitchCurve": {
+            "_Type_": "BezierCurve",
+            "points": [
+              {
+                "_Type_": "Vec2",
+                "x": -0.2041734,
+                "y": 0.9964204},
+              {
+                "_Type_": "Vec2",
+                "x": 0.0,
+                "y": 1.0},
+              {
+                "_Type_": "Vec2",
+                "x": 0.067,
+                "y": 0.973},
+              {
+                "_Type_": "Vec2",
+                "x": 0.169,
+                "y": 0.933},
+              {
+                "_Type_": "Vec2",
+                "x": 0.189,
+                "y": 0.926},
+              {
+                "_Type_": "Vec2",
+                "x": 0.209,
+                "y": 0.919},
+              {
+                "_Type_": "Vec2",
+                "x": 0.279,
+                "y": -0.033},
+              {
+                "_Type_": "Vec2",
+                "x": 0.423,
+                "y": -0.106},
+              {
+                "_Type_": "Vec2",
+                "x": 0.6941052,
+                "y": 0.1418113},
+              {
+                "_Type_": "Vec2",
+                "x": 0.786512,
+                "y": -0.001196728},
+              {
+                "_Type_": "Vec2",
+                "x": 1.0,
+                "y": 0.0},
+              {
+                "_Type_": "Vec2",
+                "x": 1.213488,
+                "y": 0.001196728}],
+            "useLUT": false},
+          "rollCurve": {
+            "_Type_": "BezierCurve",
+            "points": [],
+            "useLUT": false}},
+        "noiseCurves": {
+          "_Type_": "SAimRecoilNoiseCurves",
+          "yawNoiseMaxValue": 0.04,
+          "pitchNoiseMaxValue": 0.03,
+          "rollNoiseMaxValue": 0.0,
+          "yawPitchRollNoiseCurves": {
+            "_Type_": "SYawPitchRollCurves",
+            "yawCurve": {
+              "_Type_": "BezierCurve",
+              "points": [
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.008042895,
+                  "y": 0.8579546},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.0,
+                  "y": 1.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.17,
+                  "y": 1.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.14,
+                  "y": -1.04},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.1,
+                  "y": -1.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.68,
+                  "y": -1.04},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.23,
+                  "y": 0.67},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.23,
+                  "y": 1.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.23,
+                  "y": 1.3},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.52,
+                  "y": -1.36},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.52,
+                  "y": -1.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.52,
+                  "y": -0.73},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.5,
+                  "y": 0.97},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.55,
+                  "y": 1.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.61,
+                  "y": 1.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.05,
+                  "y": 1.01},
+                {
+                  "_Type_": "Vec2",
+                  "x": 1.0,
+                  "y": 1.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.9756211,
+                  "y": 1.293296}],
+              "useLUT": false},
+            "pitchCurve": {
+              "_Type_": "BezierCurve",
+              "points": [
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.03351206,
+                  "y": 0.6960227},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.0,
+                  "y": 1.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.7,
+                  "y": 1.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.0,
+                  "y": 1.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 1.0,
+                  "y": 1.0},
+                {
+                  "_Type_": "Vec2",
+                  "x": 0.7010724,
+                  "y": 0.9275568}],
+              "useLUT": false},
+            "rollCurve": {
+              "_Type_": "BezierCurve",
+              "points": [],
+              "useLUT": false}}}}},
+    "weaponProceduralBodyRecoil": {
+      "_Type_": "SWeaponProceduralBodyRecoilConfigDef",
+      "hipsPushForce": 0.05,
+      "hipsDampStrength": 5.0,
+      "hipsDampStrengthEnd": 3.0,
+      "spinePushForceFirst": 0.08,
+      "spinePushForce": 0.08,
+      "spineDampStrength": 2.0,
+      "spineDampStrengthEnd": 7.0},
+    "weaponProceduralHeadRecoil": {
+      "_Type_": "SWeaponProceduralHeadRecoilConfigDef",
+      "frequency": 15.0,
+      "smoothFactor": 5.0,
+      "frequencyNoiseFactor": 3.0,
+      "maxDistance": 5.0,
+      "phase": 1.0,
+      "translation": {
+        "_Type_": "Vec3",
+        "x": 100.0,
+        "y": 0.0,
+        "z": 0.0},
+      "translationNoise": 0.0,
+      "rotation": {
+        "_Type_": "Ang3",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0},
+      "rotationNoise": 0.0,
+      "usePerlinNoise": false,
+      "referenceSpeed": 1.0,
+      "minSpeed": 0.0,
+      "minScale": 0.0,
+      "maxSpeed": 0.0,
+      "maxScale": 0.0,
+      "curveRecoil": {
+        "_Type_": "SWeaponProceduralHeadRecoilCurveConfigDef",
+        "position": {
+          "_Type_": "SVecWithNoiseParams",
+          "offset": {
+            "_Type_": "Vec3",
+            "x": 0.12,
+            "y": -10.0,
+            "z": 2.0},
+          "noise": {
+            "_Type_": "SHeadRecoilNoiseParams",
+            "xNoise": 0.0,
+            "canXInvert": true,
+            "yNoise": 0.0,
+            "canYInvert": false,
+            "zNoise": 0.0,
+            "canZInvert": true}},
+        "rotation": {
+          "_Type_": "SVecWithNoiseParams",
+          "offset": {
+            "_Type_": "Vec3",
+            "x": 8.0,
+            "y": 9.0,
+            "z": 0.9},
+          "noise": {
+            "_Type_": "SHeadRecoilNoiseParams",
+            "xNoise": 0.03,
+            "canXInvert": false,
+            "yNoise": 0.03,
+            "canYInvert": true,
+            "zNoise": 0.03,
+            "canZInvert": true}},
+        "curves": {
+          "_Type_": "SAmplitudeFreqencyDecayCurves",
+          "frequencyDecayCurve": {
+            "_Type_": "BezierCurve",
+            "points": [
+              {
+                "_Type_": "Vec2",
+                "x": -0.2869917,
+                "y": 1.005126},
+              {
+                "_Type_": "Vec2",
+                "x": 0.0,
+                "y": 1.0},
+              {
+                "_Type_": "Vec2",
+                "x": 0.2869917,
+                "y": 0.9948741},
+              {
+                "_Type_": "Vec2",
+                "x": 0.6430563,
+                "y": -0.01142045},
+              {
+                "_Type_": "Vec2",
+                "x": 1.0,
+                "y": 0.0},
+              {
+                "_Type_": "Vec2",
+                "x": 1.348472,
+                "y": -0.008806818}],
+            "useLUT": false},
+          "amplitudeDecayCurve": {
+            "_Type_": "BezierCurve",
+            "points": [
+              {
+                "_Type_": "Vec2",
+                "x": -0.4224983,
+                "y": 0.9427056},
+              {
+                "_Type_": "Vec2",
+                "x": 0.0,
+                "y": 1.0},
+              {
+                "_Type_": "Vec2",
+                "x": 0.455635,
+                "y": 1.02059},
+              {
+                "_Type_": "Vec2",
+                "x": 0.36864,
+                "y": -0.04656},
+              {
+                "_Type_": "Vec2",
+                "x": 0.46864,
+                "y": -0.04656},
+              {
+                "_Type_": "Vec2",
+                "x": 0.56864,
+                "y": -0.04656},
+              {
+                "_Type_": "Vec2",
+                "x": 0.5102674,
+                "y": 0.03497597},
+              {
+                "_Type_": "Vec2",
+                "x": 1.0,
+                "y": 0.0},
+              {
+                "_Type_": "Vec2",
+                "x": 1.489733,
+                "y": -0.03497597}],
+            "useLUT": false}},
+        "headRecoilTime": 0.4,
+        "frequency": 12.0,
+        "smoothingSpeed": 12.0}}}}

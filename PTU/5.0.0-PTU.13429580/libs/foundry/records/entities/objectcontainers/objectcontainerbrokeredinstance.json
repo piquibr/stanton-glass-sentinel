@@ -1,0 +1,32 @@
+{
+  "_RecordName_": "EntityClassDefinition.ObjectContainerBrokeredInstance",
+  "_RecordId_": "7d6a42d7-d637-4895-a6dc-17d42637bcb4",
+  "_RecordTag_": "CGP5",
+  "_RecordValue_": {
+    "_Type_": "EntityClassDefinition",
+    "Category": "Default",
+    "Icon": "Default.bmp",
+    "Invisible": false,
+    "BBoxSelection": false,
+    "defaultEditorColor": {
+      "_Type_": "RGB",
+      "r": 1.0,
+      "g": 1.0,
+      "b": 0.0},
+    "entityDensityClass": null,
+    "tags": [],
+    "StaticEntityClassData": [],
+    "Components": [
+      {
+        "_Type_": "SOCInstanceComponentParams",
+        "slots": [
+          {
+            "_Type_": "SOCInstanceSlot",
+            "objectContainerRef": ""}],
+        "rulesConfig": "file://./../../../../../libs/foundry/records/soo2_test.json"},
+      {
+        "_Type_": "SObjectContainerComponentParams",
+        "objectContainer": ""},
+      {
+        "_Type_": "BrokeredInstanceParams",
+        "playerEjectTimerLength": 5.0}]}}

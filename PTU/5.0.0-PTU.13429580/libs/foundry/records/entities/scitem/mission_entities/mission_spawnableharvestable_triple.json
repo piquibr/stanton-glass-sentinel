@@ -1,0 +1,44 @@
+{
+  "_RecordName_": "EntityClassDefinition.Mission_SpawnableHarvestable_Triple",
+  "_RecordId_": "294e7e7a-0242-48fc-9500-903269406b54",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "EntityClassDefinition",
+    "Category": "Default",
+    "Icon": "Default.bmp",
+    "Invisible": false,
+    "BBoxSelection": false,
+    "defaultEditorColor": {
+      "_Type_": "RGB",
+      "r": 1.0,
+      "g": 1.0,
+      "b": 0.0},
+    "entityDensityClass": null,
+    "tags": [
+      {
+        "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.00ead468-9073-485b-a6df-ca6b94053603",
+        "_RecordId_": "00ead468-9073-485b-a6df-ca6b94053603"},
+      {
+        "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.c08564a2-68d2-4eb1-903b-e3c3ecf12ac1",
+        "_RecordId_": "c08564a2-68d2-4eb1-903b-e3c3ecf12ac1"},
+      {
+        "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.11fd415d-f7ac-4958-96c7-b0519db4acd7",
+        "_RecordId_": "11fd415d-f7ac-4958-96c7-b0519db4acd7"},
+      {
+        "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.dab1859b-5683-4764-a116-d16528dc62ee",
+        "_RecordId_": "dab1859b-5683-4764-a116-d16528dc62ee"},
+      {
+        "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.87d3f72d-d5de-4da3-90a5-f5ec30da297d",
+        "_RecordId_": "87d3f72d-d5de-4da3-90a5-f5ec30da297d"}],
+    "StaticEntityClassData": [],
+    "Components": [
+      {
+        "_Type_": "SObjectContainerComponentParams",
+        "objectContainer": "ObjectContainers/PU/design/SpawnableHarvestable/spawnableharvestable_triple.socpak"},
+      {
+        "_Type_": "SubsumptionMissionLinkComponentParams"}]}}

@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "SReputationStandingParams.ReputationStanding_Hauling_Rank5",
+  "_RecordId_": "120d179a-d3d1-464a-9391-160358abf60f",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "SReputationStandingParams",
+    "name": "Delivery_Rank5",
+    "description": "desc",
+    "displayName": "@RepStanding_TransportGuild_Rank5",
+    "perkDescription": "@blank_space",
+    "icon": "UI/Textures/Vector/MobiGlas/App_ReputationManager/icon_reputation_generic_Rank5.svg",
+    "missionBoardIcon": "UI/Textures/Starchitect/Boards/Starchitect_FactionRank5.svg",
+    "minReputation": 7400,
+    "driftReputation": 0,
+    "driftTimeHours": 24.0,
+    "gated": false}}

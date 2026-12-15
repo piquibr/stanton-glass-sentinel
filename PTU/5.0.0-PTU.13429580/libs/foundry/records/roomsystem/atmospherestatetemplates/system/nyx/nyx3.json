@@ -1,0 +1,14 @@
+{
+  "_RecordName_": "AtmosphereStateTemplate.Nyx3",
+  "_RecordId_": "1d2f8ddc-b5d1-46a6-94a9-b0e3290bbbe0",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "AtmosphereStateTemplate",
+    "state": {
+      "_Type_": "AtmosphereStateTemplateInternal",
+      "pressureMod": "Override",
+      "pressure": 7.0,
+      "temperatureMod": "Override",
+      "temperature": 288.15,
+      "humidityMod": "Override",
+      "humidity": 0.5}}}

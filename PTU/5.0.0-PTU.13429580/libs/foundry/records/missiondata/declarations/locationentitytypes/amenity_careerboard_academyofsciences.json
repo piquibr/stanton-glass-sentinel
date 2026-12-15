@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Amenity_CareerBoard_AcademyOfSciences",
+  "_RecordId_": "beac774f-6a5e-4a3d-bed3-7e68ade8e830",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.1056d2a3-6156-4bc7-a812-0406354bd5bb",
+          "_RecordId_": "1056d2a3-6156-4bc7-a812-0406354bd5bb"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": null}}

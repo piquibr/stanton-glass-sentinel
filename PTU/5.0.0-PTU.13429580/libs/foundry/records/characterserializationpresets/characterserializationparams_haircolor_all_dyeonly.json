@@ -1,0 +1,74 @@
+{
+  "_RecordName_": "CharacterSerializationSettingsPreset.CharacterSerializationParams_HairColor_All_DyeOnly",
+  "_RecordId_": "ea08342b-4b5f-4f8a-9d9d-712e08761213",
+  "_RecordTag_": "Character",
+  "_RecordValue_": {
+    "_Type_": "CharacterSerializationSettingsPreset",
+    "modelTag": false,
+    "voiceTag": false,
+    "dna": false,
+    "loadout": false,
+    "customizationLoadoutOnly": false,
+    "fullLoadout": false,
+    "specifyLoadoutPorts": false,
+    "materials": true,
+    "fullMaterials": false,
+    "decals": false,
+    "materialSettings": [
+      {
+        "_Type_": "SCharacterSerializationMaterialsSettingsPreset",
+        "attachmentName": "hair_itemport_skinitemport",
+        "shaderParamsToExport": [
+          "BaseTintColor",
+          "DyeColor",
+          "DyeAmount",
+          "DyeFadeout",
+          "DyePigmentVariation",
+          "DyeShift"],
+        "textureSlotsToExport": [],
+        "includeMaterialGUID": false,
+        "subMaterials": [
+          0]},
+      {
+        "_Type_": "SCharacterSerializationMaterialsSettingsPreset",
+        "attachmentName": "beard_itemport_skinitemport",
+        "shaderParamsToExport": [
+          "BaseTintColor",
+          "DyeColor",
+          "DyeAmount",
+          "DyeFadeout",
+          "DyePigmentVariation",
+          "DyeShift"],
+        "textureSlotsToExport": [],
+        "includeMaterialGUID": false,
+        "subMaterials": [
+          0]},
+      {
+        "_Type_": "SCharacterSerializationMaterialsSettingsPreset",
+        "attachmentName": "eyebrow_itemport_skinitemport",
+        "shaderParamsToExport": [
+          "BaseTintColor",
+          "DyeColor",
+          "DyeAmount",
+          "DyeFadeout",
+          "DyePigmentVariation",
+          "DyeShift"],
+        "textureSlotsToExport": [],
+        "includeMaterialGUID": false,
+        "subMaterials": [
+          0]},
+      {
+        "_Type_": "SCharacterSerializationMaterialsSettingsPreset",
+        "attachmentName": "stubble_itemport_skinitemport",
+        "shaderParamsToExport": [
+          "BaseTintColor",
+          "DyeColor",
+          "DyeAmount",
+          "DyeFadeout",
+          "DyePigmentVariation",
+          "DyeShift"],
+        "textureSlotsToExport": [],
+        "includeMaterialGUID": false,
+        "subMaterials": [
+          0]}],
+    "loadoutPorts": []}}

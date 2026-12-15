@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LoadoutKit.DRAK_Vulture_Longhorn_Orange_Grey",
+  "_RecordId_": "07d9dc0b-a94a-45bb-a237-86ffd93b5546",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LoadoutKit",
+    "name": "@item_NameVulture_Paint_Longhorn",
+    "description": "@item_DescVulture_Paint_Longhorn",
+    "loadout": {
+      "_Type_": "SItemPortLoadoutManualParams",
+      "WearRange": null,
+      "DirtRange": null,
+      "SkipInventoryItemsOnMissionEntities": false,
+      "InventoryItems": [],
+      "entries": [
+        {
+          "_Type_": "SItemPortLoadoutEntryParams",
+          "itemPortName": "hardpoint_paint",
+          "entityClassName": "",
+          "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/paints/paint_vulture_longhorn_orange_grey.json",
+          "inventoryContainer": null,
+          "loadout": null}]}}}
