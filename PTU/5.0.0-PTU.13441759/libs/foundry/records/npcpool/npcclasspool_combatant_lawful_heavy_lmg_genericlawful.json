@@ -1,0 +1,11 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Lawful_Heavy_LMG_GenericLawful",
+  "_RecordId_": "a1a7aec4-b3b8-40fd-bbba-a77de51f7466",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_lawful_heavy_lmg_genericlawful.json"}]}}

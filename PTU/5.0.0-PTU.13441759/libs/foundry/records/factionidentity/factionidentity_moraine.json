@@ -1,0 +1,20 @@
+{
+  "_RecordName_": "FactionIdentity.FactionIdentity_Moraine",
+  "_RecordId_": "aeedb1e5-0a43-4307-a23d-9953d9a62469",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "FactionIdentity",
+    "name": "@LOC_UNINITIALIZED",
+    "description": "@LOC_EMPTY",
+    "factionTag": {
+      "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+      "_RecordName_": "Tag.ca21013f-3388-47e1-94e5-53dbfb677b9a",
+      "_RecordId_": "ca21013f-3388-47e1-94e5-53dbfb677b9a"},
+    "factionRef": "file://./../../../../libs/foundry/records/factions/faction_unlawful_moraine.json",
+    "securityNetworkRef": "file://./../../../../libs/foundry/records/lawsystem/securitynetwork/manifests/snm_faction_unlawful_moraine.json",
+    "encounterPresetWeights": [
+      {
+        "_Type_": "EncounterPresetWeight",
+        "encounterPreset": "CombatEasy",
+        "weight": 1.0}],
+    "lootPoolThemeTags": []}}

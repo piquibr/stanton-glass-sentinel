@@ -1,0 +1,15 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_NonCombatant_Logistics_MidWealth_GenericLawful",
+  "_RecordId_": "470830d5-5200-4944-8b96-9ea483bcca2e",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_male_midwealth_logistics_genericlawful.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_female_midwealth_logistics_genericlawful.json"}]}}

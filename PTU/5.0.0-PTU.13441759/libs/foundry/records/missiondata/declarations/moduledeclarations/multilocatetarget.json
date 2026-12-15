@@ -1,0 +1,33 @@
+{
+  "_RecordName_": "ModuleDeclaration.MultiLocateTarget",
+  "_RecordId_": "b1c9bc20-9d6c-444e-8e85-09dcf224fe55",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "ModuleDeclaration",
+    "module": "Libs/Subsumption/Missions/PU/Modules/LocateHVT/LocateHVT.xml",
+    "moduleType": {
+      "_Type_": "ModuleDeclarationType_Mission",
+      "requiredLocationModules": [],
+      "requiredResourceSlot": null,
+      "pausesLocationNPCAutospawns": false},
+    "locationEntities": [
+      {
+        "_Pointer_": "ptr:1",
+        "_Type_": "ModuleLocationEntities_Static",
+        "debugName": "Terminal",
+        "requiredForInit": true,
+        "optional": false,
+        "acquiringStrategy": {
+          "_Type_": "ModuleLocationEntitiesAcquiringStrategy_ExactCount",
+          "count": 3},
+        "entityDeclarations": [
+          "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationentitytypes/interactable_terminal_datalocation.json"]}],
+    "properties": [],
+    "spawnedEntities": [],
+    "declaredObjectives": [],
+    "declaredVariables": [
+      {
+        "_Type_": "VariableDeclaration_LocationEntities",
+        "subsumptionVariableName": "Terminal_BP",
+        "locationEntities": [
+          "_PointsTo_:ptr:1"]}]}}

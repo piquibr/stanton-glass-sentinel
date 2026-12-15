@@ -1,0 +1,32 @@
+{
+  "_RecordName_": "AutoSpawn.AutoSpawn_Single_Admin",
+  "_RecordId_": "883b2a26-2510-4e91-8824-413b55a7930e",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawn",
+    "autoSpawnData": {
+      "_Type_": "AutoSpawnData",
+      "class": {
+        "_Type_": "AutoSpawnArchetype",
+        "archetype": [
+          {
+            "_Type_": "NPCArchetypeWeight",
+            "weight": 1.0,
+            "record": "file://./../../../../libs/foundry/records/npcpool/npcarchetype_worker.json"}]},
+      "identity": null,
+      "initialActivity": "Admin",
+      "onSpawnAssignment": null,
+      "minGroupSize": 1,
+      "maxGroupSize": 1,
+      "maxConcurrentSpawns": 1,
+      "maxSpawns": -1,
+      "minSpawnDelay": 600.0,
+      "maxSpawnDelay": 600.0,
+      "inventoryItems": [],
+      "entityTags": {
+        "_Type_": "TagList",
+        "tags": [
+          {
+            "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.9beec06d-3092-40c1-888a-1e79f2dd9cfd",
+            "_RecordId_": "9beec06d-3092-40c1-888a-1e79f2dd9cfd"}]}}}}

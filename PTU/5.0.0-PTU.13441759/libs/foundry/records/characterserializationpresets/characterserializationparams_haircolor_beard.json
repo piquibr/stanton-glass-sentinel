@@ -1,0 +1,52 @@
+{
+  "_RecordName_": "CharacterSerializationSettingsPreset.CharacterSerializationParams_HairColor_Beard",
+  "_RecordId_": "1207725a-b718-480b-82e1-ffb0e839bbfb",
+  "_RecordTag_": "Character",
+  "_RecordValue_": {
+    "_Type_": "CharacterSerializationSettingsPreset",
+    "modelTag": false,
+    "voiceTag": false,
+    "dna": false,
+    "loadout": false,
+    "customizationLoadoutOnly": false,
+    "fullLoadout": false,
+    "specifyLoadoutPorts": false,
+    "materials": true,
+    "fullMaterials": false,
+    "decals": false,
+    "materialSettings": [
+      {
+        "_Type_": "SCharacterSerializationMaterialsSettingsPreset",
+        "attachmentName": "beard_itemport_skinitemport",
+        "shaderParamsToExport": [
+          "BaseTintColor",
+          "DyeColor",
+          "DyeAmount",
+          "DyeFadeout",
+          "BaseMelanin",
+          "BaseMelaninRedness",
+          "DyePigmentVariation",
+          "BaseMelaninVariation",
+          "DyeShift"],
+        "textureSlotsToExport": [],
+        "includeMaterialGUID": false,
+        "subMaterials": [
+          0]},
+      {
+        "_Type_": "SCharacterSerializationMaterialsSettingsPreset",
+        "attachmentName": "stubble_itemport_skinitemport",
+        "shaderParamsToExport": [
+          "BaseTintColor",
+          "DyeColor",
+          "DyeAmount",
+          "DyeFadeout",
+          "BaseMelanin",
+          "BaseMelaninRedness",
+          "DyePigmentVariation",
+          "BaseMelaninVariation",
+          "DyeShift"],
+        "textureSlotsToExport": [],
+        "includeMaterialGUID": false,
+        "subMaterials": [
+          0]}],
+    "loadoutPorts": []}}

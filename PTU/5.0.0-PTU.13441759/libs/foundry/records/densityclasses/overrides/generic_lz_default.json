@@ -1,0 +1,55 @@
+{
+  "_RecordName_": "SEntityDensityClassOverridesRecord.Generic_LZ_Default",
+  "_RecordId_": "c9d1ecbe-82d2-4a24-9bac-e87d31e4d73c",
+  "_RecordTag_": "TechDesign",
+  "_RecordValue_": {
+    "_Type_": "SEntityDensityClassOverridesRecord",
+    "overrides": {
+      "_Type_": "SEntityDensityClassOverridesManual",
+      "defaults": null,
+      "densityClassLifetimeOverrides": [
+        {
+          "_Type_": "SDensityClassLifetimeOverrideEntry",
+          "densityClass": "file://./../../../../../libs/foundry/records/densityclasses/spaceshipdensityclass.json",
+          "lifetimeOverride": {
+            "_Type_": "TimeValue_Partitioned",
+            "days": 0,
+            "hours": 2,
+            "minutes": 0,
+            "seconds": 0.0}},
+        {
+          "_Type_": "SDensityClassLifetimeOverrideEntry",
+          "densityClass": "file://./../../../../../libs/foundry/records/densityclasses/groundvehiclesdensityclass.json",
+          "lifetimeOverride": {
+            "_Type_": "TimeValue_Partitioned",
+            "days": 0,
+            "hours": 2,
+            "minutes": 0,
+            "seconds": 0.0}},
+        {
+          "_Type_": "SDensityClassLifetimeOverrideEntry",
+          "densityClass": "file://./../../../../../libs/foundry/records/densityclasses/cargocommoditiesdensityclass.json",
+          "lifetimeOverride": {
+            "_Type_": "TimeValue_Partitioned",
+            "days": 0,
+            "hours": 2,
+            "minutes": 0,
+            "seconds": 0.0}},
+        {
+          "_Type_": "SDensityClassLifetimeOverrideEntry",
+          "densityClass": "file://./../../../../../libs/foundry/records/densityclasses/debrisdensityclass.json",
+          "lifetimeOverride": {
+            "_Type_": "TimeValue_Partitioned",
+            "days": 0,
+            "hours": 1,
+            "minutes": 0,
+            "seconds": 0.0}},
+        {
+          "_Type_": "SDensityClassLifetimeOverrideEntry",
+          "densityClass": "file://./../../../../../libs/foundry/records/densityclasses/corpsedensityclass.json",
+          "lifetimeOverride": {
+            "_Type_": "TimeValue_Partitioned",
+            "days": 0,
+            "hours": 0,
+            "minutes": 10,
+            "seconds": 0.0}}]}}}

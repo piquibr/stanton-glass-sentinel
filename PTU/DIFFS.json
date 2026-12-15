@@ -3,6 +3,22 @@
   "canal": "PTU",
   "versoes": [
     {
+      "versao": "5.0.0-PTU.13441759",
+      "de": "5.0.0-PTU.13429580",
+      "changelist": "13441759",
+      "build": "5.0.205.6879",
+      "data_build": "Tue Dec 15 2026",
+      "gerado": "2026-12-15T22:42:52Z",
+      "totais": {
+        "novos": 1,
+        "removidos": 0,
+        "alterados": 575,
+        "mudancas_comuns": 9,
+        "registros_com_mudanca_propria": 35,
+        "arquivos_git": 578
+      }
+    },
+    {
       "versao": "5.0.0-PTU.13429580",
       "de": "5.0.0-PTU.13416434",
       "changelist": "13429580",

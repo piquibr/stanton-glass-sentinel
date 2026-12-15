@@ -1,0 +1,26 @@
+{
+  "_RecordName_": "LootThemeRecord.Theme_Event_NoEvent",
+  "_RecordId_": "c1efef20-1f71-4d31-adee-dab5911d57f7",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "LootThemeRecord",
+    "theme": {
+      "_Type_": "LootTheme_Manual",
+      "tags": {
+        "_Type_": "TagList",
+        "tags": [
+          {
+            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.8b494c6f-d29d-41ee-8c84-e85b62f55669",
+            "_RecordId_": "8b494c6f-d29d-41ee-8c84-e85b62f55669"}]},
+      "poolFilters": {
+        "_Type_": "PoolFilter_Sequence",
+        "filters": [
+          {
+            "_Type_": "PoolFilterInstance",
+            "name": "Remove all events",
+            "mode": "Cumulative",
+            "filter": {
+              "_Type_": "PoolFilter_RecordRef",
+              "filterRecord": "file://./../../../../../../libs/foundry/records/lootgeneration/filters/v3poolfilter_noevent.json"}}]},
+      "secondaryChoices": []}}}

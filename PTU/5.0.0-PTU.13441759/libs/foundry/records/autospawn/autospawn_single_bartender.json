@@ -1,0 +1,28 @@
+{
+  "_RecordName_": "AutoSpawn.AutoSpawn_Single_Bartender",
+  "_RecordId_": "b082a5d9-9336-4210-b68a-876cfe74afa2",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawn",
+    "autoSpawnData": {
+      "_Type_": "AutoSpawnData",
+      "class": {
+        "_Type_": "AutoSpawnArchetype",
+        "archetype": [
+          {
+            "_Type_": "NPCArchetypeWeight",
+            "weight": 1.0,
+            "record": "file://./../../../../libs/foundry/records/npcpool/npcarchetype_bartender.json"}]},
+      "identity": null,
+      "initialActivity": "Leisure",
+      "onSpawnAssignment": null,
+      "minGroupSize": 1,
+      "maxGroupSize": 1,
+      "maxConcurrentSpawns": 1,
+      "maxSpawns": -1,
+      "minSpawnDelay": 600.0,
+      "maxSpawnDelay": 600.0,
+      "inventoryItems": [],
+      "entityTags": {
+        "_Type_": "TagList",
+        "tags": []}}}}

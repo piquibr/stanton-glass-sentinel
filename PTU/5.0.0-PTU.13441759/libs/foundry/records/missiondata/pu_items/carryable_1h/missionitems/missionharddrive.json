@@ -1,0 +1,35 @@
+{
+  "_RecordName_": "MissionItem.MissionHardDrive",
+  "_RecordId_": "4104291d-7320-4571-8751-ed5282812b6d",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "MissionItem",
+    "tags": [
+      {
+        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.0e144556-3eba-4e39-88eb-d5ece1ecf96d",
+        "_RecordId_": "0e144556-3eba-4e39-88eb-d5ece1ecf96d"},
+      {
+        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.c08564a2-68d2-4eb1-903b-e3c3ecf12ac1",
+        "_RecordId_": "c08564a2-68d2-4eb1-903b-e3c3ecf12ac1"},
+      {
+        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.5e11a544-7fea-4160-b2bf-98c6cf9ee9df",
+        "_RecordId_": "5e11a544-7fea-4160-b2bf-98c6cf9ee9df"},
+      {
+        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.e050ac0a-324e-4350-a9bb-ea098c31eb83",
+        "_RecordId_": "e050ac0a-324e-4350-a9bb-ea098c31eb83"}],
+    "stringVariants": {
+      "_Type_": "MissionStringVariants",
+      "variants": [
+        {
+          "_Type_": "MissionStringVariant",
+          "tag": {
+            "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.0130de18-97e2-4d4c-9bb1-3e7ef5fd0490",
+            "_RecordId_": "0130de18-97e2-4d4c-9bb1-3e7ef5fd0490"},
+          "string": "@DataDownload_obj_marker_01b"}]},
+    "weighting": 1.0,
+    "entityClass": "file://./../../../../../../../libs/foundry/records/entities/scitem/consumables/delving/fps_consumable_harddrive_generic.json"}}

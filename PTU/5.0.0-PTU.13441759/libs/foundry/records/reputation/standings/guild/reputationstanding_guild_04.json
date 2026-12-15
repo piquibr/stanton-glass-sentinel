@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "SReputationStandingParams.ReputationStanding_Guild_04",
+  "_RecordId_": "10926127-883c-4061-a19a-668b9f57d358",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "SReputationStandingParams",
+    "name": "ReputationStanding_Guild_04",
+    "description": "desc",
+    "displayName": "@RepScope_Contractor_Rank4",
+    "perkDescription": "@blank_space",
+    "icon": "UI/Textures/Vector/MobiGlas/App_ReputationManager/icon_reputation_generic_Rank4.svg",
+    "missionBoardIcon": "UI/Textures/Starchitect/Boards/Starchitect_FactionRank4.svg",
+    "minReputation": 3750,
+    "driftReputation": 0,
+    "driftTimeHours": 0.0,
+    "gated": false}}

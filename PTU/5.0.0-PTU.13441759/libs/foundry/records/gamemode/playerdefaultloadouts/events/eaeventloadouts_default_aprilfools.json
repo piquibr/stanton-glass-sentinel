@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "SEAGlobalEventLoadouts.EAEventLoadouts_Default_AprilFools",
+  "_RecordId_": "8655db80-4f8a-4f8b-aaca-27f89012574f",
+  "_RecordTag_": "CGP5",
+  "_RecordValue_": {
+    "_Type_": "SEAGlobalEventLoadouts",
+    "loadouts": [
+      null,
+      null,
+      null,
+      "file://./../../../../../../libs/foundry/records/gamemode/playerdefaultloadouts/events/aprilfools.json",
+      null,
+      null,
+      null,
+      null,
+      null,
+      "file://./../../../../../../libs/foundry/records/gamemode/playerdefaultloadouts/events/skeleton.json",
+      null,
+      "file://./../../../../../../libs/foundry/records/gamemode/playerdefaultloadouts/events/holidayspirit.json",
+      null,
+      null,
+      null]}}

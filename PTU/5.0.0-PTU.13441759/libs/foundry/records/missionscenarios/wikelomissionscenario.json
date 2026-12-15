@@ -1,0 +1,18 @@
+{
+  "_RecordName_": "MissionScenario.WikeloMissionScenario",
+  "_RecordId_": "6f61c7d4-9b40-4d1f-9572-7b3f737432f8",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "MissionScenario",
+    "name": "WikeloMissionScenario",
+    "description": "Start this scenario to activate any missions that are gated behind a wikelo scenario",
+    "variables": [],
+    "cycles": [],
+    "schedule": {
+      "_Type_": "MissionScenarioSchedule",
+      "enabled": false,
+      "start_constraint": null,
+      "end_constraint": null,
+      "recurrence": null},
+    "auto_create": true,
+    "track_progress": true}}

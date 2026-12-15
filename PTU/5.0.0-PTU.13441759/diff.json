@@ -1,0 +1,1848 @@
+{
+  "esquema": 1,
+  "canal": "PTU",
+  "de": {
+    "versao": "5.0.0-PTU.13429580",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13429580",
+      "pasta": "PTU/5.0.0-PTU.13429580",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.204.60236",
+        "BuildDateStamp": "Mon Dec 14 2026",
+        "BuildId": "5051a443-20ea-4bfd-9067-0bb2f155a0e1",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": "13189109"
+      },
+      "data_p4k": {
+        "bytes": 168167411712,
+        "modificado": "2026-12-15 09:25 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-15",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66663,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3414332670
+      }
+    }
+  },
+  "para": {
+    "versao": "5.0.0-PTU.13441759",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13441759",
+      "pasta": "PTU/5.0.0-PTU.13441759",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.205.6879",
+        "BuildDateStamp": "Tue Dec 15 2026",
+        "BuildId": "74809818-4ce5-401c-a84f-a41f8aa887f5",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": ""
+      },
+      "data_p4k": {
+        "bytes": 168176623616,
+        "modificado": "2026-12-15 23:27 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-15",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66664,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3414065800
+      }
+    }
+  },
+  "gerado": "2026-12-15T22:42:52Z",
+  "totais": {
+    "novos": 1,
+    "removidos": 0,
+    "alterados": 575,
+    "mudancas_comuns": 9,
+    "registros_com_mudanca_propria": 35,
+    "arquivos_git": 578
+  },
+  "categorias": [
+    {
+      "categoria": "entities/scitem",
+      "novos": 1,
+      "removidos": 0,
+      "alterados": 486
+    },
+    {
+      "categoria": "entities/spaceships",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 76
+    },
+    {
+      "categoria": "entities",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 3
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 2
+    },
+    {
+      "categoria": "mining",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 2
+    },
+    {
+      "categoria": "entitlementpolicies",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "gamemode",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "interactionconditions",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "inventorycontainers",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "level/frontend",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    }
+  ],
+  "novos": [
+    {
+      "arquivo": "defaultmfdviewlist_noweapon",
+      "categoria": "entities/scitem"
+    }
+  ],
+  "removidos": [],
+  "comuns": [
+    {
+      "categoria": "entities/scitem",
+      "n": 274,
+      "mudanca": {
+        "c": "_RecordValue_.Components[IFCSParams].turbulenceParams.cloudDensityTurbulenceAmplitude",
+        "t": "~",
+        "de": 200.0,
+        "para": 5.0
+      },
+      "exemplos": [
+        "Avenger Stalker Standard Flight Blade",
+        "Avenger Stalker PHB Flight Blade",
+        "Avenger Stalker TSB Flight Blade",
+        "Avenger Titan Standard Flight Blade",
+        "Avenger Titan PHB Flight Blade",
+        "Avenger Titan TSB Flight Blade",
+        "Avenger Warlock Standard Flight Blade",
+        "Avenger Warlock PHB Flight Blade",
+        "Avenger Warlock TSB Flight Blade",
+        "Engine On",
+        "Gladius Standard Flight Blade",
+        "Gladius PHB Flight Blade",
+        "Gladius TSB Flight Blade",
+        "Gladius Standard Flight Blade",
+        "Gladius Standard Flight Blade",
+        "Hammerhead Standard Flight Blade",
+        "Hammerhead PHB Flight Blade",
+        "Hammerhead TSB Flight Blade",
+        "Hammerhead Standard Flight Blade",
+        "Engine On",
+        "Engine On",
+        "Engine On",
+        "Redeemer Standard Flight Blade",
+        "Redeemer PHB Flight Blade",
+        "Redeemer TSB Flight Blade",
+        "Engine On",
+        "Engine On",
+        "Engine On",
+        "Engine On",
+        "Engine On",
+        "Engine On",
+        "Engine On",
+        "Engine On",
+        "Engine On",
+        "Engine On",
+        "Engine On",
+        "Engine On",
+        "Arrow Standard Flight Blade",
+        "Arrow PHB Flight Blade",
+        "Arrow TSB Flight Blade"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 74,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_fuel_port].Flags",
+        "t": "~",
+        "de": "dockingport1",
+        "para": "dockingport1 $uneditable"
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 56,
+      "mudanca": {
+        "c": "_RecordValue_.StaticEntityClassData[ThrusterMFXEntityParams].customEffect",
+        "t": "~",
+        "de": "Ships_Surface_Effects_S2",
+        "para": "Ships_Surface_Effects_S1"
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 33,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+        "t": "~",
+        "de": 25.0,
+        "para": 50.0
+      },
+      "exemplos": [
+        "Spark I-G Missile",
+        "Pioneer I-G Missile",
+        "TaskForce I-G Missile",
+        "Marksman I-G Missile",
+        "Tempest II-G Missile",
+        "StrikeForce II-G Missile",
+        "Dominator II-G Missile",
+        "Ignite II-G Missile",
+        "Viper III-G Missile",
+        "Assailant IV-G Missile",
+        "Pathfinder IV-G Missile",
+        "Spark I Missile",
+        "Pioneer I Missile",
+        "TaskForce I Missile",
+        "Marksman I Missile",
+        "'Arrow' I Missile",
+        "Tempest II Missile",
+        "Tempest II Missile",
+        "Tempest II Missile",
+        "Tempest II Missile",
+        "StrikeForce II Missile",
+        "Dominator II Missile",
+        "Ignite II Missile",
+        "Rattler II Missile",
+        "'Bullet' II Missile",
+        "Arrester III Missile",
+        "Thunderbolt III Missile",
+        "Viper III Missile",
+        "'Chaos' III Missile",
+        "Assailant IV Missile",
+        "Raptor IV Missile",
+        "Pathfinder IV Missile",
+        "'Dragon' IV Missile"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 30,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.SharedInteractions[place].conditionList.conditionToHideParams[]",
+        "t": "+",
+        "para": "{\"_Type_\":\"InteractionConditionNOT\"}"
+      },
+      "exemplos": [
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 29,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[$slot_1].RequiredPortTags",
+        "t": "~",
+        "de": "MissionQuestItem",
+        "para": ""
+      },
+      "exemplos": [
+        "invisibleitemport_s10_turret_advocacy",
+        "invisibleitemport_s10_turret_psec_yaw180",
+        "invisibleitemport_s10_turret_psec_yaw180_l",
+        "invisibleitemport_s10_turret_psec_yaw180_l_nomissiles",
+        "invisibleitemport_s10_turret_psec_yaw180_nomissiles",
+        "invisibleitemport_s10_turret_psec_yaw180_r",
+        "invisibleitemport_s10_turret_psec_yaw180_r_nomissiles",
+        "invisibleitemport_s10_turret_securitynetwork_nomissiles",
+        "invisibleitemport_s10_turret_securitynetwork_respawnonstream",
+        "invisibleitemport_s10_turret_securitynetwork_respawnontimer",
+        "invisibleitemport_s4_turret_advocacy",
+        "invisibleitemport_s4_turret_advocacy_norespawn",
+        "invisibleitemport_s4_turret_securitynetwork_respawnonstream",
+        "invisibleitemport_s4_turret_securitynetwork_respawnontimer",
+        "invisibleitemport_s5_turret_missile_psec",
+        "invisibleitemport_s5_turret_missile_psec_norespawn",
+        "invisibleitemport_s5_turret_missile_securitynetwork_respawnonstream",
+        "invisibleitemport_s5_turret_missile_securitynetwork_respawnontimer",
+        "invisibleitemport_s6_orbitalsentry_securitynetwork_respawnonstream",
+        "invisibleitemport_s6_orbitalsentry_securitynetwork_respawnontimer",
+        "invisibleitemport_turret_automated_energy_balancingsize1_pu_securitynetwork",
+        "invisibleitemport_turret_automated_energy_balancingsize3_pu_securitynetwork",
+        "invisibleitemport_turret_automated_energy_balancingsize6_pu_securitynetwork",
+        "invisibleitemport_turret_automated_taln_aa_ground_missile_destructible_securitynetwork_super",
+        "invisibleitemport_turretspawner_behr_s10_ground_destructible_psectoninetails_crusader",
+        "invisibleitemport_turretspawner_kbar_aa_ground_destructible_pu_hos_outpost",
+        "invisibleitemport_turretspawner_kbar_aa_ground_destructible_pu_psectoninetails",
+        "invisibleitemport_turretspawner_taln_aa_ground_missiles_destructible_psectoninetails_crusader",
+        "invisibleitemport_turretspawner_taln_aa_ground_missiles_destructible_pyrooutposts"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 21,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+        "t": "~",
+        "de": 667.0,
+        "para": 1334.0
+      },
+      "exemplos": [
+        "Argos IX-G Torpedo",
+        "Seeker IX-G Torpedo",
+        "Typhoon IX-G Torpedo",
+        "Argos IX Torpedo",
+        "misl_s09_cs_taln_argos_2",
+        "Seeker IX Torpedo",
+        "Typhoon IX Torpedo",
+        "EX-T10-CS \"Executor\" Torpedo",
+        "Vanquisher X-CS Torpedo",
+        "EX-T10-EM \"Executor\" Torpedo",
+        "Vanquisher X-EM Torpedo",
+        "EX-T10-IR \"Executor\" Torpedo",
+        "VT-T10 \"Veritas\" Torpedo",
+        "Vanquisher X-IR Torpedo",
+        "Vanduul Cleaver",
+        "EX-T12-CS \"Executor\" Torpedo",
+        "Calamity XII-CS Torpedo",
+        "EX-T12-EM \"Executor\" Torpedo",
+        "Calamity XII-EM Torpedo",
+        "EX-T12-IR \"Executor\" Torpedo",
+        "Calamity XII-IR Torpedo"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 14,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.SharedInteractions[place].conditionList",
+        "t": "~",
+        "de": null,
+        "para": "{\"_Type_\":\"InteractionConditionList\"}"
+      },
+      "exemplos": [
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place",
+        "Place"
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "n": 12,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+        "t": "~",
+        "de": 1000.0,
+        "para": 2000.0
+      },
+      "exemplos": [
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX-G Torpedo",
+        "Thunderbolt III-G Missile",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Argos IX Torpedo",
+        "Nova Pyrotechnica Venom Rocket"
+      ]
+    }
+  ],
+  "registros": [
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "bountyhuntersguild_careerboard",
+      "total_mudancas": 555,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target].ships[SpawnDescription_ShipOptions].options[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SpawnDescription_Ship\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target].ships[SpawnDescription_ShipOptions].options[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"SpawnDescription_Ship\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target].ships[SpawnDescription_ShipOptions].options[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"SpawnDescription_Ship\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].minStanding",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/reputation/standings/bounty/reputationstanding_bounty_probation_bountyhuntersguild.json",
+          "para": "file://./../../../../../../../libs/foundry/records/reputation/standings/bounty/reputationstanding_bounty_applicant_bountyhuntersguild.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.e1d90840-d3c2-469c-9df4-6c2b9f44aa9c\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.2c61697c-e004-449b-8e3f-c8f79c058332\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.3069fb30-e0e6-4fd1-a25b-13152bf970f3\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.e819d535-23a5-461f-8e4b-a8e1aceaad01\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.0d8e3479-e620-4447-b90a-066c2f47dbc5\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.481d0be9-5989-4fde-b87d-6c660abcc978\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.d74a596a-4e73-45c7-9794-60a842f00f0b\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.25ede4a7-acf3-4d4b-b473-abc30ca6eee8\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.2c61697c-e004-449b-8e3f-c8f79c058332\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.21d1af2c-1606-4a63-908c-516e348d5c96\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.9c93eac7-2f7b-4126-b51c-978a2edd9e91\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.e03fa946-85d6-4eac-9ddb-d37542fbc310\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.25ede4a7-acf3-4d4b-b473-abc30ca6eee8\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.2c61697c-e004-449b-8e3f-c8f79c058332\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.1c361447-b3d2-4f59-90dd-3f8b6f95c0aa\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.e03fa946-85d6-4eac-9ddb-d37542fbc310\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.9c93eac7-2f7b-4126-b51c-978a2edd9e91\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.698cc5cd-9113-455c-a439-fadfd3b210f4\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.66b9a39a-107a-41df-8669-05ee44d6f26c\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.66b9a39a-107a-41df-8669-05ee44d6f26c\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.e819d535-23a5-461f-8e4b-a8e1aceaad01\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.0d8e3479-e620-4447-b90a-066c2f47dbc5\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.481d0be9-5989-4fde-b87d-6c660abcc978\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.d74a596a-4e73-45c7-9794-60a842f00f0b\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.25ede4a7-acf3-4d4b-b473-abc30ca6eee8\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.2c61697c-e004-449b-8e3f-c8f79c058332\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.66b9a39a-107a-41df-8669-05ee44d6f26c\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.698cc5cd-9113-455c-a439-fadfd3b210f4\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.e03fa946-85d6-4eac-9ddb-d37542fbc310\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[Tag.dfe438a4-43d9-44c9-9780-b18b4e1d0521]._RecordName_",
+          "t": "~",
+          "de": "Tag.6a1ca4e4-ba87-47bc-901b-84de6dc3ab00",
+          "para": "Tag.dfe438a4-43d9-44c9-9780-b18b4e1d0521"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[Tag.dfe438a4-43d9-44c9-9780-b18b4e1d0521]._RecordId_",
+          "t": "~",
+          "de": "6a1ca4e4-ba87-47bc-901b-84de6dc3ab00",
+          "para": "dfe438a4-43d9-44c9-9780-b18b4e1d0521"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[Tag.6a1ca4e4-ba87-47bc-901b-84de6dc3ab00]._RecordName_",
+          "t": "~",
+          "de": "Tag.dfe438a4-43d9-44c9-9780-b18b4e1d0521",
+          "para": "Tag.6a1ca4e4-ba87-47bc-901b-84de6dc3ab00"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[Tag.6a1ca4e4-ba87-47bc-901b-84de6dc3ab00]._RecordId_",
+          "t": "~",
+          "de": "dfe438a4-43d9-44c9-9780-b18b4e1d0521",
+          "para": "6a1ca4e4-ba87-47bc-901b-84de6dc3ab00"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.e03fa946-85d6-4eac-9ddb-d37542fbc310\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.66b9a39a-107a-41df-8669-05ee44d6f26c\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.2c61697c-e004-449b-8e3f-c8f79c058332\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.25ede4a7-acf3-4d4b-b473-abc30ca6eee8\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[Tag.9878bc41-7585-4bd2-bc49-8862580b1b3b]._RecordName_",
+          "t": "~",
+          "de": "Tag.a45f6533-982c-45dc-97ea-0166a3560617",
+          "para": "Tag.9878bc41-7585-4bd2-bc49-8862580b1b3b"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[Tag.9878bc41-7585-4bd2-bc49-8862580b1b3b]._RecordId_",
+          "t": "~",
+          "de": "a45f6533-982c-45dc-97ea-0166a3560617",
+          "para": "9878bc41-7585-4bd2-bc49-8862580b1b3b"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[Tag.a45f6533-982c-45dc-97ea-0166a3560617]._RecordName_",
+          "t": "~",
+          "de": "Tag.6a1ca4e4-ba87-47bc-901b-84de6dc3ab00",
+          "para": "Tag.a45f6533-982c-45dc-97ea-0166a3560617"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[Tag.a45f6533-982c-45dc-97ea-0166a3560617]._RecordId_",
+          "t": "~",
+          "de": "6a1ca4e4-ba87-47bc-901b-84de6dc3ab00",
+          "para": "a45f6533-982c-45dc-97ea-0166a3560617"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[Tag.6a1ca4e4-ba87-47bc-901b-84de6dc3ab00]._RecordName_",
+          "t": "~",
+          "de": "Tag.9878bc41-7585-4bd2-bc49-8862580b1b3b",
+          "para": "Tag.6a1ca4e4-ba87-47bc-901b-84de6dc3ab00"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[Tag.6a1ca4e4-ba87-47bc-901b-84de6dc3ab00]._RecordId_",
+          "t": "~",
+          "de": "9878bc41-7585-4bd2-bc49-8862580b1b3b",
+          "para": "6a1ca4e4-ba87-47bc-901b-84de6dc3ab00"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.e03fa946-85d6-4eac-9ddb-d37542fbc310\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.21d1af2c-1606-4a63-908c-516e348d5c96\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[Tag.9878bc41-7585-4bd2-bc49-8862580b1b3b]._RecordName_",
+          "t": "~",
+          "de": "Tag.6a1ca4e4-ba87-47bc-901b-84de6dc3ab00",
+          "para": "Tag.9878bc41-7585-4bd2-bc49-8862580b1b3b"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[Tag.9878bc41-7585-4bd2-bc49-8862580b1b3b]._RecordId_",
+          "t": "~",
+          "de": "6a1ca4e4-ba87-47bc-901b-84de6dc3ab00",
+          "para": "9878bc41-7585-4bd2-bc49-8862580b1b3b"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[Tag.6a1ca4e4-ba87-47bc-901b-84de6dc3ab00]._RecordName_",
+          "t": "~",
+          "de": "Tag.9878bc41-7585-4bd2-bc49-8862580b1b3b",
+          "para": "Tag.6a1ca4e4-ba87-47bc-901b-84de6dc3ab00"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[Tag.6a1ca4e4-ba87-47bc-901b-84de6dc3ab00]._RecordId_",
+          "t": "~",
+          "de": "9878bc41-7585-4bd2-bc49-8862580b1b3b",
+          "para": "6a1ca4e4-ba87-47bc-901b-84de6dc3ab00"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.e1d90840-d3c2-469c-9df4-6c2b9f44aa9c\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.e03fa946-85d6-4eac-9ddb-d37542fbc310\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.21d1af2c-1606-4a63-908c-516e348d5c96\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.1c361447-b3d2-4f59-90dd-3f8b6f95c0aa\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].tags.tags[]",
+          "t": "-",
+          "de": "{\"_RecordName_\":\"Tag.e1d90840-d3c2-469c-9df4-6c2b9f44aa9c\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[Tag.e03fa946-85d6-4eac-9ddb-d37542fbc310]._RecordName_",
+          "t": "~",
+          "de": "Tag.e819d535-23a5-461f-8e4b-a8e1aceaad01",
+          "para": "Tag.e03fa946-85d6-4eac-9ddb-d37542fbc310"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.spawnDescriptions[Target and Defenders].ships[SpawnDescription_ShipOptions].options[SpawnDescription_Ship].negativeTags.tags[Tag.e03fa946-85d6-4eac-9ddb-d37542fbc310]._RecordId_",
+          "t": "~",
+          "de": "e819d535-23a5-461f-8e4b-a8e1aceaad01",
+          "para": "e03fa946-85d6-4eac-9ddb-d37542fbc310"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "bountyhuntersguild_killship",
+      "total_mudancas": 355,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].debugName",
+          "t": "~",
+          "de": "BountyHuntersGuild_Bounties_Solar",
+          "para": "BountyHuntersGuild_Certification_Career"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].localGeneratorParams",
+          "t": "~",
+          "de": "{\"_Type_\":\"LocalContractGeneratorParams\"}",
+          "para": null
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.prerequisites[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"ContractPrerequisite_Locality\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.prerequisites[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractPrerequisite_CrimeStat\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.prerequisites[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractPrerequisite_LocationProperty\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.maxPlayersPerInstance",
+          "t": "~",
+          "de": 1,
+          "para": 10
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.onceOnly",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.canReacceptAfterAbandoning",
+          "t": "~",
+          "de": true,
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.hasPersonalCooldown",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.personalCooldownTime",
+          "t": "~",
+          "de": 1.0,
+          "para": 15.0
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.personalCooldownTimeVariation",
+          "t": "~",
+          "de": 1.0,
+          "para": 0.0
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.stringParamOverrides[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"ContractStringParam\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.stringParamOverrides[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"ContractStringParam\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.boolParamOverrides[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractBoolParam\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.propertyOverrides[MissionProperty].missionVariableName",
+          "t": "~",
+          "de": "CN_MissionComplete",
+          "para": "CN_MissionFail"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.propertyOverrides[MissionProperty].value.tags.tags[Tag.c6545fb0-a59e-4753-99b4-1720b67148ef]._RecordName_",
+          "t": "~",
+          "de": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+          "para": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.propertyOverrides[MissionProperty].value.tags.tags[Tag.c6545fb0-a59e-4753-99b4-1720b67148ef]._RecordId_",
+          "t": "~",
+          "de": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+          "para": "c6545fb0-a59e-4753-99b4-1720b67148ef"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.propertyOverrides[MissionProperty].missionVariableName",
+          "t": "~",
+          "de": "CN_MissionFail",
+          "para": "CN_MissionComplete"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.propertyOverrides[MissionProperty].value.tags.tags[Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553]._RecordName_",
+          "t": "~",
+          "de": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+          "para": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.propertyOverrides[MissionProperty].value.tags.tags[Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553]._RecordId_",
+          "t": "~",
+          "de": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+          "para": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.missionTypeOverride",
+          "t": "~",
+          "de": "file://./../../../../../../../libs/foundry/records/missiontype/pu/bountyhunter.json",
+          "para": null
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].debugName",
+          "t": "~",
+          "de": "BountyHuntersGuild_Certification_Solar",
+          "para": "BountyHuntersGuild_Bounties_Stanton_Career"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].localGeneratorParams",
+          "t": "~",
+          "de": "{\"_Type_\":\"LocalContractGeneratorParams\"}",
+          "para": null
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.prerequisites[ContractPrerequisite_LocationProperty].locationLevelType",
+          "t": "~",
+          "de": "LocalSystem",
+          "para": "SolarSystem"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.maxPlayersPerInstance",
+          "t": "~",
+          "de": 10,
+          "para": 1
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.onceOnly",
+          "t": "~",
+          "de": true,
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.canReacceptAfterAbandoning",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.hasPersonalCooldown",
+          "t": "~",
+          "de": true,
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.personalCooldownTime",
+          "t": "~",
+          "de": 15.0,
+          "para": 1.0
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].defaultAvailability.personalCooldownTimeVariation",
+          "t": "~",
+          "de": 0.0,
+          "para": 1.0
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.stringParamOverrides[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractStringParam\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.stringParamOverrides[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractStringParam\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.boolParamOverrides[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"ContractBoolParam\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.propertyOverrides[MissionProperty].missionVariableName",
+          "t": "~",
+          "de": "CN_MissionFail",
+          "para": "CN_MissionComplete"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.propertyOverrides[MissionProperty].value.tags.tags[Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553]._RecordName_",
+          "t": "~",
+          "de": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+          "para": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.propertyOverrides[MissionProperty].value.tags.tags[Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553]._RecordId_",
+          "t": "~",
+          "de": "c6545fb0-a59e-4753-99b4-1720b67148ef",
+          "para": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.propertyOverrides[MissionProperty].missionVariableName",
+          "t": "~",
+          "de": "CN_MissionComplete",
+          "para": "CN_MissionFail"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.propertyOverrides[MissionProperty].value.tags.tags[Tag.c6545fb0-a59e-4753-99b4-1720b67148ef]._RecordName_",
+          "t": "~",
+          "de": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+          "para": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.propertyOverrides[MissionProperty].value.tags.tags[Tag.c6545fb0-a59e-4753-99b4-1720b67148ef]._RecordId_",
+          "t": "~",
+          "de": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+          "para": "c6545fb0-a59e-4753-99b4-1720b67148ef"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contractParams.missionTypeOverride",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/missiontype/pu/bountyhunter.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"CareerContract\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"CareerContract\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities",
+      "arquivo": "softlock_terminal_standard_hightech_freightelevatorkiosk_1_a",
+      "nome": "Screen",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].loadDistance",
+          "t": "~",
+          "de": 40.0,
+          "para": 6.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities",
+      "arquivo": "softlock_terminal_standard_lowtech_freightelevatorkiosk_1_a",
+      "nome": "Screen",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].loadDistance",
+          "t": "~",
+          "de": 40.0,
+          "para": 6.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities",
+      "arquivo": "softlock_terminal_standard_lowtech_freightelevatorkiosk_1_a_extractonly",
+      "nome": "Screen",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[UIOwnerEntityComponentParams].loadDistance",
+          "t": "~",
+          "de": 40.0,
+          "para": 6.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "aegs_hammerhead_gs_scitem_turret_rear_collector",
+      "nome": "Manned Turret",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SActorUsableParams].alignmentSlots[OperatorSeatAlignmentSlot].id",
+          "t": "~",
+          "de": "7dafcd3a-ec4c-46f3-b8f5-5cdee4a60046",
+          "para": "9c7d3357-48f6-40cc-a792-80c347d7e3bf"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "aegs_sabre_peregrine_scitem_dashboard_pilot",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SCItemSeatDashboardParams].MFDParams.availableViews",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/entities/scitem/ships/displays/mfdviewlists/defaultmfdviewlist_noweapon.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "carryable_tbo_fl_1scu_commodity_metal_torite",
+      "nome": "Torite",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[ResourceContainer].defaultComposition[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ResourceContainerDefaultCompositionEntry\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s05_cs_taln_stalker",
+      "nome": "Stalker V-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+          "t": "~",
+          "de": 50.0,
+          "para": 100.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s05_em_taln_reaper",
+      "nome": "Reaper V-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+          "t": "~",
+          "de": 50.0,
+          "para": 100.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s05_em_taln_scimitar",
+      "nome": "Scimitar V-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+          "t": "~",
+          "de": 50.0,
+          "para": 100.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s05_ir_taln_valkyrie",
+      "nome": "Valkyrie V-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+          "t": "~",
+          "de": 50.0,
+          "para": 100.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gmisl_s07_ir_taln_hellion",
+      "nome": "Hellion VII-G Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+          "t": "~",
+          "de": 200.0,
+          "para": 400.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gpi_carryables_1h_lockbox",
+      "nome": "Lockbox",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.SharedInteractions[Carry].conditionList.presetList[]",
+          "t": "+",
+          "para": "file://./../../../../../../../libs/foundry/records/interactionconditions/interactornotinusable_carryitem.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "gpi_carryables_1h_parcel",
+      "nome": "Small Box",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.SharedInteractions[Carry].conditionList.presetList[]",
+          "t": "+",
+          "para": "file://./../../../../../../../libs/foundry/records/interactionconditions/interactornotinusable_carryitem.json"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s05_cs_taln_stalker",
+      "nome": "Stalker V Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+          "t": "~",
+          "de": 50.0,
+          "para": 100.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s05_em_taln_reaper",
+      "nome": "Reaper V Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+          "t": "~",
+          "de": 50.0,
+          "para": 100.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s05_em_taln_scimitar",
+      "nome": "Scimitar V Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+          "t": "~",
+          "de": 50.0,
+          "para": 100.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s05_ir_taln_valkyrie",
+      "nome": "Valkyrie V Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+          "t": "~",
+          "de": 50.0,
+          "para": 100.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "misl_s07_ir_taln_hellion",
+      "nome": "Hellion VII Missile",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SHealthComponentParams].Health",
+          "t": "~",
+          "de": 200.0,
+          "para": 400.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "mission_invisibleitemport_1h_dropoff_cardreader",
+      "nome": "Insert",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.SharedInteractions[insert].conditionList",
+          "t": "~",
+          "de": null,
+          "para": "{\"_Type_\":\"InteractionConditionList\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "mission_invisibleitemport_32scu",
+      "nome": "Place",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.SharedInteractions[place].conditionList.conditionParams[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"InteractionConditionDeliveryMissionItem\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "mission_invisibleitemport_32scu_lostcargo",
+      "nome": "Place",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.SharedInteractions[place].conditionList.conditionParams[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"InteractionConditionDeliveryMissionItem\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "mission_invisibleitemport_recoverablecomponent",
+      "nome": "Place",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.SharedInteractions[place].conditionList.conditionParams[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"InteractionConditionDeliveryMissionItem\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "ops_shoes_02_01_01",
+      "nome": "Wan Shoes",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Geometry.path",
+          "t": "~",
+          "de": "objects/characters/human/male_v7/clothing/earth_fc/m_ops_shoes_02.skin",
+          "para": "Objects/Characters/Human/female_v2/clothing/earth_fc/f_ops_shoes_02.skin"
+        },
+        {
+          "c": "_RecordValue_.Components[SGeometryResourceParams].Geometry.SubGeometry[SGeometryNodeParams].Geometry.Material.path",
+          "t": "~",
+          "de": "",
+          "para": "Objects/Characters/Human/male_v7/clothing/earth_fc/m_ops_shoes_02_01_01.mtl"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "krig_s65_stingray",
+      "nome": "Kruger S-65 Stingray",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_a2a_port].Flags",
+          "t": "~",
+          "de": "dockingport1",
+          "para": "dockingport1 $uneditable"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "krig_s65_stingray_ballistic",
+      "nome": "Kruger S-65 Stingray",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_a2a_port].Flags",
+          "t": "~",
+          "de": "dockingport1",
+          "para": "dockingport1 $uneditable"
+        }
+      ]
+    },
+    {
+      "categoria": "entitlementpolicies",
+      "arquivo": "globalitemrecovery",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Insurable[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ItemRecoveryCondition_ItemType\"}"
+        },
+        {
+          "c": "_RecordValue_.ReplenishOnClaimAndRepair[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ItemRecoveryCondition_EntityClass\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "gamemode",
+      "arquivo": "sc_frontend",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.loadingScreenInfo.entries[SLoadingScreenEntry].imagePath",
+          "t": "~",
+          "de": "UI/GlobalGameUI/assets/TIF/LoadingScreen/PU-PortOlisar.tif",
+          "para": "UI/GlobalGameUI/assets/TIF/LoadingScreen/Frontend_Main.tif"
+        }
+      ]
+    },
+    {
+      "categoria": "interactionconditions",
+      "arquivo": "interactornotinusable_carryitem",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.conditions[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"InteractionConditionPickUpMissionItem\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "inventorycontainers",
+      "arquivo": "nyx_landingzoneinventory",
+      "total_mudancas": 5,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.locations[InventoryLocation].impoundLocation",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.locations[InventoryLocation].impoundLocation",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.locations[InventoryLocation].impoundLocation",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.locations[InventoryLocation].impoundLocation",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.locations[InventoryLocation].impoundLocation",
+          "t": "~",
+          "de": false,
+          "para": true
+        }
+      ]
+    },
+    {
+      "categoria": "level/frontend",
+      "arquivo": "level.frontend_main",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.loadingScreenInfo.entries[SLoadingScreenEntry].imagePath",
+          "t": "~",
+          "de": "UI/GlobalGameUI/assets/TIF/LoadingScreen/PU-PortOlisar.tif",
+          "para": "UI/GlobalGameUI/assets/TIF/LoadingScreen/Frontend_Main.tif"
+        },
+        {
+          "c": "_RecordValue_.loadingScreenInfo.entries[SLoadingScreenEntry].imagePath_2k",
+          "t": "~",
+          "de": "",
+          "para": "UI/GlobalGameUI/assets/TIF/LoadingScreen/Frontend_Main_2K.tif"
+        },
+        {
+          "c": "_RecordValue_.loadingScreenInfo.entries[SLoadingScreenEntry].imagePath_4k",
+          "t": "~",
+          "de": "",
+          "para": "UI/GlobalGameUI/assets/TIF/LoadingScreen/Frontend_Main_4K.tif"
+        }
+      ]
+    },
+    {
+      "categoria": "mining",
+      "arquivo": "miningglobalparamsship",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.absorbableVolumeThreshold",
+          "t": "~",
+          "de": 330.0,
+          "para": 0.0
+        }
+      ]
+    },
+    {
+      "categoria": "mining",
+      "arquivo": "miningglobalparamsship_v5",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.absorbableVolumeThreshold",
+          "t": "~",
+          "de": 15.0,
+          "para": 0.0
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "i_ter_freightelevator_main",
+      "total_mudancas": 30,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.scene[canvas_LoadingMessages].name",
+          "t": "~",
+          "de": "LoadingMessages",
+          "para": "canvas_LoadingMessages"
+        },
+        {
+          "c": "_RecordValue_.scene[ModalViewContainer].exportNode",
+          "t": "~",
+          "de": true,
+          "para": false
+        },
+        {
+          "c": "_RecordValue_.scene[canvas_MainHeader].name",
+          "t": "~",
+          "de": "MainHeader",
+          "para": "canvas_MainHeader"
+        },
+        {
+          "c": "_RecordValue_.scene[canvas_LeftPanelHeader].name",
+          "t": "~",
+          "de": "LeftPanelHeader",
+          "para": "canvas_LeftPanelHeader"
+        },
+        {
+          "c": "_RecordValue_.scene[canvas_WarehouseHeader].name",
+          "t": "~",
+          "de": "WarehouseHeader",
+          "para": "canvas_WarehouseHeader"
+        },
+        {
+          "c": "_RecordValue_.scene[canvas_Platform3DViewCanvas].name",
+          "t": "~",
+          "de": "Platform3DViewCanvas",
+          "para": "canvas_Platform3DViewCanvas"
+        },
+        {
+          "c": "_RecordValue_.scene[canvas_HangarServiceView].name",
+          "t": "~",
+          "de": "HangarServiceView",
+          "para": "canvas_HangarServiceView"
+        },
+        {
+          "c": "_RecordValue_.scene[canvas_LeftPanelListView].name",
+          "t": "~",
+          "de": "LeftPanelListView",
+          "para": "canvas_LeftPanelListView"
+        },
+        {
+          "c": "_RecordValue_.scene[canvas_WarehouseView].name",
+          "t": "~",
+          "de": "WarehouseView",
+          "para": "canvas_WarehouseView"
+        },
+        {
+          "c": "_RecordValue_.scene[canvas_AttractScreen].name",
+          "t": "~",
+          "de": "AttractScreen",
+          "para": "canvas_AttractScreen"
+        },
+        {
+          "c": "_RecordValue_.scene[canvas_PlatformBGCanvas].name",
+          "t": "~",
+          "de": "PlatformBGCanvas",
+          "para": "canvas_PlatformBGCanvas"
+        },
+        {
+          "c": "_RecordValue_.scene[canvas_LeftPanelFooter].name",
+          "t": "~",
+          "de": "LeftPanelFooter",
+          "para": "canvas_LeftPanelFooter"
+        },
+        {
+          "c": "_RecordValue_.scene[canvas_WarehouseFooter].name",
+          "t": "~",
+          "de": "WarehouseFooter",
+          "para": "canvas_WarehouseFooter"
+        },
+        {
+          "c": "_RecordValue_.scene[canvas_GeneralPopup2].name",
+          "t": "~",
+          "de": "GeneralPopup2",
+          "para": "canvas_GeneralPopup2"
+        },
+        {
+          "c": "_RecordValue_.scene[canvas_claimMode_Popup].name",
+          "t": "~",
+          "de": "claimMode_Popup",
+          "para": "canvas_claimMode_Popup"
+        },
+        {
+          "c": "_RecordValue_.library[canvas_ContainerModalPopUp].name",
+          "t": "~",
+          "de": "ContainerModalPopUp",
+          "para": "canvas_ContainerModalPopUp"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        },
+        {
+          "c": "_RecordValue_.operations[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BuildingBlocks_BindingsBooleanField\"}"
+        }
+      ]
+    }
+  ],
+  "textos": {
+    "en": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    },
+    "pt": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    },
+    "es": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    }
+  }
+}
