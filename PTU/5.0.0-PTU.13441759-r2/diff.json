@@ -1,0 +1,1145 @@
+{
+  "esquema": 1,
+  "canal": "PTU",
+  "de": {
+    "versao": "5.0.0-PTU.13441759",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13441759",
+      "pasta": "PTU/5.0.0-PTU.13441759",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.205.6879",
+        "BuildDateStamp": "Tue Dec 15 2026",
+        "BuildId": "74809818-4ce5-401c-a84f-a41f8aa887f5",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": ""
+      },
+      "data_p4k": {
+        "bytes": 168176623616,
+        "modificado": "2026-12-15 23:27 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-15",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66664,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3414065800
+      }
+    }
+  },
+  "para": {
+    "versao": "5.0.0-PTU.13441759-r2",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13441759",
+      "pasta": "PTU/5.0.0-PTU.13441759-r2",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.205.6879",
+        "BuildDateStamp": "Tue Dec 15 2026",
+        "BuildId": "4944c16b-49aa-4bc3-b10e-e9045e578eb2",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": "13436318"
+      },
+      "data_p4k": {
+        "bytes": 168176799744,
+        "modificado": "2026-12-17 02:18 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-17",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66765,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3428972043
+      },
+      "rebuild": 2,
+      "rebuild_de": "5.0.0-PTU.13441759"
+    }
+  },
+  "gerado": "2026-12-17T09:08:40Z",
+  "totais": {
+    "novos": 101,
+    "removidos": 0,
+    "alterados": 40,
+    "mudancas_comuns": 3,
+    "registros_com_mudanca_propria": 28,
+    "arquivos_git": 144
+  },
+  "categorias": [
+    {
+      "categoria": "ui/buildingblocks",
+      "novos": 50,
+      "removidos": 0,
+      "alterados": 39
+    },
+    {
+      "categoria": "entities/scitem",
+      "novos": 35,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "tintpalettes/brand",
+      "novos": 6,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "scitemmanufacturer/paintcolorlogos",
+      "novos": 4,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "inventorycontainers/ships",
+      "novos": 2,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "cameras/rtt",
+      "novos": 1,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "entities/spaceships",
+      "novos": 1,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "scitemmanufacturer",
+      "novos": 1,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "ui/vehicleentrance",
+      "novos": 1,
+      "removidos": 0,
+      "alterados": 0
+    }
+  ],
+  "novos": [
+    {
+      "arquivo": "orig_m60_seat_pilot_rtt",
+      "categoria": "cameras/rtt"
+    },
+    {
+      "arquivo": "orig_m60_shipatcdatamanager",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "door_orig_m60_fuelport_ground",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "armr_orig_m60",
+      "nome": "Hull Armor",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "controller_flight_orig_m60",
+      "nome": "Engine On",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "controller_shield_orig_m60",
+      "nome": "SHIELDS",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_cml_chaff",
+      "nome": "Origin Jumpworks Noise Launcher",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_cml_flare",
+      "nome": "Origin Jumpworks Noise Launcher",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_dashboard_pilot",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "h_dashboard_projector_hud_orig_m60",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "radar_display_orig_m60",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "vehicle_screen_mfd_holographic_orig_m60_l",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "vehicle_screen_mfd_holographic_orig_m60_r",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "dockingtube_fuel_ports_orig_m60",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "intk_orig_m60",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "htnk_orig_m60",
+      "nome": "Internal Tank",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "qtnk_orig_m60",
+      "nome": "Internal Tank",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_landingsystem",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "paint_m60_black_gold_gold",
+      "nome": "M60 Agent Noir Livery",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "paint_m60_blue_blue_silver",
+      "nome": "M60 Blueshift Livery",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "paint_m60_blue_white_yellow",
+      "nome": "M60 Sunblur Livery",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "paint_m60_green_grey_black",
+      "nome": "M60 Vireo Camo Livery",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "paint_m60_template",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_radr_display",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_seat_pilot",
+      "nome": "TRGT. STATUS",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_seataccess",
+      "nome": "Access",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_thruster",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_thruster_main",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_thruster_mav_fixed_bottom",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_thruster_mav_fixed_lateral",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_thruster_mav_fixed_up",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_thruster_mav_joint_bottom",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_thruster_mav_joint_up",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_thruster_retro",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60_thruster_retro_right",
+      "nome": "<= PLACEHOLDER =>",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "weapon_rack_orig_m60",
+      "nome": "Weapon Rack",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "orig_m60",
+      "nome": "Origin M60",
+      "categoria": "entities/spaceships"
+    },
+    {
+      "arquivo": "orig_m60_cargogrid_template",
+      "categoria": "inventorycontainers/ships"
+    },
+    {
+      "arquivo": "orig_m60_template",
+      "categoria": "inventorycontainers/ships"
+    },
+    {
+      "arquivo": "orig_2026",
+      "nome": "Origin Jumpworks",
+      "categoria": "scitemmanufacturer"
+    },
+    {
+      "arquivo": "paint_m60_black_gold_gold_logo",
+      "nome": "Origin Jumpworks",
+      "categoria": "scitemmanufacturer/paintcolorlogos"
+    },
+    {
+      "arquivo": "paint_m60_blue_blue_silver_logo",
+      "nome": "Origin Jumpworks",
+      "categoria": "scitemmanufacturer/paintcolorlogos"
+    },
+    {
+      "arquivo": "paint_m60_blue_white_yellow_logo",
+      "nome": "Origin Jumpworks",
+      "categoria": "scitemmanufacturer/paintcolorlogos"
+    },
+    {
+      "arquivo": "paint_m60_green_grey_black_logo",
+      "nome": "Origin Jumpworks",
+      "categoria": "scitemmanufacturer/paintcolorlogos"
+    },
+    {
+      "arquivo": "orig_m60_black_gold_gold",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "orig_m60_blue_blue_silver",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "orig_m60_blue_while_yellow",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "orig_m60_default",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "orig_m60_green_grey_black_camo",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "orig_m60_int_01",
+      "categoria": "tintpalettes/brand"
+    },
+    {
+      "arquivo": "h_hud_orig_m60",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_hc_hud_afterburner_num",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_hc_hud_annunciator_l",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_hc_hud_annunciator_r",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_hc_hud_ship_countermeasures",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_hc_hud_ship_masterm_display",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_hc_hud_ship_lind",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_hc_hud_ship_rind",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_hc_hud_ship_velocity_bar_num",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_hc_hud_velocity_hb",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_c_emissions",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_c_gun",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_c_misl",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_c_nav",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_c_nav_readout",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_c_target",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_comms",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_commslistitem",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_config",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_configlistitem",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_diag",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_diagheader",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_diaglistheaderitem",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_diaglistitem",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_bootup",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_commsoverlay",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_emissions",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_header",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_powerheatbar",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_powerlistitem",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_poweroffpanel",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_poweroutputinfo",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_scan",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_scanlistitem",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_weaponinfo",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_weaponinfoflyout",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_c_missilelistitem",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_misl",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_missilelistitem",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_missilereadout",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_nav",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_navreadout",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_shields",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_shieldslistitem",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_target",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_weaponconfig",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_weaponconfigheader",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_mc_s_weaponconfiglistitem",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "color_orig_2026_holo",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "s_orig_hud_2026",
+      "categoria": "ui/buildingblocks"
+    },
+    {
+      "arquivo": "orig_m60",
+      "categoria": "ui/vehicleentrance"
+    }
+  ],
+  "removidos": [],
+  "comuns": [
+    {
+      "categoria": "ui/buildingblocks",
+      "n": 11,
+      "mudanca": {
+        "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].brandIdentifier",
+        "t": "~",
+        "de": null,
+        "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/styles/s_orig_hud_2026.json"
+      },
+      "exemplos": [
+        "mc_c_self_master",
+        "mc_c_target_master",
+        "mc_s_comms_master",
+        "mc_s_config_master",
+        "mc_s_diag_master",
+        "m_eng_mfdcontent",
+        "mc_s_scan_master",
+        "mc_s_self_master",
+        "mc_s_shields_master",
+        "mc_s_target_master",
+        "mc_s_weaponconfig_master"
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "n": 11,
+      "mudanca": {
+        "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].brandIdentifier",
+        "t": "~",
+        "de": null,
+        "para": "file://./../../../../../../../../libs/foundry/records/ui/buildingblocks/styles/s_orig_hud_2026.json"
+      },
+      "exemplos": [
+        "h_hud_v_ptargeting",
+        "h_hud_v_ptargeting_aft_text",
+        "h_hud_v_ptargeting_vel_text",
+        "ic_incomingcomms_commsvideo",
+        "generaldropdownmenucomponentstandard",
+        "linearrangesliderhorizontalcomponentstandard",
+        "scrollbarhorizontalcomponentstandard",
+        "scrollbarverticalcomponentstandard",
+        "linearprogressmeterhorizontalwidgetstandard",
+        "textfieldwidgetstandard",
+        "togglecontrolwidgetstandard"
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "n": 10,
+      "mudanca": {
+        "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].brandIdentifier",
+        "t": "~",
+        "de": null,
+        "para": "file://./../../../../../../../../../libs/foundry/records/ui/buildingblocks/styles/s_orig_hud_2026.json"
+      },
+      "exemplos": [
+        "hc_hud_ship_afterburner_bar_master",
+        "hc_hud_ship_afterburner_num_master",
+        "hc_hud_ship_annunciator_master_left",
+        "hc_hud_ship_annunciator_master_right",
+        "hc_hud_ship_countermeasures_master",
+        "hc_hud_ship_master_mode_display_master",
+        "hc_hud_ship_lind_master",
+        "hc_hud_ship_rind_master",
+        "hc_hud_ship_velocity_bar_master",
+        "hc_hud_ship_velocity_num_master"
+      ]
+    }
+  ],
+  "registros": [
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "aegs_hammerhead_gs_scitem_turret_rear_collector",
+      "nome": "Manned Turret",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SActorUsableParams].alignmentSlots[OperatorSeatAlignmentSlot].id",
+          "t": "~",
+          "de": "9c7d3357-48f6-40cc-a792-80c347d7e3bf",
+          "para": "465a50a0-1aec-454b-89d4-67456ddda29c"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "gen_mc_s_ammolistitem",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].brandIdentifier",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/styles/s_orig_hud_2026.json"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "gen_mc_s_ammolists",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].brandIdentifier",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/styles/s_orig_hud_2026.json"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "gen_mc_s_playerdiagram",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].brandIdentifier",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/styles/s_orig_hud_2026.json"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Own Vehicle Hologram].modifiers[BuildingBlocks_FieldModifierColor].color.color",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/styles/holo/color_orig_2026_holo.json"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "gen_mc_s_power",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].brandIdentifier",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/styles/s_orig_hud_2026.json"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Emissions Canvas/Size].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/general/emissions_types/o…"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Battery / Output Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/power/types/orig_mc_s_pow…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "gen_mc_s_powerlists",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].brandIdentifier",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/styles/s_orig_hud_2026.json"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Power List Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/power/types/orig_mc_s_pow…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "gen_mc_s_targetdiagram",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].brandIdentifier",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/styles/s_orig_hud_2026.json"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Target Vehicle Hologram].modifiers[BuildingBlocks_FieldModifierColor].color.color",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/styles/holo/color_orig_2026_holo.json"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "hc_hud_ship_afterburner_num_master",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../libs/foundry/records/ui/buildingblocks/h_hud_screens/h_hud_shiphuds/h_hud_ship_components/afterburner/afterburner_bar_types/…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "hc_hud_ship_annunciator_master_left",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas (Type 1)].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../libs/foundry/records/ui/buildingblocks/h_hud_screens/h_hud_shiphuds/h_hud_ship_components/annunciators/types/orig_hc_hud_ann…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "hc_hud_ship_annunciator_master_right",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas (Type 1)].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../libs/foundry/records/ui/buildingblocks/h_hud_screens/h_hud_shiphuds/h_hud_ship_components/annunciators/types/orig_hc_hud_ann…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "hc_hud_ship_countermeasures_master",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../libs/foundry/records/ui/buildingblocks/h_hud_screens/h_hud_shiphuds/h_hud_ship_components/countermeasures/countermeasures_ty…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "hc_hud_ship_lind_master",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../libs/foundry/records/ui/buildingblocks/h_hud_screens/h_hud_shiphuds/h_hud_ship_components/status_indicators/left_indicator_t…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "hc_hud_ship_master_mode_display_master",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../libs/foundry/records/ui/buildingblocks/h_hud_screens/h_hud_shiphuds/h_hud_ship_components/master_modes/master_mode_display_t…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "hc_hud_ship_rind_master",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../libs/foundry/records/ui/buildingblocks/h_hud_screens/h_hud_shiphuds/h_hud_ship_components/status_indicators/right_indicator_…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "hc_hud_ship_velocity_bar_master",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas Type 1 (Horizontal)].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../libs/foundry/records/ui/buildingblocks/h_hud_screens/h_hud_shiphuds/h_hud_ship_components/velocity/velocity_bar_types/orig_h…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "hc_hud_ship_velocity_num_master",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas Type 1].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../libs/foundry/records/ui/buildingblocks/h_hud_screens/h_hud_shiphuds/h_hud_ship_components/velocity/velocity_bar_types/orig_h…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "i_incomingcomms",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].brandIdentifier",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/styles/s_orig_hud_2026.json"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Enable Custom Caller Frame].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/general/comms_overlays/orig_mc_s_commsov…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "m_eng_mfdcontent",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[HeaderFooter].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/general/header_types/orig_mc…"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Enable Bootup Canvas - PU].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/general/boot_types/orig_mc_s…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "mc_c_self_master",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[GunsMode Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/casts/self/types/gun/orig_mc_c_gun.j…"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[MissileMode Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/casts/self/types/misl/orig_mc_c_misl…"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[NavMode Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/casts/self/types/nav/orig_mc_c_nav.j…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "mc_c_target_master",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/casts/target/types/orig_mc_c_target.…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "mc_s_comms_master",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/comms/types/orig_mc_s_comms.…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "mc_s_config_master",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/config/types/orig_mc_s_confi…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "mc_s_diag_master",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/diag/types/orig_mc_s_diag.js…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "mc_s_scan_master",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/scanning/types/orig_mc_s_sca…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "mc_s_self_master",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[GunsMode Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/self/types/gun/orig_mc_s_wea…"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[MissileMode Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/self/types/misl/orig_mc_s_mi…"
+        },
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[NavMode Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/self/types/nav/orig_mc_s_nav…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "mc_s_shields_master",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/shields/types/orig_mc_s_shie…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "mc_s_target_master",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/target/types/orig_mc_s_targe…"
+        }
+      ]
+    },
+    {
+      "categoria": "ui/buildingblocks",
+      "arquivo": "mc_s_weaponconfig_master",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.brandStyles[BuildingBlocks_BrandStyles].entries[Set Canvas].modifiers[BuildingBlocks_FieldModifierRecordRef].field.value",
+          "t": "~",
+          "de": null,
+          "para": "file://./../../../../../../../../../../../libs/foundry/records/ui/buildingblocks/ships/displays/mfdscreens/mc_mfdcomponents/screens/weapons/types/orig_mc_s_weap…"
+        }
+      ]
+    }
+  ],
+  "textos": {
+    "en": {
+      "novos": [
+        {
+          "chave": "item_DescPaint_M60_Black_Gold_Gold",
+          "texto": "A premium livery honoring the Advocacy, the Agent Noir livery features the force's logo on its streamlined black base, tastefully decorated with golden highlights."
+        },
+        {
+          "chave": "item_DescPaint_M60_Blue_Blue_Silver",
+          "texto": "Infinity Custom and Origin's close collaboration resulted in the Blueshift livery; with its electric blue metallic coating tied together with bursts of silver."
+        },
+        {
+          "chave": "item_DescPaint_M60_Blue_White_Yellow",
+          "texto": "The Sunblur livery makes you hard to miss with its vibrant yellow paint with white outlines over a blue and black base coat."
+        },
+        {
+          "chave": "item_DescPaint_M60_Green_Grey_Black",
+          "texto": "Featuring subtle grey camo over desaturated green, the Vireo Camo livery gives your ship a unique finish without needing to overstate itself."
+        },
+        {
+          "chave": "item_NamePaint_M60_Black_Gold_Gold",
+          "texto": "M60 Agent Noir Livery"
+        },
+        {
+          "chave": "item_NamePaint_M60_Blue_Blue_Silver",
+          "texto": "M60 Blueshift Livery"
+        },
+        {
+          "chave": "item_NamePaint_M60_Blue_White_Yellow",
+          "texto": "M60 Sunblur Livery"
+        },
+        {
+          "chave": "item_NamePaint_M60_Green_Grey_Black",
+          "texto": "M60 Vireo Camo Livery"
+        },
+        {
+          "chave": "vehicle_DescORIG_m60",
+          "texto": "Manufacturer: Origin Jumpworks\\nFocus: Light Fighter\\n\\nBuilding upon the success of the sleek and nimble M-series, the craftsmen at Origin have created the new M60 that brings with it an even more capable weapons package alongside improved defensive capabilities. From rapid response security measures to high-stakes races against the clock, the M60 is ready to be deployed in a multitude of combat scenarios where speed is critical."
+        },
+        {
+          "chave": "vehicle_NameORIG_m60",
+          "texto": "Origin M60"
+        },
+        {
+          "chave": "vehicle_NameORIG_m60_short",
+          "texto": "M60"
+        },
+        {
+          "chave": "vehicle_class_cleaning",
+          "texto": "Cleaning"
+        }
+      ],
+      "removidos": [],
+      "alterados": []
+    },
+    "pt": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    },
+    "es": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    }
+  }
+}

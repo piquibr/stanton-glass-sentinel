@@ -1,0 +1,28 @@
+{
+  "_RecordName_": "EncounterIndex.EncounterIndex_Logistics100m_CommandRoom_Starchitect",
+  "_RecordId_": "86abb622-9abd-4d50-ae4a-530766576afd",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "EncounterIndex",
+    "encounters": [
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_shotgun_single_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatMedium",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_shotgun_single_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatHard",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_shotgun_single_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "SocialEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json"]}]}}

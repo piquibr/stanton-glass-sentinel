@@ -1,0 +1,25 @@
+{
+  "_RecordName_": "EncounterIndex.EncounterIndex_Logistics_Social_Pair_Lawful_Starchitect",
+  "_RecordId_": "4177cd8c-7ff4-4be7-9f0b-d5fc584ddb29",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "EncounterIndex",
+    "encounters": [
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatEasy",
+        "autoSpawns": []},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatMedium",
+        "autoSpawns": []},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatHard",
+        "autoSpawns": []},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "SocialEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json"]}]}}

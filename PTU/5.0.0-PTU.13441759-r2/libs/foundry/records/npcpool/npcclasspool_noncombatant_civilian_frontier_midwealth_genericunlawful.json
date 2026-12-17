@@ -1,0 +1,15 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_NonCombatant_Civilian_Frontier_MidWealth_GenericUnlawful",
+  "_RecordId_": "45798226-e98c-41c4-9987-e7f727e45d26",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_male_midwealth_civilian_frontier_genericunlawful.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_female_midwealth_civilian_frontier_genericunlawful.json"}]}}

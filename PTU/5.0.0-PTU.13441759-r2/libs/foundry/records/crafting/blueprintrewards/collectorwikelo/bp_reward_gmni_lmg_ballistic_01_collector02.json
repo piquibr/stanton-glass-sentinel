@@ -1,0 +1,13 @@
+{
+  "_RecordName_": "BlueprintPoolRecord.BP_REWARD_gmni_lmg_ballistic_01_collector02",
+  "_RecordId_": "b6c1003d-3c1c-4238-a9fb-2d35fcb2ad8e",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "BlueprintPoolRecord",
+    "blueprintPoolDisplayName": "@LOC_UNINITIALIZED",
+    "useFirstElementAsDisplayName": false,
+    "blueprintRewards": [
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/fpsgear/weapons/lmg/bp_craft_gmni_lmg_ballistic_01_collector02.json"}]}}

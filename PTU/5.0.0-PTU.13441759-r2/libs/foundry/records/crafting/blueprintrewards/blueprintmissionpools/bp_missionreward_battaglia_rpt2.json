@@ -1,0 +1,57 @@
+{
+  "_RecordName_": "BlueprintPoolRecord.BP_MISSIONREWARD_Battaglia_RPT2",
+  "_RecordId_": "a866fb96-3a32-4028-b8bf-aa1e4ca3cb09",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "BlueprintPoolRecord",
+    "blueprintPoolDisplayName": "@LOC_UNINITIALIZED",
+    "useFirstElementAsDisplayName": false,
+    "blueprintRewards": [
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/mininglaser/bp_craft_mining_laser_grin_arbor_s1.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/mininglaser/bp_craft_mining_laser_shin_hofstede_s1.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/mininglaser/bp_craft_mining_laser_shin_klein_s1.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/mininglaser/bp_craft_mining_laser_thcn_helix_s1.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/mininglaser/bp_craft_mining_laser_thcn_impact_s1.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/salvage/bp_craft_salvage_modifier_scraper_small.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/salvage/bp_craft_salvage_modifier_scraper_medium.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/salvage/bp_craft_salvage_modifier_scraper_salvation_small.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/salvage/bp_craft_salvage_modifier_scraper_salvation_medium.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/repeater/bp_craft_klwe_laserrepeater_s1_mr01.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/repeater/bp_craft_klwe_laserrepeater_s2_mr01.json"},
+      {
+        "_Type_": "BlueprintReward",
+        "weight": 1.0,
+        "blueprintRecord": "file://./../../../../../../libs/foundry/records/crafting/blueprints/crafting/vehiclegear/weapons/laser/repeater/bp_craft_klwe_laserrepeater_s3_mr01.json"}]}}

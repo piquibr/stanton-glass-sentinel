@@ -1,0 +1,20 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Interactable_Terminal_DataEspionage_locked",
+  "_RecordId_": "ec0deeb2-4b71-4e0e-8974-d88aa53cdcae",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.78a74c53-59a7-4db4-ae83-a222712af382",
+          "_RecordId_": "78a74c53-59a7-4db4-ae83-a222712af382"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.3b1fe2c1-5bed-46bd-ab36-3281f4682662",
+          "_RecordId_": "3b1fe2c1-5bed-46bd-ab36-3281f4682662"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/dataespionage.json"}}

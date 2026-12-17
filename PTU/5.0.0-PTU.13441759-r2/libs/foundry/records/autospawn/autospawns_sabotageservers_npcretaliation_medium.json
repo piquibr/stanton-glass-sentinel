@@ -1,0 +1,31 @@
+{
+  "_RecordName_": "AutoSpawns.AutoSpawns_SabotageServers_NPCRetaliation_Medium",
+  "_RecordId_": "e7567eeb-d4e5-4f0f-922d-ce096be299a4",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawns",
+    "autoSpawnData": [
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_heavy_lmg_target.json"},
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_light_smg_target.json"},
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_light_smg_target.json"},
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_medium_shotgun_target.json"},
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_medium_shotgun_target.json"},
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_medium_rifle_target.json"},
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_medium_rifle_target.json"},
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_light_sniper.json"}]}}

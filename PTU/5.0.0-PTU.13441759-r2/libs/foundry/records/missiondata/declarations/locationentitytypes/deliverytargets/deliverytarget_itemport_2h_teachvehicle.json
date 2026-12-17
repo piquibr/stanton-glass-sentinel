@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.DeliveryTarget_ItemPort_2H_TeachVehicle",
+  "_RecordId_": "cbf72afa-b7e3-429c-881c-0077677c53b7",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.37ba7ad8-8553-45df-a84b-c49eb6ebb7a6",
+          "_RecordId_": "37ba7ad8-8553-45df-a84b-c49eb6ebb7a6"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.01f9021f-e10a-4dd8-8a6c-5e6063303b11",
+          "_RecordId_": "01f9021f-e10a-4dd8-8a6c-5e6063303b11"}]},
+    "type": {
+      "_Type_": "LocationEntityType_DeliveryTarget",
+      "type": "ItemPort_Entity",
+      "targetDescription": "@location_delivery_target_item_port"},
+    "resourceSlot": "file://./../../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/deliveryitemport_2h_teachvehicle.json"}}

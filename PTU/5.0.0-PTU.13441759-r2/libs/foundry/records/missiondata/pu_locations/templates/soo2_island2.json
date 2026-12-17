@@ -1,0 +1,353 @@
+{
+  "_RecordName_": "MissionLocationTemplate.SOO2_Island2",
+  "_RecordId_": "c9bf8bf6-dfd4-4e4c-b9d4-df751cce680c",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "MissionLocationTemplate",
+    "locationData": {
+      "_Type_": "MissionLocationData",
+      "locationClass": null,
+      "locationSize": null,
+      "locationFunction": null,
+      "generalTags": {
+        "_Type_": "MissionLocationTags",
+        "tags": [
+          {
+            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.62e67f2d-71a2-44d2-8cf5-0893b62fe4dd",
+            "_RecordId_": "62e67f2d-71a2-44d2-8cf5-0893b62fe4dd"}]},
+      "producesTags": {
+        "_Type_": "TagSearchTerm",
+        "positiveTags": [],
+        "negativeTags": []},
+      "consumesTags": {
+        "_Type_": "TagSearchTerm",
+        "positiveTags": [],
+        "negativeTags": []},
+      "aiSpawnTags": {
+        "_Type_": "TagList",
+        "tags": []},
+      "stringVariants": {
+        "_Type_": "MissionStringVariants",
+        "variants": []},
+      "missionModules": [
+        {
+          "_Type_": "SMissionLocationModule",
+          "isPersistent": false,
+          "missionModule": "Libs/Subsumption/Missions/PU/PU_MissionModules/LocationManager/SOO2/TEMP_Island2.xml",
+          "missionInputs": [],
+          "properties": [
+            {
+              "_Type_": "MissionProperty",
+              "missionVariableName": "BossShips_BP",
+              "extendedTextToken": "",
+              "value": {
+                "_Type_": "MissionPropertyValue_ShipSpawnDescriptions",
+                "spawnDescriptions": [
+                  {
+                    "_Type_": "SpawnDescription_ShipGroup",
+                    "Name": "",
+                    "embeddedName": null,
+                    "ships": [
+                      {
+                        "_Type_": "SpawnDescription_ShipOptions",
+                        "options": [
+                          {
+                            "_Type_": "SpawnDescription_Ship",
+                            "tags": {
+                              "_Type_": "TagList",
+                              "tags": [
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.5f12dd31-4ff9-41a5-b5e2-916270351ba9",
+                                  "_RecordId_": "5f12dd31-4ff9-41a5-b5e2-916270351ba9"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.434af56b-80a5-4e0d-a004-fe22c07ebacd",
+                                  "_RecordId_": "434af56b-80a5-4e0d-a004-fe22c07ebacd"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.ad431728-41cf-4a07-a83b-dbb80f7c0c10",
+                                  "_RecordId_": "ad431728-41cf-4a07-a83b-dbb80f7c0c10"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.17cc697a-727f-44ba-8781-1a9883cc9ca3",
+                                  "_RecordId_": "17cc697a-727f-44ba-8781-1a9883cc9ca3"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.dfe438a4-43d9-44c9-9780-b18b4e1d0521",
+                                  "_RecordId_": "dfe438a4-43d9-44c9-9780-b18b4e1d0521"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.37e51a3d-afb0-4f2a-9528-01d9e2db5a76",
+                                  "_RecordId_": "37e51a3d-afb0-4f2a-9528-01d9e2db5a76"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.c8bc58c3-3f60-4fc7-8422-0f73a31d43ee",
+                                  "_RecordId_": "c8bc58c3-3f60-4fc7-8422-0f73a31d43ee"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.2a1e6a7a-5f31-4f60-9dc6-d54e07d1826b",
+                                  "_RecordId_": "2a1e6a7a-5f31-4f60-9dc6-d54e07d1826b"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.4b9a647c-91f4-4732-b572-912ac03e73f2",
+                                  "_RecordId_": "4b9a647c-91f4-4732-b572-912ac03e73f2"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.076afa9c-f5ae-4d2c-a946-593ecef1ad78",
+                                  "_RecordId_": "076afa9c-f5ae-4d2c-a946-593ecef1ad78"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.4b79d71e-bf3a-47cd-9069-f9b54da529c8",
+                                  "_RecordId_": "4b79d71e-bf3a-47cd-9069-f9b54da529c8"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.6a1ca4e4-ba87-47bc-901b-84de6dc3ab00",
+                                  "_RecordId_": "6a1ca4e4-ba87-47bc-901b-84de6dc3ab00"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.a67501bd-8b98-4535-bed5-a7870b0c5059",
+                                  "_RecordId_": "a67501bd-8b98-4535-bed5-a7870b0c5059"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.2b3c1abe-4aee-4073-a3a7-4db00fd15422",
+                                  "_RecordId_": "2b3c1abe-4aee-4073-a3a7-4db00fd15422"}]},
+                            "negativeTags": {
+                              "_Type_": "TagList",
+                              "tags": [
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.7dd97ac4-c553-4a1f-bc88-eea7522266e1",
+                                  "_RecordId_": "7dd97ac4-c553-4a1f-bc88-eea7522266e1"}]},
+                            "markupTags": {
+                              "_Type_": "TagList",
+                              "tags": [
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.50b41aba-18b8-4564-803b-b385abec4b19",
+                                  "_RecordId_": "50b41aba-18b8-4564-803b-b385abec4b19"}]},
+                            "entityTags": {
+                              "_Type_": "TagList",
+                              "tags": [
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.4fcdda51-f799-4fcb-8eae-b8122b74a00d",
+                                  "_RecordId_": "4fcdda51-f799-4fcb-8eae-b8122b74a00d"}]},
+                            "concurrentAmount": 1,
+                            "crewInheritsLocationFaction": false,
+                            "includeLocationAISpawnTags": false,
+                            "nameProperty": null,
+                            "weight": 1.0,
+                            "initialDamageSettings": null}]}]},
+                  {
+                    "_Type_": "SpawnDescription_ShipGroup",
+                    "Name": "",
+                    "embeddedName": null,
+                    "ships": [
+                      {
+                        "_Type_": "SpawnDescription_ShipOptions",
+                        "options": [
+                          {
+                            "_Type_": "SpawnDescription_Ship",
+                            "tags": {
+                              "_Type_": "TagList",
+                              "tags": [
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.5f12dd31-4ff9-41a5-b5e2-916270351ba9",
+                                  "_RecordId_": "5f12dd31-4ff9-41a5-b5e2-916270351ba9"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.434af56b-80a5-4e0d-a004-fe22c07ebacd",
+                                  "_RecordId_": "434af56b-80a5-4e0d-a004-fe22c07ebacd"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.ad431728-41cf-4a07-a83b-dbb80f7c0c10",
+                                  "_RecordId_": "ad431728-41cf-4a07-a83b-dbb80f7c0c10"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.17cc697a-727f-44ba-8781-1a9883cc9ca3",
+                                  "_RecordId_": "17cc697a-727f-44ba-8781-1a9883cc9ca3"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.dfe438a4-43d9-44c9-9780-b18b4e1d0521",
+                                  "_RecordId_": "dfe438a4-43d9-44c9-9780-b18b4e1d0521"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.37e51a3d-afb0-4f2a-9528-01d9e2db5a76",
+                                  "_RecordId_": "37e51a3d-afb0-4f2a-9528-01d9e2db5a76"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.c8bc58c3-3f60-4fc7-8422-0f73a31d43ee",
+                                  "_RecordId_": "c8bc58c3-3f60-4fc7-8422-0f73a31d43ee"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.2a1e6a7a-5f31-4f60-9dc6-d54e07d1826b",
+                                  "_RecordId_": "2a1e6a7a-5f31-4f60-9dc6-d54e07d1826b"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.4b9a647c-91f4-4732-b572-912ac03e73f2",
+                                  "_RecordId_": "4b9a647c-91f4-4732-b572-912ac03e73f2"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.076afa9c-f5ae-4d2c-a946-593ecef1ad78",
+                                  "_RecordId_": "076afa9c-f5ae-4d2c-a946-593ecef1ad78"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.4b79d71e-bf3a-47cd-9069-f9b54da529c8",
+                                  "_RecordId_": "4b79d71e-bf3a-47cd-9069-f9b54da529c8"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.6a1ca4e4-ba87-47bc-901b-84de6dc3ab00",
+                                  "_RecordId_": "6a1ca4e4-ba87-47bc-901b-84de6dc3ab00"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.a67501bd-8b98-4535-bed5-a7870b0c5059",
+                                  "_RecordId_": "a67501bd-8b98-4535-bed5-a7870b0c5059"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.2b3c1abe-4aee-4073-a3a7-4db00fd15422",
+                                  "_RecordId_": "2b3c1abe-4aee-4073-a3a7-4db00fd15422"}]},
+                            "negativeTags": {
+                              "_Type_": "TagList",
+                              "tags": [
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.7dd97ac4-c553-4a1f-bc88-eea7522266e1",
+                                  "_RecordId_": "7dd97ac4-c553-4a1f-bc88-eea7522266e1"}]},
+                            "markupTags": {
+                              "_Type_": "TagList",
+                              "tags": [
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.50b41aba-18b8-4564-803b-b385abec4b19",
+                                  "_RecordId_": "50b41aba-18b8-4564-803b-b385abec4b19"}]},
+                            "entityTags": {
+                              "_Type_": "TagList",
+                              "tags": []},
+                            "concurrentAmount": 1,
+                            "crewInheritsLocationFaction": false,
+                            "includeLocationAISpawnTags": false,
+                            "nameProperty": null,
+                            "weight": 1.0,
+                            "initialDamageSettings": null}]}]},
+                  {
+                    "_Type_": "SpawnDescription_ShipGroup",
+                    "Name": "",
+                    "embeddedName": null,
+                    "ships": [
+                      {
+                        "_Type_": "SpawnDescription_ShipOptions",
+                        "options": [
+                          {
+                            "_Type_": "SpawnDescription_Ship",
+                            "tags": {
+                              "_Type_": "TagList",
+                              "tags": [
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.5f12dd31-4ff9-41a5-b5e2-916270351ba9",
+                                  "_RecordId_": "5f12dd31-4ff9-41a5-b5e2-916270351ba9"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.434af56b-80a5-4e0d-a004-fe22c07ebacd",
+                                  "_RecordId_": "434af56b-80a5-4e0d-a004-fe22c07ebacd"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.ad431728-41cf-4a07-a83b-dbb80f7c0c10",
+                                  "_RecordId_": "ad431728-41cf-4a07-a83b-dbb80f7c0c10"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.17cc697a-727f-44ba-8781-1a9883cc9ca3",
+                                  "_RecordId_": "17cc697a-727f-44ba-8781-1a9883cc9ca3"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.dfe438a4-43d9-44c9-9780-b18b4e1d0521",
+                                  "_RecordId_": "dfe438a4-43d9-44c9-9780-b18b4e1d0521"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.37e51a3d-afb0-4f2a-9528-01d9e2db5a76",
+                                  "_RecordId_": "37e51a3d-afb0-4f2a-9528-01d9e2db5a76"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.c8bc58c3-3f60-4fc7-8422-0f73a31d43ee",
+                                  "_RecordId_": "c8bc58c3-3f60-4fc7-8422-0f73a31d43ee"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.2a1e6a7a-5f31-4f60-9dc6-d54e07d1826b",
+                                  "_RecordId_": "2a1e6a7a-5f31-4f60-9dc6-d54e07d1826b"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.4b9a647c-91f4-4732-b572-912ac03e73f2",
+                                  "_RecordId_": "4b9a647c-91f4-4732-b572-912ac03e73f2"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.076afa9c-f5ae-4d2c-a946-593ecef1ad78",
+                                  "_RecordId_": "076afa9c-f5ae-4d2c-a946-593ecef1ad78"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.4b79d71e-bf3a-47cd-9069-f9b54da529c8",
+                                  "_RecordId_": "4b79d71e-bf3a-47cd-9069-f9b54da529c8"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.6a1ca4e4-ba87-47bc-901b-84de6dc3ab00",
+                                  "_RecordId_": "6a1ca4e4-ba87-47bc-901b-84de6dc3ab00"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.a67501bd-8b98-4535-bed5-a7870b0c5059",
+                                  "_RecordId_": "a67501bd-8b98-4535-bed5-a7870b0c5059"},
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.2b3c1abe-4aee-4073-a3a7-4db00fd15422",
+                                  "_RecordId_": "2b3c1abe-4aee-4073-a3a7-4db00fd15422"}]},
+                            "negativeTags": {
+                              "_Type_": "TagList",
+                              "tags": [
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.7dd97ac4-c553-4a1f-bc88-eea7522266e1",
+                                  "_RecordId_": "7dd97ac4-c553-4a1f-bc88-eea7522266e1"}]},
+                            "markupTags": {
+                              "_Type_": "TagList",
+                              "tags": [
+                                {
+                                  "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                  "_RecordName_": "Tag.50b41aba-18b8-4564-803b-b385abec4b19",
+                                  "_RecordId_": "50b41aba-18b8-4564-803b-b385abec4b19"}]},
+                            "entityTags": {
+                              "_Type_": "TagList",
+                              "tags": []},
+                            "concurrentAmount": 1,
+                            "crewInheritsLocationFaction": false,
+                            "includeLocationAISpawnTags": false,
+                            "nameProperty": null,
+                            "weight": 1.0,
+                            "initialDamageSettings": null}]}]}],
+                "allowedForMissionRestrictedDeliveries": false}},
+            {
+              "_Type_": "MissionProperty",
+              "missionVariableName": "ParentLocation_BP",
+              "extendedTextToken": "",
+              "value": {
+                "_Type_": "MissionPropertyValue_Location",
+                "matchConditions": [
+                  {
+                    "_Type_": "DataSetMatchCondition_TagSearch",
+                    "tagSearch": [
+                      {
+                        "_Type_": "TagSearchTerm",
+                        "positiveTags": [
+                          {
+                            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                            "_RecordName_": "Tag.267da54a-02d1-4cbe-9f89-8d92f2e0fe91",
+                            "_RecordId_": "267da54a-02d1-4cbe-9f89-8d92f2e0fe91"}],
+                        "negativeTags": []}],
+                    "tagType": "General"}],
+                "resourceTags": []}}]}],
+      "missionLimits": [],
+      "autoSpawnSettings": [],
+      "isSecurityNetworkHost": false,
+      "defaultSecurityNetworkManifest": null,
+      "disabled": false,
+      "entityClusterMember": null}}}

@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Interactable_Terminal_DataLocation",
+  "_RecordId_": "3bb41c82-a062-4a1c-92a2-7adc1bd46972",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.859490ce-9ab1-412c-8d43-fbf1db20f1b2",
+          "_RecordId_": "859490ce-9ab1-412c-8d43-fbf1db20f1b2"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/datalocation.json"}}

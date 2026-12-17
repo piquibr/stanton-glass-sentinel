@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "MissionModuleHierarchy.AttackDestructibleEntities_MMH",
+  "_RecordId_": "cac1c581-7386-49ee-9007-13ef1eb5dfd3",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "MissionModuleHierarchy",
+    "missionModule": "Libs/Subsumption/Missions/PU/Missions/AttackLocation/AL_AttackDestructibleEntities.xml",
+    "subMissionModules": []}}

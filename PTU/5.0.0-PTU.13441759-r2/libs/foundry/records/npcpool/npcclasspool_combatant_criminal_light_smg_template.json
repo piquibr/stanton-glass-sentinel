@@ -1,0 +1,11 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Criminal_Light_SMG_TEMPLATE",
+  "_RecordId_": "bfd540bf-5c5a-4a49-a49d-066ee1f0b121",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_light_smg_ninetails.json"}]}}

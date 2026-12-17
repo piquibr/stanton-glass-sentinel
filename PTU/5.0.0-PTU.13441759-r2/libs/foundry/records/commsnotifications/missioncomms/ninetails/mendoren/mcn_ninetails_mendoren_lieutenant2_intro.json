@@ -1,0 +1,33 @@
+{
+  "_RecordName_": "CommsNotification.MCN_NineTails_MendoRen_Lieutenant2_Intro",
+  "_RecordId_": "63092127-7a5d-4f55-8e6b-99b5bdb8b2da",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.743dbe70-30f5-4e67-b989-06ae6beac608",
+          "_RecordId_": "743dbe70-30f5-4e67-b989-06ae6beac608"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.1679444d-66d7-4d58-a712-0121e9df54c9",
+          "_RecordId_": "1679444d-66d7-4d58-a712-0121e9df54c9"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.f23bb696-644a-4a05-a261-b12372bc0d04",
+          "_RecordId_": "f23bb696-644a-4a05-a261-b12372bc0d04"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.4f308536-5934-4eb2-9cad-851caae068c0",
+          "_RecordId_": "4f308536-5934-4eb2-9cad-851caae068c0"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.5692a6ce-9d29-473e-aba7-191d8c53dba6",
+          "_RecordId_": "5692a6ce-9d29-473e-aba7-191d8c53dba6"}]},
+    "communicationName": "file://./../../../../../../../libs/foundry/records/communicationname/missioncommunications/soo/soo_mendoren_lieutenant2_intro.json",
+    "characterEntityClass": "file://./../../../../../../../libs/foundry/records/actor/actors/ninetails/pu_human-ninetails-superboss-male-mendoren.json",
+    "fakeCommsAudioEntityClass": null,
+    "stage": "file://./../../../../../../../libs/foundry/records/commsnotificationstages/cns_test.json"}}

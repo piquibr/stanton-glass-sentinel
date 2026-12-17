@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.AttackZone_ServerRacks_Unlocked",
+  "_RecordId_": "c0d1644a-1045-4bb1-8a8f-5895f668a4a6",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.3cfa6c46-a153-4b28-ae6b-a303e79586b0",
+          "_RecordId_": "3cfa6c46-a153-4b28-ae6b-a303e79586b0"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/attacklocation.json"}}

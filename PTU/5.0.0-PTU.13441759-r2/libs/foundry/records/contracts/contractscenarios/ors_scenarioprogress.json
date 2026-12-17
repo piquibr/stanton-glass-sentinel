@@ -1,0 +1,67 @@
+{
+  "_RecordName_": "ScenarioProgress.ORS_ScenarioProgress",
+  "_RecordId_": "d198231e-1ad9-463f-b0d7-95ec655854bb",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "ScenarioProgress",
+    "multiplierRewards": [],
+    "factionRewardTiers": [
+      {
+        "_Type_": "SScenarioProgressRewardsTiers",
+        "faction": "file://./../../../../../libs/foundry/records/factions/faction_lawful_crusaderindustries.json",
+        "convertTiersPointsToPercent": false,
+        "tierProgressions": [
+          {
+            "_Type_": "STierProgressions",
+            "progressionText": "@ClearAir_Journal_Total_Personal",
+            "minMultiplierThreshold": 1.0,
+            "showAsEqualPartsOnProgression": false,
+            "lastTierDisplayOnProgression": false,
+            "progressionColor": "",
+            "completionType": {
+              "_Type_": "CompletionType_GlobalProgression"},
+            "periodMissionScenario": null,
+            "tierRewards": [
+              {
+                "_Type_": "STierReward",
+                "minPoints": 10800,
+                "badgeToAward": "ORS_Pistol",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 18000,
+                "badgeToAward": "ORS_Light_Armor",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 30960,
+                "badgeToAward": "ORS_Rifle",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 41040,
+                "badgeToAward": "ORS_Medium_Armor",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 57600,
+                "badgeToAward": "ORS_SMG",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []},
+              {
+                "_Type_": "STierReward",
+                "minPoints": 72000,
+                "badgeToAward": "ORS_Heavy_Armor",
+                "globalPointsMultiplier": 1,
+                "commsNotification": null,
+                "blueprintPool": []}]}],
+        "rewardPeriodical": []}]}}
