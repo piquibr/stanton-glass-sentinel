@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "LocationResourceSlot.DeliveryItemPort_1H_Dropoff_CardReader",
+  "_RecordId_": "d6641a29-d1df-4b8d-9702-e69a8dc2c15f",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationResourceSlot",
+    "autoConsumeIfPlayerAtLocation": false,
+    "numberOfResourceSlotsPerEntity": 1}}

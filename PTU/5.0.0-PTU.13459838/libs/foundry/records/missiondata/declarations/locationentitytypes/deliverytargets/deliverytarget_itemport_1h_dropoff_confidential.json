@@ -1,0 +1,26 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.DeliveryTarget_ItemPort_1H_Dropoff_Confidential",
+  "_RecordId_": "2a0a4a1c-de74-4a57-a23a-8c0988fdbd0c",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.5e11a544-7fea-4160-b2bf-98c6cf9ee9df",
+          "_RecordId_": "5e11a544-7fea-4160-b2bf-98c6cf9ee9df"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.9687e23a-dab4-4965-870e-8bf630766fef",
+          "_RecordId_": "9687e23a-dab4-4965-870e-8bf630766fef"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.cc812c1a-4f3f-4ef3-bbc8-6f53044b5f03",
+          "_RecordId_": "cc812c1a-4f3f-4ef3-bbc8-6f53044b5f03"}]},
+    "type": {
+      "_Type_": "LocationEntityType_DeliveryTarget",
+      "type": "ItemPort_Entity",
+      "targetDescription": "@location_delivery_target_item_port"},
+    "resourceSlot": "file://./../../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/deliveryitemport_1h_dropoff_confidential.json"}}

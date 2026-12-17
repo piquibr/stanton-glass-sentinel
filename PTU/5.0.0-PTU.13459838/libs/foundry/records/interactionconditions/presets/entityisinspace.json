@@ -1,0 +1,30 @@
+{
+  "_RecordName_": "InteractionConditionPreset.EntityIsInSpace",
+  "_RecordId_": "46796684-959f-405a-85ea-ff5cbd216a40",
+  "_RecordTag_": "TechDesign",
+  "_RecordValue_": {
+    "_Type_": "InteractionConditionPreset",
+    "conditions": [
+      {
+        "_Type_": "InteractionConditionAND",
+        "conditionDisplay": {
+          "_Type_": "ConditionDisplayParams",
+          "exclusiveDisplay": false,
+          "blockedText": {
+            "_Type_": "BlockedTextParams",
+            "blockedText": "@interaction_condition_InSpace"},
+          "blockedCursor": null,
+          "blockedColor": null,
+          "blockedHint": null,
+          "autoStoreOption": null,
+          "blockedInteractionAttemptMonologue": null},
+        "firstCondition": {
+          "_Type_": "InteractionConditionEntityIsInZeroG",
+          "conditionDisplay": null},
+        "secondCondition": {
+          "_Type_": "InteractionConditionNOT",
+          "conditionDisplay": null,
+          "condition": {
+            "_Type_": "InteractionConditionEntityIsInAtmosphere",
+            "conditionDisplay": null}}}],
+    "conditionToHideParams": []}}

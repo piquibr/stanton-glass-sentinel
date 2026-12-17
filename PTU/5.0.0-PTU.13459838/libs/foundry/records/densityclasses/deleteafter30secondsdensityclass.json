@@ -1,0 +1,15 @@
+{
+  "_RecordName_": "SEntityDensityClass.DeleteAfter30SecondsDensityClass",
+  "_RecordId_": "aaca68b1-d062-4086-ab9c-7a290c62ac9d",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "SEntityDensityClass",
+    "clusterDetectionRadius": 50.0,
+    "clusterUpperObjectCountDGS": 6,
+    "clusterUpperObjectCountPersistence": 2,
+    "clusterPersistenceTimeout": 1.0,
+    "entityMaxIdleLifeTime": {
+      "_Type_": "TimeValue_LongSeconds",
+      "seconds": 30.0},
+    "resetLifetimeOnMove": false,
+    "entityIdleBuryOnly": false}}

@@ -1,0 +1,24 @@
+{
+  "_RecordName_": "Character.Character_ARGO_ATLS_IKTI",
+  "_RecordId_": "52f2a367-1198-4a0a-a624-c1bd7241c6c9",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "Character",
+    "characterPersonalData": {
+      "_Type_": "CharacterPersonalData",
+      "title": "",
+      "firstName": "@vehicle_NameARGO_ATLS_IKTI",
+      "nickName": "",
+      "lastName": "",
+      "randomNameParams": null,
+      "affiliation": "",
+      "details": ""},
+    "audioSwitchStateName": "",
+    "animationRemapAlias": "",
+    "characterMannequinTag": "",
+    "styleMannequinTag": "",
+    "combatStyle": "NotSet",
+    "gender": "NotSet",
+    "characterSpeedOverrides": [],
+    "nicknameChance": 0.0,
+    "name": "CARGOATC02"}}

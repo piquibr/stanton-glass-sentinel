@@ -1,0 +1,21 @@
+{
+  "_RecordName_": "Faction.Faction_Unlawful_Dusters",
+  "_RecordId_": "8f791865-9252-41d6-afd1-31783fd22674",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "Faction",
+    "name": "@Dusters_RepUI_Name",
+    "description": "@Dusters_RepUI_Description",
+    "defaultReaction": "Neutral",
+    "alliedFactions": [
+      "file://./../../../../libs/foundry/records/factions/faction_special_alliedtoall.json",
+      "file://./../../../../libs/foundry/records/factions/faction_creature_neutral_livestock.json"],
+    "enemyFactions": [
+      "file://./../../../../libs/foundry/records/factions/faction_unlawful_ninetails.json"],
+    "friendlyFireBehaviorOverrides": [],
+    "factionType": "Unlawful",
+    "ableToArrest": false,
+    "policesLawfulTrespass": false,
+    "policesCriminality": false,
+    "noLegalRights": true,
+    "factionReputationRef": null}}

@@ -1,0 +1,69 @@
+{
+  "_RecordName_": "EntityClassDefinition.Pingala",
+  "_RecordId_": "9b262b7a-e251-44cb-bd62-4cb2fb4733d9",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "EntityClassDefinition",
+    "Category": "Default",
+    "Icon": "Default.bmp",
+    "Invisible": true,
+    "BBoxSelection": false,
+    "defaultEditorColor": {
+      "_Type_": "RGB",
+      "r": 1.0,
+      "g": 1.0,
+      "b": 0.0},
+    "entityDensityClass": null,
+    "tags": [
+      {
+        "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.50c3de20-9935-48ea-b224-9eef0eca42ea",
+        "_RecordId_": "50c3de20-9935-48ea-b224-9eef0eca42ea"}],
+    "StaticEntityClassData": [
+      {
+        "_Type_": "EntityUIDisplayParams",
+        "displayName": "@LOC_UNINITIALIZED",
+        "displayDescription": "@items_commodities_pingala_desc",
+        "displayThumbnail": "UI/SharedAssets/commodityLogos/Agricultural_256.tif",
+        "displayImage": "ui/sharedassets/commodityicons/cargo_comm_050x3_food_a_diff.tif",
+        "displayIcon": "",
+        "sortString": "",
+        "trackerProperties": {
+          "_Type_": "SObjectDataBankEntryTrackerParams"}}],
+    "Components": [
+      {
+        "_Type_": "SCItemPurchasableParams",
+        "Display": null,
+        "displayName": "@items_commodities_pingala",
+        "displayType": "@items_commodities_type_natural",
+        "displayThumbnail": "UI/Textures/Vector/General/Items/Inv_Icon_AgriculturalSupplies.svg",
+        "allowTryOn": false,
+        "allowQuickBuy": false,
+        "tryOnInteractionText": "@shop_ui_item_action_try",
+        "defaultAttachToPortName": "",
+        "interactionPointTemplate": null,
+        "disabledLoadoutInteractions": [],
+        "tutorialParams": null,
+        "interactionPoints": []},
+      {
+        "_Type_": "ResourceContainer",
+        "capacity": {
+          "_Type_": "SMicroCargoUnit",
+          "microSCU": 350},
+        "immutable": true,
+        "mutabilityLevel": "ReadWrite",
+        "generateRandomQuality": false,
+        "inclusiveResources": [],
+        "exclusiveResources": [],
+        "inclusiveGroups": [],
+        "exclusiveGroups": [],
+        "defaultComposition": [
+          {
+            "_Type_": "ResourceContainerDefaultCompositionEntry",
+            "entry": {
+              "_RecordPath_": "file://./../../../../../../libs/foundry/records/resourcetypedatabase/resourcetypedatabase.json",
+              "_RecordName_": "ResourceType.Pingala",
+              "_RecordId_": "b442105e-6eeb-46b7-b50b-15cb39918d09"},
+            "weight": 1.0}],
+        "defaultCompositionFillFactor": 1.0,
+        "hideFromUI": false}]}}

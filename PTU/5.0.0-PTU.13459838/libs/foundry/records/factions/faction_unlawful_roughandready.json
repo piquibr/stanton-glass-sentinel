@@ -1,0 +1,20 @@
+{
+  "_RecordName_": "Faction.Faction_Unlawful_RoughAndReady",
+  "_RecordId_": "3c9a42a9-a986-494f-b724-4d74415f6016",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "Faction",
+    "name": "@RoughAndReady_RepUI_Name",
+    "description": "@RoughAndReady_RepUI_Description",
+    "defaultReaction": "Neutral",
+    "alliedFactions": [
+      "file://./../../../../libs/foundry/records/factions/faction_special_alliedtoall.json",
+      "file://./../../../../libs/foundry/records/factions/faction_creature_neutral_livestock.json"],
+    "enemyFactions": [],
+    "friendlyFireBehaviorOverrides": [],
+    "factionType": "Unlawful",
+    "ableToArrest": false,
+    "policesLawfulTrespass": false,
+    "policesCriminality": false,
+    "noLegalRights": true,
+    "factionReputationRef": null}}

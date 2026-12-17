@@ -1,0 +1,28 @@
+{
+  "_RecordName_": "AutoSpawn.AutoSpawn_Single_Combatant_Medium_Rifle",
+  "_RecordId_": "e4b13836-1492-4c4a-8b02-17443b10705b",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawn",
+    "autoSpawnData": {
+      "_Type_": "AutoSpawnData",
+      "class": {
+        "_Type_": "AutoSpawnArchetype",
+        "archetype": [
+          {
+            "_Type_": "NPCArchetypeWeight",
+            "weight": 1.0,
+            "record": "file://./../../../../libs/foundry/records/npcpool/npcarchetype_combatant_medium_rifle.json"}]},
+      "identity": null,
+      "initialActivity": "Sentry",
+      "onSpawnAssignment": null,
+      "minGroupSize": 1,
+      "maxGroupSize": 1,
+      "maxConcurrentSpawns": 1,
+      "maxSpawns": -1,
+      "minSpawnDelay": 1200.0,
+      "maxSpawnDelay": 1200.0,
+      "inventoryItems": [],
+      "entityTags": {
+        "_Type_": "TagList",
+        "tags": []}}}}

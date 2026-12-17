@@ -1,0 +1,15 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Criminal_Medium_Rifle_Elite_DoorAccessKeycard_GenericOutlaws",
+  "_RecordId_": "bf62ef23-8afc-4aa8-9f44-1c1d84fa99f0",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 50.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_medium_rifle_elite_dooraccesskeycard_genericoutlaws.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 35.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_medium_rifle_elite_dooraccesskeycard_genericoutlaws_mediumsec.json"}]}}

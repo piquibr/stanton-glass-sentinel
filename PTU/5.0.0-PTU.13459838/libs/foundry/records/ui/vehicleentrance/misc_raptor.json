@@ -1,0 +1,28 @@
+{
+  "_RecordName_": "SEntrancesDef.MISC_Raptor",
+  "_RecordId_": "225546f1-51de-40f8-86c6-92c1ce3b3b19",
+  "_RecordTag_": "Ship",
+  "_RecordValue_": {
+    "_Type_": "SEntrancesDef",
+    "boundingBoxScale": {
+      "_Type_": "Vec3",
+      "x": 2.6,
+      "y": 2.6,
+      "z": 2.6},
+    "boundingBoxOffset": {
+      "_Type_": "Vec3",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0},
+    "entranceArray": [
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_seat",
+        "jointName": "hardpoint_seat_driver",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": -0.45,
+          "y": 0.0,
+          "z": 0.5},
+        "shipState": "Both"}]}}

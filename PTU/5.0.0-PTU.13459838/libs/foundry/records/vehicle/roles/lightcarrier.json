@@ -1,0 +1,7 @@
+{
+  "_RecordName_": "VehicleRole.LightCarrier",
+  "_RecordId_": "ce3c9cd8-9cf8-42fc-8e2d-f16fc5acfd18",
+  "_RecordTag_": "Ship",
+  "_RecordValue_": {
+    "_Type_": "VehicleRole",
+    "displayName": "@vehicle_class_lightcarrier"}}

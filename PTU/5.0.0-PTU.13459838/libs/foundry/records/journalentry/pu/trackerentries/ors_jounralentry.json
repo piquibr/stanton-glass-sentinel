@@ -1,0 +1,29 @@
+{
+  "_RecordName_": "JournalEntry.ORS_JounralEntry",
+  "_RecordId_": "c48a55c0-efe8-40a0-9add-aee856a80063",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "JournalEntry",
+    "Title": "@ORS_JournalTracker_Title",
+    "ShortTitle": "@ORS_JournalTracker_Title",
+    "SubHeading": "@LOC_UNINITIALIZED",
+    "priority": "Low",
+    "autoOpenMobiGlas": false,
+    "showNotification": true,
+    "missionSpecificContent": false,
+    "removeOnMissionEnd": true,
+    "Style": "file://./../../../../../../libs/foundry/records/journalentrytype/journalentrytype.textlog.json",
+    "type": {
+      "_Type_": "JournalEntryLeaderboard",
+      "description": "@LOC_UNINITIALIZED",
+      "activeScenario": "file://./../../../../../../libs/foundry/records/missionscenarios/ors_missionscenario.json",
+      "scenarioProgressRecord": "file://./../../../../../../libs/foundry/records/contracts/contractscenarios/ors_scenarioprogress.json",
+      "factions": [
+        {
+          "_Type_": "FactionInfo",
+          "faction": "file://./../../../../../../libs/foundry/records/factions/faction_lawful_crusaderindustries.json",
+          "factionDescription": "@ORS_JournalTracker_Content",
+          "factioncolor": "#1772D5",
+          "leaderboardImage": "UI/SharedAssets/ManufacturerLogos/rep_ui_icon_logo_crusaderIndustries_text_256.tif"}],
+      "leaderboardCanvas": "file://./../../../../../../libs/foundry/records/ui/buildingblocks/m_mobiglas/m_sc_journal/m_sc_journal_contributiontracker_solofaction.json"},
+    "tutorialEntry": false}}

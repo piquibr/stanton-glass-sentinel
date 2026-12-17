@@ -1,0 +1,10 @@
+{
+  "_RecordName_": "AutoSpawns.TestAutoSpawns",
+  "_RecordId_": "702bff03-69c1-464b-9e23-d6c0f105ae2a",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawns",
+    "autoSpawnData": [
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/testautospawn.json"}]}}

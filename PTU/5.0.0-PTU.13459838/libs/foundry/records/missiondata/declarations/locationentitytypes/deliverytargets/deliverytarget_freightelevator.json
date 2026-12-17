@@ -1,0 +1,18 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.DeliveryTarget_FreightElevator",
+  "_RecordId_": "adbcbf25-3569-4113-bdb9-6ffc9ca13edb",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.bc222e30-73d3-4af2-bd30-1fdc2f95bab2",
+          "_RecordId_": "bc222e30-73d3-4af2-bd30-1fdc2f95bab2"}]},
+    "type": {
+      "_Type_": "LocationEntityType_DeliveryTarget",
+      "type": "Freight_Resource",
+      "targetDescription": "@location_delivery_target_freight_elevator"},
+    "resourceSlot": null}}

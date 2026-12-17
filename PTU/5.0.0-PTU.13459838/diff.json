@@ -1,0 +1,1828 @@
+{
+  "esquema": 1,
+  "canal": "PTU",
+  "de": {
+    "versao": "5.0.0-PTU.13441759-r2",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13441759",
+      "pasta": "PTU/5.0.0-PTU.13441759-r2",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.205.6879",
+        "BuildDateStamp": "Tue Dec 15 2026",
+        "BuildId": "4944c16b-49aa-4bc3-b10e-e9045e578eb2",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": "13436318"
+      },
+      "data_p4k": {
+        "bytes": 168176799744,
+        "modificado": "2026-12-17 02:18 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-17",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66765,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3428972043
+      },
+      "rebuild": 2,
+      "rebuild_de": "5.0.0-PTU.13441759"
+    }
+  },
+  "para": {
+    "versao": "5.0.0-PTU.13459838",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13459838",
+      "pasta": "PTU/5.0.0-PTU.13459838",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.205.24958",
+        "BuildDateStamp": "Thu Dec 17 2026",
+        "BuildId": "36553419-b6bf-406b-a67d-a6d5ba0eaa1e",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": ""
+      },
+      "data_p4k": {
+        "bytes": 168184647680,
+        "modificado": "2026-12-17 21:35 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-17",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66770,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3429347314
+      }
+    }
+  },
+  "gerado": "2026-12-17T20:51:57Z",
+  "totais": {
+    "novos": 5,
+    "removidos": 0,
+    "alterados": 2585,
+    "mudancas_comuns": 7,
+    "registros_com_mudanca_propria": 35,
+    "arquivos_git": 2593
+  },
+  "categorias": [
+    {
+      "categoria": "entities/scitem",
+      "novos": 4,
+      "removidos": 0,
+      "alterados": 1491
+    },
+    {
+      "categoria": "entities/spaceships",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1073
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 9
+    },
+    {
+      "categoria": "tacticalquery/ttsqueries",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 6
+    },
+    {
+      "categoria": "tintpalettes/brand",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 2
+    },
+    {
+      "categoria": "ammoparams/vehicle",
+      "novos": 1,
+      "removidos": 0,
+      "alterados": 0
+    },
+    {
+      "categoria": "entities",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "sglobaltractorbeamparams",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "starmappreset",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    },
+    {
+      "categoria": "tagdatabase",
+      "novos": 0,
+      "removidos": 0,
+      "alterados": 1
+    }
+  ],
+  "novos": [
+    {
+      "arquivo": "amrs_lasercannon_s8_ammo_turret",
+      "categoria": "ammoparams/vehicle"
+    },
+    {
+      "arquivo": "amrs_lasercannon_s8_turret",
+      "nome": "Omnisky XVIII Cannon",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "invisibleitemport_turret_automated_energy_balancingsize8_pu_securitynetwork",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "turret_automated_energy_balancingsize8_hos",
+      "nome": "FOS-M8 Turret",
+      "categoria": "entities/scitem"
+    },
+    {
+      "arquivo": "turret_automated_energy_balancingsize8_pu_securitynetwork",
+      "nome": "FOS-M8 Turret",
+      "categoria": "entities/scitem"
+    }
+  ],
+  "removidos": [],
+  "comuns": [
+    {
+      "categoria": "entities/scitem",
+      "n": 1480,
+      "mudanca": {
+        "c": "_RecordValue_.StaticEntityClassData[ThrusterMFXEntityParams].cutoffSpeed",
+        "t": "~",
+        "de": 65.0,
+        "para": 120.0
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 1073,
+      "mudanca": {
+        "c": "_RecordValue_.StaticEntityClassData[WakeMFXEntityParams].foamNoiseStrength",
+        "t": "~",
+        "de": 0.0,
+        "para": 0.5
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 1073,
+      "mudanca": {
+        "c": "_RecordValue_.StaticEntityClassData[WakeMFXEntityParams].foamRange.maximum",
+        "t": "~",
+        "de": 1.0,
+        "para": 3.7
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 1073,
+      "mudanca": {
+        "c": "_RecordValue_.StaticEntityClassData[WakeMFXEntityParams].foamRange.minimum",
+        "t": "~",
+        "de": 0.0,
+        "para": 0.1
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 1073,
+      "mudanca": {
+        "c": "_RecordValue_.StaticEntityClassData[WakeMFXEntityParams].hitDepthRange.maximum",
+        "t": "~",
+        "de": 4.0,
+        "para": 2.0
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 1073,
+      "mudanca": {
+        "c": "_RecordValue_.StaticEntityClassData[WakeMFXEntityParams].speedRange.minimum",
+        "t": "~",
+        "de": 50.0,
+        "para": 60.0
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "n": 74,
+      "mudanca": {
+        "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_fuel_port].Flags",
+        "t": "~",
+        "de": "dockingport1 $uneditable",
+        "para": "dockingport1"
+      },
+      "exemplos": [
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>",
+        "<= PLACEHOLDER =>"
+      ]
+    }
+  ],
+  "registros": [
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "bountyhuntersguild_killship",
+      "total_mudancas": 8,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].contractResults.contractResults[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"BlueprintRewards\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "citizensforprosperity_destroyitems",
+      "total_mudancas": 28,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionA_Rank0_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "CFP_Pyro_RegionA_Rank0_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionA_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "CFP_Pyro_RegionA_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionA_M_2AsteroidBase_Criminals_Sabotage",
+          "para": "CFP_Pyro_RegionA_M_2AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionB_Rank0_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "CFP_Pyro_RegionB_Rank0_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionB_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "CFP_Pyro_RegionB_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionB_M_2AsteroidBase_Criminals_Sabotage",
+          "para": "CFP_Pyro_RegionB_M_2AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionC_Rank0_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "CFP_Pyro_RegionC_Rank0_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionC_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "CFP_Pyro_RegionC_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionC_M_2AsteroidBase_Criminals_Sabotage",
+          "para": "CFP_Pyro_RegionC_M_2AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionD_Rank0_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "CFP_Pyro_RegionD_Rank0_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionD_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "CFP_Pyro_RegionD_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionD_M_2AsteroidBase_Criminals_Sabotage",
+          "para": "CFP_Pyro_RegionD_M_2AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionA_M_2AsteroidBase_Criminals_BombingRun_Sabotage",
+          "para": "CFP_Pyro_RegionA_M_2AsteroidBase_Criminals_BombingRun_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionB_M_2AsteroidBase_Criminals_BombingRun_Sabotage",
+          "para": "CFP_Pyro_RegionB_M_2AsteroidBase_Criminals_BombingRun_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionC_M_2AsteroidBase_Criminals_BombingRun_Sabotage",
+          "para": "CFP_Pyro_RegionC_M_2AsteroidBase_Criminals_BombingRun_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "CFP_Pyro_RegionD_M_2AsteroidBase_Criminals_BombingRun_Sabotage",
+          "para": "CFP_Pyro_RegionD_M_2AsteroidBase_Criminals_BombingRun_Sabotage(NFR)"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "eckhartsecurity_escortships",
+      "total_mudancas": 2,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].debugName",
+          "t": "~",
+          "de": "EckhartSecurity_EscortShips_Nyx",
+          "para": "EckhartSecurity_EscortShips_Nyx(NFR)"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "foxwellenforcement_escortships",
+      "total_mudancas": 4,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].debugName",
+          "t": "~",
+          "de": "FoxwellEnforcement_EscortShips_Stanton",
+          "para": "FoxwellEnforcement_EscortShips_Stanton(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].debugName",
+          "t": "~",
+          "de": "FoxwellEnforcement_EscortShips_Pyro",
+          "para": "FoxwellEnforcement_EscortShips_Pyro(NFR)"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "headhunters_destroyitems",
+      "total_mudancas": 25,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "HH_Pyro_RegionB_E_GenericXSOutposts_BombingRun",
+          "para": "HH_Pyro_RegionB_E_GenericXSOutposts_BombingRun(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "HH_Pyro_RegionA_Rank0_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "HH_Pyro_RegionA_Rank0_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "HH_Pyro_RegionA_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "HH_Pyro_RegionA_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "HH_Pyro_RegionB_Rank0_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "HH_Pyro_RegionB_Rank0_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "HH_Pyro_RegionB_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "HH_Pyro_RegionB_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "HH_Pyro_RegionC_Rank0_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "HH_Pyro_RegionC_Rank0_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "HH_Pyro_RegionC_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "HH_Pyro_RegionC_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "HH_Pyro_RegionD_Rank0_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "HH_Pyro_RegionD_Rank0_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "HH_Pyro_RegionD_VE_1AsteroidBase_Criminals_Sabotage",
+          "para": "HH_Pyro_RegionD_VE_1AsteroidBase_Criminals_Sabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "HH_Pyro_RegionA_M_2AsteroidBase_Criminals_MultiSabotage",
+          "para": "HH_Pyro_RegionA_M_2AsteroidBase_Criminals_MultiSabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "HH_Pyro_RegionB_M_2AsteroidBase_Criminals_MultiSabotage",
+          "para": "HH_Pyro_RegionB_M_2AsteroidBase_Criminals_MultiSabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "HH_Pyro_RegionC_M_2AsteroidBase_Criminals_MultiSabotage",
+          "para": "HH_Pyro_RegionC_M_2AsteroidBase_Criminals_MultiSabotage(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].debugName",
+          "t": "~",
+          "de": "HH_Pyro_RegionD_M_2AsteroidBase_Criminals_MultiSabotage",
+          "para": "HH_Pyro_RegionD_M_2AsteroidBase_Criminals_MultiSabotage(NFR)"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "headhunters_escortships",
+      "total_mudancas": 6,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].debugName",
+          "t": "~",
+          "de": "HeadHunters_EscortShips_Stanton",
+          "para": "HeadHunters_EscortShips_Stanton(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].debugName",
+          "t": "~",
+          "de": "HeadHunters_EscortShips_Pyro",
+          "para": "HeadHunters_EscortShips_Pyro(NFR)"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].debugName",
+          "t": "~",
+          "de": "HeadHunters_EscortShips_Nyx",
+          "para": "HeadHunters_EscortShips_Nyx(NFR)"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "noticeboard_nyx1",
+      "total_mudancas": 6,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_List].contracts[Contract].subContracts[SubContract].propertyOverrides[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"MissionProperty\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_List].contracts[Contract].subContracts[SubContract].propertyOverrides[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"MissionProperty\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_List].contracts[Contract].subContracts[SubContract].propertyOverrides[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"MissionProperty\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_List].contracts[Contract].subContracts[SubContract].propertyOverrides[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"MissionProperty\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_List].contracts[Contract].notForRelease",
+          "t": "~",
+          "de": false,
+          "para": true
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_List].contracts[Contract].debugName",
+          "t": "~",
+          "de": "NB_R_Local_CampsiteDeliver_BeerRun",
+          "para": "NB_R_Local_CampsiteDeliver_BeerRun[NFR]"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "rayari_careerboard",
+      "total_mudancas": 5,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.haulingOrderContent[HaulingOrderContent_Or]._Type_",
+          "t": "~",
+          "de": "HaulingOrderContent_EntityClass",
+          "para": "HaulingOrderContent_Or"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.haulingOrderContent[HaulingOrderContent_Or].entityClass",
+          "t": "-",
+          "de": "file://./../../../../../../../libs/foundry/records/entities/scitem/carryables/1h/harvestable_gatalafungus.json"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.haulingOrderContent[HaulingOrderContent_Or].minAmount",
+          "t": "-",
+          "de": 5
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.haulingOrderContent[HaulingOrderContent_Or].maxAmount",
+          "t": "-",
+          "de": 0
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_Career].contracts[CareerContract].paramOverrides.propertyOverrides[MissionProperty].value.haulingOrderContent[HaulingOrderContent_Or].options",
+          "t": "+",
+          "para": "[4 itens]"
+        }
+      ]
+    },
+    {
+      "categoria": "contracts/contractgenerator",
+      "arquivo": "thecollector",
+      "total_mudancas": 6,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_List].contracts[Contract].contractResults.contractResults[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractResult_LegacyReputation\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_List].contracts[Contract].contractResults.contractResults[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractResult_LegacyReputation\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_List].contracts[Contract].contractResults.contractResults[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractResult_LegacyReputation\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_List].contracts[Contract].contractResults.contractResults[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractResult_LegacyReputation\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_List].contracts[Contract].contractResults.contractResults[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractResult_LegacyReputation\"}"
+        },
+        {
+          "c": "_RecordValue_.generators[ContractGeneratorHandler_List].contracts[Contract].contractResults.contractResults[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"ContractResult_LegacyReputation\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities",
+      "arquivo": "shipselectorkiosk_levski",
+      "nome": "Screen",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SEntityInteractableParams].Interactable.InteractionPoints[SInteractionPointParams].InteractionPromptOffset.Position.z",
+          "t": "~",
+          "de": 0.6,
+          "para": 0.3
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "aegs_gladius_thruster_main",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.StaticEntityClassData[ThrusterMFXEntityParams].cutoffSpeed",
+          "t": "~",
+          "de": 65.0,
+          "para": 100.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "aegs_gladius_thruster_mav_joint_01",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.StaticEntityClassData[ThrusterMFXEntityParams].cutoffSpeed",
+          "t": "~",
+          "de": 65.0,
+          "para": 100.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "aegs_gladius_thruster_mav_joint_02",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.StaticEntityClassData[ThrusterMFXEntityParams].cutoffSpeed",
+          "t": "~",
+          "de": 65.0,
+          "para": 100.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "aegs_gladius_thruster_retro",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.StaticEntityClassData[ThrusterMFXEntityParams].cutoffSpeed",
+          "t": "~",
+          "de": 65.0,
+          "para": 100.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "aegs_hammerhead_gs_scitem_turret_rear_collector",
+      "nome": "Manned Turret",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SActorUsableParams].alignmentSlots[OperatorSeatAlignmentSlot].id",
+          "t": "~",
+          "de": "465a50a0-1aec-454b-89d4-67456ddda29c",
+          "para": "6120d6ea-4325-4541-8a37-9a9d550fc7c3"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "cargo_slot_boat_1slot",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[$proxy_cargo_01].Tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.7885ad0f-5908-4675-9dfa-434ed9a1d582\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "cargo_slot_grin_mtc_1slot",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[$proxy_cargo_01].Tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.7885ad0f-5908-4675-9dfa-434ed9a1d582\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "cargo_slot_grin_stv_1slot",
+      "nome": "<= PLACEHOLDER =>",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[$proxy_cargo_01].Tags[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.7885ad0f-5908-4675-9dfa-434ed9a1d582\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "controller_flight_orig_m60",
+      "nome": "Engine On",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[IFCSParams].boostSpeedForward",
+          "t": "~",
+          "de": 500.0,
+          "para": 550.0
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "screen_npc_fluffscreen",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.scene[RimBorder].layer",
+          "t": "~",
+          "de": 10,
+          "para": 9
+        },
+        {
+          "c": "_RecordValue_.scene[TypeText].layer",
+          "t": "~",
+          "de": 10,
+          "para": 9
+        },
+        {
+          "c": "_RecordValue_.scene[FluffImage].layer",
+          "t": "~",
+          "de": 5,
+          "para": 10
+        }
+      ]
+    },
+    {
+      "categoria": "entities/scitem",
+      "arquivo": "turret_automated_taln_aa_ground_missiles_destructible_securitynetwork_super",
+      "nome": "MTX-AA Turret",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SAttachableComponentParams].AttachDef.Localization.Name",
+          "t": "~",
+          "de": "@item_Name_Turret_Automated_TALN_AA_Ground_Missiles_Destructible_SecurityNetwork",
+          "para": "@item_Name_Turret_Automated_TALN_AA_Ground_Missiles_Destructible_SecurityNetwork_Super"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "krig_s65_stingray",
+      "nome": "Kruger S-65 Stingray",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_a2a_port].Flags",
+          "t": "~",
+          "de": "dockingport1 $uneditable",
+          "para": "dockingport1"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "krig_s65_stingray_ballistic",
+      "nome": "Kruger S-65 Stingray",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[SItemPortContainerComponentParams].Ports[hardpoint_a2a_port].Flags",
+          "t": "~",
+          "de": "dockingport1 $uneditable",
+          "para": "dockingport1"
+        }
+      ]
+    },
+    {
+      "categoria": "entities/spaceships",
+      "arquivo": "orig_m60",
+      "nome": "Origin M60",
+      "total_mudancas": 3,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.Components[VehicleComponentParams].vehicleCareer",
+          "t": "~",
+          "de": "@vehicle_focus_competition",
+          "para": "@vehicle_focus_combat"
+        },
+        {
+          "c": "_RecordValue_.Components[VehicleComponentParams].vehicleCareerRef",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/vehicle/careers/competition.json",
+          "para": "file://./../../../../../libs/foundry/records/vehicle/careers/combat.json"
+        },
+        {
+          "c": "_RecordValue_.Components[VehicleComponentParams].vehicleRoleRef",
+          "t": "~",
+          "de": "file://./../../../../../libs/foundry/records/vehicle/roles/racing.json",
+          "para": "file://./../../../../../libs/foundry/records/vehicle/roles/interceptor.json"
+        }
+      ]
+    },
+    {
+      "categoria": "sglobaltractorbeamparams",
+      "arquivo": "sglobaltractorbeamparams",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.alwaysUnlockedPortTag",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.7885ad0f-5908-4675-9dfa-434ed9a1d582\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "starmappreset",
+      "arquivo": "general",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.quantumTravelData",
+          "t": "~",
+          "de": "{\"_Type_\":\"StarMapQuantumTravelDataParams\"}",
+          "para": null
+        }
+      ]
+    },
+    {
+      "categoria": "tacticalquery/ttsqueries",
+      "arquivo": "capitalshipmannedturetcontent",
+      "total_mudancas": 8,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.content.conditions[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSInputBoolValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "tacticalquery/ttsqueries",
+      "arquivo": "defaultmannedturretcontent",
+      "total_mudancas": 8,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.content.conditions[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSInputBoolValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "tacticalquery/ttsqueries",
+      "arquivo": "defaultmannedturretcontentversusturrets",
+      "total_mudancas": 8,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.content.conditions[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSInputBoolValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "tacticalquery/ttsqueries",
+      "arquivo": "largemannedturretcontent",
+      "total_mudancas": 8,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.content.conditions[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSInputBoolValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "tacticalquery/ttsqueries",
+      "arquivo": "mediummannedturretcontent",
+      "total_mudancas": 8,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.content.conditions[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSInputBoolValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "tacticalquery/ttsqueries",
+      "arquivo": "smallmannedturretcontent",
+      "total_mudancas": 8,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.content.conditions[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSInputBoolValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "-",
+          "de": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        },
+        {
+          "c": "_RecordValue_.content.weights[]",
+          "t": "+",
+          "para": "{\"_Type_\":\"TQSWeightInputValue\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "tagdatabase",
+      "arquivo": "tagdatabase.tagdatabase",
+      "total_mudancas": 1,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.tags[Tag.d9d60984-468d-40de-a84c-e43d38b9ac36].children[Tag.6db8099d-431d-48a1-83ec-1e0609207309].children[]",
+          "t": "+",
+          "para": "{\"_RecordName_\":\"Tag.7885ad0f-5908-4675-9dfa-434ed9a1d582\",\"_Type_\":\"Tag\"}"
+        }
+      ]
+    },
+    {
+      "categoria": "tintpalettes/brand",
+      "arquivo": "orig_m60_blue_while_yellow",
+      "total_mudancas": 12,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.root.entryB.tintColor.r",
+          "t": "~",
+          "de": 182,
+          "para": 242
+        },
+        {
+          "c": "_RecordValue_.root.entryB.tintColor.g",
+          "t": "~",
+          "de": 182,
+          "para": 201
+        },
+        {
+          "c": "_RecordValue_.root.entryB.tintColor.b",
+          "t": "~",
+          "de": 182,
+          "para": 68
+        },
+        {
+          "c": "_RecordValue_.root.entryB.specColor.r",
+          "t": "~",
+          "de": 102,
+          "para": 40
+        },
+        {
+          "c": "_RecordValue_.root.entryB.specColor.g",
+          "t": "~",
+          "de": 102,
+          "para": 40
+        },
+        {
+          "c": "_RecordValue_.root.entryB.specColor.b",
+          "t": "~",
+          "de": 102,
+          "para": 40
+        },
+        {
+          "c": "_RecordValue_.root.entryC.tintColor.r",
+          "t": "~",
+          "de": 242,
+          "para": 255
+        },
+        {
+          "c": "_RecordValue_.root.entryC.tintColor.g",
+          "t": "~",
+          "de": 177,
+          "para": 255
+        },
+        {
+          "c": "_RecordValue_.root.entryC.tintColor.b",
+          "t": "~",
+          "de": 38,
+          "para": 255
+        },
+        {
+          "c": "_RecordValue_.root.entryC.specColor.r",
+          "t": "~",
+          "de": 40,
+          "para": 102
+        },
+        {
+          "c": "_RecordValue_.root.entryC.specColor.g",
+          "t": "~",
+          "de": 40,
+          "para": 102
+        },
+        {
+          "c": "_RecordValue_.root.entryC.specColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 102
+        }
+      ]
+    },
+    {
+      "categoria": "tintpalettes/brand",
+      "arquivo": "orig_m60_default",
+      "total_mudancas": 9,
+      "mudancas": [
+        {
+          "c": "_RecordValue_.root.entryB.tintColor.r",
+          "t": "~",
+          "de": 61,
+          "para": 239
+        },
+        {
+          "c": "_RecordValue_.root.entryB.tintColor.g",
+          "t": "~",
+          "de": 79,
+          "para": 239
+        },
+        {
+          "c": "_RecordValue_.root.entryB.tintColor.b",
+          "t": "~",
+          "de": 88,
+          "para": 239
+        },
+        {
+          "c": "_RecordValue_.root.entryC.tintColor.r",
+          "t": "~",
+          "de": 242,
+          "para": 255
+        },
+        {
+          "c": "_RecordValue_.root.entryC.tintColor.g",
+          "t": "~",
+          "de": 177,
+          "para": 255
+        },
+        {
+          "c": "_RecordValue_.root.entryC.tintColor.b",
+          "t": "~",
+          "de": 38,
+          "para": 255
+        },
+        {
+          "c": "_RecordValue_.root.entryC.specColor.r",
+          "t": "~",
+          "de": 40,
+          "para": 102
+        },
+        {
+          "c": "_RecordValue_.root.entryC.specColor.g",
+          "t": "~",
+          "de": 40,
+          "para": 102
+        },
+        {
+          "c": "_RecordValue_.root.entryC.specColor.b",
+          "t": "~",
+          "de": 40,
+          "para": 102
+        }
+      ]
+    }
+  ],
+  "textos": {
+    "en": {
+      "novos": [
+        {
+          "chave": "item_Name_Turret_Automated_TALN_AA_Ground_Missiles_Destructible_SecurityNetwork_S08",
+          "texto": "MT8-GL Turret"
+        }
+      ],
+      "removidos": [],
+      "alterados": []
+    },
+    "pt": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    },
+    "es": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    }
+  }
+}

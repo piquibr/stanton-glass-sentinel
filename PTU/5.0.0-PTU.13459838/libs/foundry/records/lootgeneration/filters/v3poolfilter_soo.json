@@ -1,0 +1,23 @@
+{
+  "_RecordName_": "PoolFilterRecord.V3PoolFilter_SOO",
+  "_RecordId_": "4ea61d52-3de4-4440-ba3f-022e5722b2b0",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "PoolFilterRecord",
+    "filter": {
+      "_Type_": "PoolFilter_Sequence",
+      "filters": [
+        {
+          "_Type_": "PoolFilterInstance",
+          "name": "Event ",
+          "mode": "Additive",
+          "filter": {
+            "_Type_": "PoolFilter_Tags",
+            "tagFilter": {
+              "_Type_": "TagsDNFTerm",
+              "positiveTags": [
+                {
+                  "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                  "_RecordName_": "Tag.8ae3df04-8e7b-4ad0-a6f3-9b4099edfb04",
+                  "_RecordId_": "8ae3df04-8e7b-4ad0-a6f3-9b4099edfb04"}],
+              "negativeTags": []}}}]}}}

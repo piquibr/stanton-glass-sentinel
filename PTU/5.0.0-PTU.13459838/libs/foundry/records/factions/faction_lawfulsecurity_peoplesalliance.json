@@ -1,0 +1,24 @@
+{
+  "_RecordName_": "Faction.Faction_LawfulSecurity_PeoplesAlliance",
+  "_RecordId_": "af649085-0576-47fc-9bbe-1d6f887d4d9b",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "Faction",
+    "name": "@PeoplesAlliance_RepUI_Name",
+    "description": "@PeoplesAlliance_RepUI_Description",
+    "defaultReaction": "Neutral",
+    "alliedFactions": [
+      "file://./../../../../libs/foundry/records/factions/faction_special_alliedtoall.json",
+      "file://./../../../../libs/foundry/records/factions/faction_creature_neutral_livestock.json"],
+    "enemyFactions": [],
+    "friendlyFireBehaviorOverrides": [
+      {
+        "_Type_": "FriendlyFireReactionOverride",
+        "reactionType": "Neutral",
+        "shouldAllowFriendlyFire": false}],
+    "factionType": "PrivateSecurity",
+    "ableToArrest": false,
+    "policesLawfulTrespass": true,
+    "policesCriminality": true,
+    "noLegalRights": false,
+    "factionReputationRef": null}}
