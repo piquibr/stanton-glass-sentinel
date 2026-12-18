@@ -1,0 +1,20 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Powerable_Antenna",
+  "_RecordId_": "95901428-8ff2-4a45-b010-ef9fe2f80d3c",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.872b6ba4-ce91-461a-a66d-c739f7f5dd3d",
+          "_RecordId_": "872b6ba4-ce91-461a-a66d-c739f7f5dd3d"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.2792a744-e1e5-48a2-8f84-e842684d8079",
+          "_RecordId_": "2792a744-e1e5-48a2-8f84-e842684d8079"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/powerableantenna.json"}}

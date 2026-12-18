@@ -1,0 +1,15 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_NonCombatant_Engineer_MidWealth_Covalex",
+  "_RecordId_": "5bbdc2f5-a07e-4bd9-8fbd-5f34fe6c76ed",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_male_midwealth_engineer_covalex.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_female_midwealth_engineer_covalex.json"}]}}

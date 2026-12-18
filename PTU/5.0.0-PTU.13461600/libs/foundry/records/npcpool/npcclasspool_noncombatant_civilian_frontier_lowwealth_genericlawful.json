@@ -1,0 +1,15 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_NonCombatant_Civilian_Frontier_LowWealth_GenericLawful",
+  "_RecordId_": "922cebd4-a118-4591-8edf-83db796d25db",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_male_lowwealth_civilian_frontier_genericlawful.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_female_lowwealth_civilian_frontier_genericlawful.json"}]}}

@@ -1,0 +1,18 @@
+{
+  "_RecordName_": "MissionScenario.ORS_MissionScenario",
+  "_RecordId_": "cb3a02eb-ed90-4349-acc1-cb82dff36ddf",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "MissionScenario",
+    "name": "ORS_Scenario",
+    "description": "Start this scenario to activate the ORS",
+    "variables": [],
+    "cycles": [],
+    "schedule": {
+      "_Type_": "MissionScenarioSchedule",
+      "enabled": false,
+      "start_constraint": null,
+      "end_constraint": null,
+      "recurrence": null},
+    "auto_create": true,
+    "track_progress": true}}

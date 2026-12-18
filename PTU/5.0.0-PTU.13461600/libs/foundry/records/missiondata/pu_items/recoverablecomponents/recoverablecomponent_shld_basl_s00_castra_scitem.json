@@ -1,0 +1,19 @@
+{
+  "_RecordName_": "MissionItem.RecoverableComponent_SHLD_BASL_S00_Castra_SCItem",
+  "_RecordId_": "ae227637-d68f-4bb3-bfb8-a997c3233242",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "MissionItem",
+    "tags": [],
+    "stringVariants": {
+      "_Type_": "MissionStringVariants",
+      "variants": [
+        {
+          "_Type_": "MissionStringVariant",
+          "tag": {
+            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.0130de18-97e2-4d4c-9bb1-3e7ef5fd0490",
+            "_RecordId_": "0130de18-97e2-4d4c-9bb1-3e7ef5fd0490"},
+          "string": "@item_TypeShield"}]},
+    "weighting": 1.0,
+    "entityClass": "file://./../../../../../../libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_basl_s00_castra_scitem.json"}}

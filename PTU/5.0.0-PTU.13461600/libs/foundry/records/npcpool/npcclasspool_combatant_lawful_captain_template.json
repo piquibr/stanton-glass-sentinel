@@ -1,0 +1,11 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Lawful_Captain_TEMPLATE",
+  "_RecordId_": "4c84642a-f3d6-49a5-ad81-2da5843f4fe9",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_lawful_captain_genericlawful.json"}]}}

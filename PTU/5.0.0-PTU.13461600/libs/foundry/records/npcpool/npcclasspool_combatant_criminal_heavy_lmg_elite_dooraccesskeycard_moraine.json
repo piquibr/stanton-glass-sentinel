@@ -1,0 +1,15 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Criminal_Heavy_LMG_Elite_DoorAccessKeycard_Moraine",
+  "_RecordId_": "66ce7181-7169-46ce-9d30-66bb4962abc5",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 50.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_heavy_lmg_elite_dooraccesskeycard_moraine.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 35.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_heavy_lmg_elite_dooraccesskeycard_moraine_mediumsec.json"}]}}

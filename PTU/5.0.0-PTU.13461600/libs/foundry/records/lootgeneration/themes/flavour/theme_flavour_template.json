@@ -1,0 +1,34 @@
+{
+  "_RecordName_": "LootThemeRecord.Theme_Flavour_TEMPLATE",
+  "_RecordId_": "a4b518ec-a05f-4338-9bcc-8267d4b863df",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "LootThemeRecord",
+    "theme": {
+      "_Type_": "LootTheme_Manual",
+      "tags": {
+        "_Type_": "TagList",
+        "tags": [
+          {
+            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.ec5b3b9c-7d33-47ef-90a3-fc1ade5d3fef",
+            "_RecordId_": "ec5b3b9c-7d33-47ef-90a3-fc1ade5d3fef"}]},
+      "poolFilters": {
+        "_Type_": "PoolFilter_Sequence",
+        "filters": []},
+      "secondaryChoices": [
+        {
+          "_Type_": "LootV3SecondaryChoicesLayer",
+          "name": "Flavour",
+          "choices": [
+            {
+              "_Type_": "LootV3SecondaryChoiceEntry",
+              "name": "Flavour",
+              "weight": 1.0,
+              "selector": {
+                "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+                "tags": {
+                  "_Type_": "TagsDNFTerm",
+                  "positiveTags": [],
+                  "negativeTags": []}},
+              "subThemeModifier": null}]}]}}}

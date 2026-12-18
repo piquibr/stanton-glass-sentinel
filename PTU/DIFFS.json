@@ -3,6 +3,24 @@
   "canal": "PTU",
   "versoes": [
     {
+      "versao": "5.0.0-PTU.13461600",
+      "de": "5.0.0-PTU.13459838",
+      "changelist": "13461600",
+      "build": "5.0.205.26720",
+      "data_build": "Fri Dec 18 2026",
+      "build_id": "7333c49c-779d-44ad-a77b-5d4609bfe6c5",
+      "shelved": "13464147",
+      "gerado": "2026-12-18T09:46:30Z",
+      "totais": {
+        "novos": 0,
+        "removidos": 0,
+        "alterados": 0,
+        "mudancas_comuns": 0,
+        "registros_com_mudanca_propria": 0,
+        "arquivos_git": 2
+      }
+    },
+    {
       "versao": "5.0.0-PTU.13459838",
       "de": "5.0.0-PTU.13441759-r2",
       "changelist": "13459838",

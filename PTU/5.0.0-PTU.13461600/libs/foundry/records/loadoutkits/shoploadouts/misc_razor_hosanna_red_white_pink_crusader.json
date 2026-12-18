@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LoadoutKit.MISC_Razor_Hosanna_Red_White_Pink_Crusader",
+  "_RecordId_": "8ea63f31-d539-4853-86ac-c7a2e9cb6146",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LoadoutKit",
+    "name": "@item_NameRazor_Paint_Red_White_Pink_Crusader",
+    "description": "@item_DescRazor_Paint_Red_White_Pink_Crusader",
+    "loadout": {
+      "_Type_": "SItemPortLoadoutManualParams",
+      "WearRange": null,
+      "DirtRange": null,
+      "SkipInventoryItemsOnMissionEntities": false,
+      "InventoryItems": [],
+      "entries": [
+        {
+          "_Type_": "SItemPortLoadoutEntryParams",
+          "itemPortName": "hardpoint_paint",
+          "entityClassName": "",
+          "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/paints/paint_razor_red_white_pink_crusader.json",
+          "inventoryContainer": null,
+          "loadout": null}]}}}

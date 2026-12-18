@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "LocationResourceSlot.BombingRun",
+  "_RecordId_": "e0ec2c0f-548a-4bd8-a754-ac3791c44041",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "LocationResourceSlot",
+    "autoConsumeIfPlayerAtLocation": true,
+    "numberOfResourceSlotsPerEntity": 1}}

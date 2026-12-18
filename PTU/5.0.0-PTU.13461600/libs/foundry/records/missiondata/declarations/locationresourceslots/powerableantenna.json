@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "LocationResourceSlot.PowerableAntenna",
+  "_RecordId_": "2f8401fd-8dc1-4d74-88f7-4ddeb6ebee9c",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationResourceSlot",
+    "autoConsumeIfPlayerAtLocation": true,
+    "numberOfResourceSlotsPerEntity": 1}}

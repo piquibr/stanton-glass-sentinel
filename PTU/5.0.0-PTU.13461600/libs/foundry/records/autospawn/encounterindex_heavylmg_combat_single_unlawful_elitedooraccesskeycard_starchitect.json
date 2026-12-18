@@ -1,0 +1,26 @@
+{
+  "_RecordName_": "EncounterIndex.EncounterIndex_HeavyLMG_Combat_Single_Unlawful_EliteDoorAccessKeycard_Starchitect",
+  "_RecordId_": "91ded399-8120-437d-b480-345cc0e8fe18",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "EncounterIndex",
+    "encounters": [
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combat_heavy_lmg_single_elitedooraccesskeycard_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatMedium",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combat_heavy_lmg_single_elitedooraccesskeycard_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatHard",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combat_heavy_lmg_single_elitedooraccesskeycard_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "SocialEasy",
+        "autoSpawns": []}]}}

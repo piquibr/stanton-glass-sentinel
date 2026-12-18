@@ -1,0 +1,29 @@
+{
+  "_RecordName_": "CommsNotification.MCN_NineTails_MendoRen_Lieutenant1_Death",
+  "_RecordId_": "fbe78927-f591-47bf-b761-15db82f350c2",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.743dbe70-30f5-4e67-b989-06ae6beac608",
+          "_RecordId_": "743dbe70-30f5-4e67-b989-06ae6beac608"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.1679444d-66d7-4d58-a712-0121e9df54c9",
+          "_RecordId_": "1679444d-66d7-4d58-a712-0121e9df54c9"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.a3d50595-3ce6-4d7e-8130-3ef2924a2869",
+          "_RecordId_": "a3d50595-3ce6-4d7e-8130-3ef2924a2869"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.9c132978-099a-46bc-9b19-9d77bcef8b9b",
+          "_RecordId_": "9c132978-099a-46bc-9b19-9d77bcef8b9b"}]},
+    "communicationName": "file://./../../../../../../../libs/foundry/records/communicationname/missioncommunications/soo/soo_mendoren_lieutenant1_death.json",
+    "characterEntityClass": "file://./../../../../../../../libs/foundry/records/actor/actors/ninetails/pu_human-ninetails-superboss-male-mendoren.json",
+    "fakeCommsAudioEntityClass": null,
+    "stage": "file://./../../../../../../../libs/foundry/records/commsnotificationstages/cns_test.json"}}

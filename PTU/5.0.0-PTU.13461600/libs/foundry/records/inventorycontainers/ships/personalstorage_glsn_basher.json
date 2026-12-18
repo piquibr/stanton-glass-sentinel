@@ -1,0 +1,17 @@
+{
+  "_RecordName_": "InventoryContainer.PersonalStorage_GLSN_Basher",
+  "_RecordId_": "227863c0-fb92-4c4e-a0f7-9f7b2fe71d0e",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "InventoryContainer",
+    "excludedItemSubTypes": [],
+    "interiorDimensions": {
+      "_Type_": "Vec3",
+      "x": 2.0,
+      "y": 2.0,
+      "z": 2.0},
+    "inventoryType": {
+      "_Type_": "InventoryClosedContainerType",
+      "capacity": {
+        "_Type_": "SStandardCargoUnit",
+        "standardCargoUnits": 0.65}}}}

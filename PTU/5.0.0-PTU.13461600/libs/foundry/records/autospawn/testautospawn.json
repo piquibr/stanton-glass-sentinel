@@ -1,0 +1,39 @@
+{
+  "_RecordName_": "AutoSpawn.TestAutoSpawn",
+  "_RecordId_": "963d76e5-c8f0-4aac-9093-4d2d000009ef",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawn",
+    "autoSpawnData": {
+      "_Type_": "AutoSpawnData",
+      "class": {
+        "_Type_": "AutoSpawnArchetype",
+        "archetype": [
+          {
+            "_Type_": "NPCArchetypeWeight",
+            "weight": 1.0,
+            "record": "file://./../../../../libs/foundry/records/npcpool/npcarchetype_combatant_light_smg.json"}]},
+      "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_salamanders.json",
+      "initialActivity": "Guard",
+      "onSpawnAssignment": {
+        "_Type_": "ScheduleAreaAssignment",
+        "areaPositiveTags": {
+          "_Type_": "TagList",
+          "tags": [
+            {
+              "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.622be3a0-f08e-4253-99f2-b582e7e4a846",
+              "_RecordId_": "622be3a0-f08e-4253-99f2-b582e7e4a846"}]},
+        "areaNegativeTags": {
+          "_Type_": "TagList",
+          "tags": []}},
+      "minGroupSize": 4,
+      "maxGroupSize": 4,
+      "maxConcurrentSpawns": 4,
+      "maxSpawns": -1,
+      "minSpawnDelay": 60.0,
+      "maxSpawnDelay": 60.0,
+      "inventoryItems": [],
+      "entityTags": {
+        "_Type_": "TagList",
+        "tags": []}}}}

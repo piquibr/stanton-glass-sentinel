@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "InteriorMapSectionDefinition.Galaxy_Deck_2",
+  "_RecordId_": "5cdec5c7-51f1-4bee-bd7d-deb3aa1b6dd9",
+  "_RecordTag_": "Ship",
+  "_RecordValue_": {
+    "_Type_": "InteriorMapSectionDefinition",
+    "name": "@vehicle_deck_upper",
+    "restrictViewBounds": false}}

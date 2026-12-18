@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "LocationResourceSlot.DestroyServers",
+  "_RecordId_": "88f0e269-0f26-4947-a91e-719a935ad1db",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationResourceSlot",
+    "autoConsumeIfPlayerAtLocation": true,
+    "numberOfResourceSlotsPerEntity": 1}}

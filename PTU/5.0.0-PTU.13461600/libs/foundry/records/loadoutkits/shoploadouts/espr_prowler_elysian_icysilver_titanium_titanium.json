@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LoadoutKit.ESPR_Prowler_Elysian_IcySilver_Titanium_Titanium",
+  "_RecordId_": "78f0b843-fa3d-45ab-8d2d-809f0f73efc4",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LoadoutKit",
+    "name": "@item_NameProwler_Paint_IcySilver_Titanium_Titanium",
+    "description": "@item_DescProwler_Paint_IcySilver_Titanium_Titanium",
+    "loadout": {
+      "_Type_": "SItemPortLoadoutManualParams",
+      "WearRange": null,
+      "DirtRange": null,
+      "SkipInventoryItemsOnMissionEntities": false,
+      "InventoryItems": [],
+      "entries": [
+        {
+          "_Type_": "SItemPortLoadoutEntryParams",
+          "itemPortName": "hardpoint_paint",
+          "entityClassName": "",
+          "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/paints/paint_prowler_icysilver_titanium_titanium.json",
+          "inventoryContainer": null,
+          "loadout": null}]}}}

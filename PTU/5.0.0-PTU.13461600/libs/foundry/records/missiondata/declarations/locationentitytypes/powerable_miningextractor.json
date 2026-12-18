@@ -1,0 +1,20 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Powerable_MiningExtractor",
+  "_RecordId_": "8cde2fcd-0479-44e6-b726-bc2e7752c473",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.872b6ba4-ce91-461a-a66d-c739f7f5dd3d",
+          "_RecordId_": "872b6ba4-ce91-461a-a66d-c739f7f5dd3d"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.85294603-09bd-4cd4-93ba-25a1f9748450",
+          "_RecordId_": "85294603-09bd-4cd4-93ba-25a1f9748450"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/powerableextractor.json"}}

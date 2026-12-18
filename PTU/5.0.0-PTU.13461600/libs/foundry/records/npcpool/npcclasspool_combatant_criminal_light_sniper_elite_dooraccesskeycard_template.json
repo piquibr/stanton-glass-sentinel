@@ -1,0 +1,19 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Criminal_Light_Sniper_Elite_DoorAccessKeycard_TEMPLATE",
+  "_RecordId_": "ccf601b7-3bf7-46bd-9674-3cb6fffd47da",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 50.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_light_sniper_ninetails.json"},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 35.0,
+        "npcClass": null},
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 15.0,
+        "npcClass": null}]}}

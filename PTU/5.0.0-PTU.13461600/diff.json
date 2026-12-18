@@ -1,0 +1,93 @@
+{
+  "esquema": 1,
+  "canal": "PTU",
+  "de": {
+    "versao": "5.0.0-PTU.13459838",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13459838",
+      "pasta": "PTU/5.0.0-PTU.13459838",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.205.24958",
+        "BuildDateStamp": "Thu Dec 17 2026",
+        "BuildId": "36553419-b6bf-406b-a67d-a6d5ba0eaa1e",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": ""
+      },
+      "data_p4k": {
+        "bytes": 168184647680,
+        "modificado": "2026-12-17 21:35 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-17",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66770,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3429347314
+      }
+    }
+  },
+  "para": {
+    "versao": "5.0.0-PTU.13461600",
+    "manifesto": {
+      "canal": "PTU",
+      "versao": "5.0.0",
+      "changelist": "13461600",
+      "pasta": "PTU/5.0.0-PTU.13461600",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.205.26720",
+        "BuildDateStamp": "Fri Dec 18 2026",
+        "BuildId": "7333c49c-779d-44ad-a77b-5d4609bfe6c5",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": "13464147"
+      },
+      "data_p4k": {
+        "bytes": 168186736640,
+        "modificado": "2026-12-18 10:12 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-18",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66770,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3429347314
+      }
+    }
+  },
+  "gerado": "2026-12-18T09:46:30Z",
+  "totais": {
+    "novos": 0,
+    "removidos": 0,
+    "alterados": 0,
+    "mudancas_comuns": 0,
+    "registros_com_mudanca_propria": 0,
+    "arquivos_git": 2
+  },
+  "categorias": [],
+  "novos": [],
+  "removidos": [],
+  "comuns": [],
+  "registros": [],
+  "textos": {
+    "en": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    },
+    "pt": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    },
+    "es": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    }
+  }
+}

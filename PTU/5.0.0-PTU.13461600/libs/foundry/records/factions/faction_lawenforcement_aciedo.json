@@ -1,0 +1,24 @@
+{
+  "_RecordName_": "Faction.Faction_LawEnforcement_Aciedo",
+  "_RecordId_": "4e429470-4d4e-4c2b-a4ac-4de42ada16e0",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "Faction",
+    "name": "@Aciedo_RepUI_Name",
+    "description": "@Aciedo_RepUI_Description",
+    "defaultReaction": "Neutral",
+    "alliedFactions": [
+      "file://./../../../../libs/foundry/records/factions/faction_special_alliedtoall.json"],
+    "enemyFactions": [
+      "file://./../../../../libs/foundry/records/factions/faction_creature_hostile_generic.json"],
+    "friendlyFireBehaviorOverrides": [
+      {
+        "_Type_": "FriendlyFireReactionOverride",
+        "reactionType": "Neutral",
+        "shouldAllowFriendlyFire": false}],
+    "factionType": "LawEnforcement",
+    "ableToArrest": true,
+    "policesLawfulTrespass": true,
+    "policesCriminality": true,
+    "noLegalRights": false,
+    "factionReputationRef": "file://./../../../../libs/foundry/records/factions/factionreputation/factionreputation_aciedo.json"}}

@@ -1,0 +1,24 @@
+{
+  "_RecordName_": "Faction.Faction_Reputation_LawfulSecurity_Foxwell",
+  "_RecordId_": "21c61135-e8ee-459c-8f61-4550b8c02c58",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "Faction",
+    "name": "@Foxwell_RepUI_Name",
+    "description": "@LOC_EMPTY",
+    "defaultReaction": "Neutral",
+    "alliedFactions": [
+      "file://./../../../../libs/foundry/records/factions/faction_special_alliedtoall.json",
+      "file://./../../../../libs/foundry/records/factions/faction_creature_neutral_livestock.json"],
+    "enemyFactions": [],
+    "friendlyFireBehaviorOverrides": [
+      {
+        "_Type_": "FriendlyFireReactionOverride",
+        "reactionType": "Neutral",
+        "shouldAllowFriendlyFire": false}],
+    "factionType": "PrivateSecurity",
+    "ableToArrest": false,
+    "policesLawfulTrespass": true,
+    "policesCriminality": true,
+    "noLegalRights": false,
+    "factionReputationRef": "file://./../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_foxwellenforcement.json"}}
