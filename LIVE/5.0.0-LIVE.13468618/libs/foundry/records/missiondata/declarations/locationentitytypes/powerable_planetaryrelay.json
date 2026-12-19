@@ -1,0 +1,20 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Powerable_PlanetaryRelay",
+  "_RecordId_": "2f32f4ef-b52d-49de-9792-69ecdc768a88",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.872b6ba4-ce91-461a-a66d-c739f7f5dd3d",
+          "_RecordId_": "872b6ba4-ce91-461a-a66d-c739f7f5dd3d"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.2e87e914-3775-45a3-87ff-2c3810c77807",
+          "_RecordId_": "2e87e914-3775-45a3-87ff-2c3810c77807"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/powerablerelay.json"}}

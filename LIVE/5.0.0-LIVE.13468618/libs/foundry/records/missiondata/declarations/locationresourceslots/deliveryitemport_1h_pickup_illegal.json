@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "LocationResourceSlot.DeliveryItemPort_1H_Pickup_Illegal",
+  "_RecordId_": "9c33e408-5ac9-4bac-9219-be31d3f001bf",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationResourceSlot",
+    "autoConsumeIfPlayerAtLocation": false,
+    "numberOfResourceSlotsPerEntity": 1}}

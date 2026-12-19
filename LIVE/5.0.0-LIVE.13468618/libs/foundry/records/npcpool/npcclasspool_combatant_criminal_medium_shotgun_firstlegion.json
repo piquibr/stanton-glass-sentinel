@@ -1,0 +1,11 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Criminal_Medium_Shotgun_FirstLegion",
+  "_RecordId_": "6036886e-02bb-4892-9c48-997b14ad3f9b",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_medium_shotgun_firstlegion.json"}]}}

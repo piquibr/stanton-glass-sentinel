@@ -1,0 +1,27 @@
+{
+  "_RecordName_": "EncounterIndex.EncounterIndex_Techie_Combat_Single_EliteDoorAccessKeycard_Starchitect",
+  "_RecordId_": "8a12e21b-510e-44bb-819f-463265c3f013",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "EncounterIndex",
+    "encounters": [
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combat_light_smg_single_elitedooraccesskeycard_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatMedium",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combat_light_smg_single_elitedooraccesskeycard_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatHard",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combat_light_smg_single_elitedooraccesskeycard_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "SocialEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combat_light_smg_single_elitedooraccesskeycard_starchitect.json"]}]}}

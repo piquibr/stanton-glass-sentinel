@@ -1,0 +1,352 @@
+{
+  "_RecordName_": "ContractGenerator.InterSec_BoardShip",
+  "_RecordId_": "8d81a125-ef3e-42a2-9c71-99a3d7179421",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "ContractGenerator",
+    "generators": [
+      {
+        "_Type_": "ContractGeneratorHandler_Career",
+        "notForRelease": false,
+        "workInProgress": false,
+        "debugName": "InterSec_BoardShip",
+        "localGeneratorParams": null,
+        "required_active_scenarios": [],
+        "defaultAvailability": {
+          "_Type_": "ContractAvailability",
+          "prerequisites": [
+            {
+              "_Type_": "ContractPrerequisite_Locality",
+              "localityAvailable": "file://./../../../../../../../libs/foundry/records/missiondata/pu_missionlocality/nyx.json"}],
+          "notifyOnAvailable": false,
+          "maxPlayersPerInstance": 1,
+          "onceOnly": false,
+          "availableInPrison": false,
+          "canReacceptAfterAbandoning": true,
+          "abandonedCooldownTime": 1.0,
+          "abandonedCooldownTimeVariation": 1.0,
+          "canReacceptAfterFailing": true,
+          "hasPersonalCooldown": false,
+          "personalCooldownTime": 1.0,
+          "personalCooldownTimeVariation": 1.0,
+          "hideInMobiGlas": false,
+          "missionBoardAvailability": "None"},
+        "contractParams": {
+          "_Type_": "ContractParamOverrides",
+          "stringParamOverrides": [
+            {
+              "_Type_": "ContractStringParam",
+              "param": "Contractor",
+              "value": "@InterSec_From"}],
+          "boolParamOverrides": [],
+          "intParamOverrides": [],
+          "propertyTagReplacement": [],
+          "propertyOverrides": [
+            {
+              "_Type_": "MissionProperty",
+              "missionVariableName": "MissionAccept_CN",
+              "extendedTextToken": "",
+              "value": {
+                "_Type_": "MissionPropertyValue_Tags",
+                "tags": {
+                  "_Type_": "TagList",
+                  "tags": [
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                      "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27"},
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                      "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366"},
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                      "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9"},
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+                      "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264"}]},
+                "negativeTags": {
+                  "_Type_": "TagList",
+                  "tags": []},
+                "options": []}},
+            {
+              "_Type_": "MissionProperty",
+              "missionVariableName": "MissionAbandon_CN",
+              "extendedTextToken": "",
+              "value": {
+                "_Type_": "MissionPropertyValue_Tags",
+                "tags": {
+                  "_Type_": "TagList",
+                  "tags": [
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                      "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27"},
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                      "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366"},
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                      "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9"},
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.f0c0c441-e205-4d44-8743-620228b7eee4",
+                      "_RecordId_": "f0c0c441-e205-4d44-8743-620228b7eee4"}]},
+                "negativeTags": {
+                  "_Type_": "TagList",
+                  "tags": []},
+                "options": []}},
+            {
+              "_Type_": "MissionProperty",
+              "missionVariableName": "MissionFail_CN",
+              "extendedTextToken": "",
+              "value": {
+                "_Type_": "MissionPropertyValue_Tags",
+                "tags": {
+                  "_Type_": "TagList",
+                  "tags": [
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                      "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27"},
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                      "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366"},
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                      "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9"},
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.c6545fb0-a59e-4753-99b4-1720b67148ef",
+                      "_RecordId_": "c6545fb0-a59e-4753-99b4-1720b67148ef"}]},
+                "negativeTags": {
+                  "_Type_": "TagList",
+                  "tags": []},
+                "options": []}},
+            {
+              "_Type_": "MissionProperty",
+              "missionVariableName": "MissionComplete_CN",
+              "extendedTextToken": "",
+              "value": {
+                "_Type_": "MissionPropertyValue_Tags",
+                "tags": {
+                  "_Type_": "TagList",
+                  "tags": [
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.ed75fbfc-5ab5-4938-9bf5-093b435dde27",
+                      "_RecordId_": "ed75fbfc-5ab5-4938-9bf5-093b435dde27"},
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.9143ac19-c526-475c-a8b4-c5597e377366",
+                      "_RecordId_": "9143ac19-c526-475c-a8b4-c5597e377366"},
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.c9496c18-63d2-482b-8996-b1e566d6f5a9",
+                      "_RecordId_": "c9496c18-63d2-482b-8996-b1e566d6f5a9"},
+                    {
+                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553",
+                      "_RecordId_": "efc3695e-fbb3-4cd5-9ce3-a6ca0fdb8553"}]},
+                "negativeTags": {
+                  "_Type_": "TagList",
+                  "tags": []},
+                "options": []}}],
+          "modifierOverrides": [],
+          "missionTypeOverride": "file://./../../../../../../../libs/foundry/records/missiontype/pu/mercenary.json",
+          "overridePhaseMissionDetailsDisplayInfo": []},
+        "introContracts": [],
+        "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_intersecdefensesolutions.json",
+        "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+        "contracts": [
+          {
+            "_Type_": "CareerContract",
+            "id": "e7bc7028-6275-4a3a-8fca-706ffa20e546",
+            "notForRelease": false,
+            "workInProgress": false,
+            "debugName": "InterSec_BoardShip",
+            "template": "file://./../../../../../../../libs/foundry/records/contracts/contracttemplates/boardship.json",
+            "required_active_scenarios": [],
+            "paramOverrides": {
+              "_Type_": "ContractParamOverrides",
+              "stringParamOverrides": [
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Title",
+                  "value": "@Intersec_BoardShip_ShatteredBlade_Title_001"},
+                {
+                  "_Type_": "ContractStringParam",
+                  "param": "Description",
+                  "value": "@Intersec_BoardShip_ShatteredBlade_Desc_001"}],
+              "boolParamOverrides": [],
+              "intParamOverrides": [],
+              "propertyTagReplacement": [],
+              "propertyOverrides": [
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "MissionLocation_BP",
+                  "extendedTextToken": "Location",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_Location",
+                    "matchConditions": [
+                      {
+                        "_Type_": "DataSetMatchCondition_TagSearch",
+                        "tagSearch": [
+                          {
+                            "_Type_": "TagSearchTerm",
+                            "positiveTags": [
+                              {
+                                "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                "_RecordName_": "Tag.65ae3316-b395-41e0-883f-c0506882953c",
+                                "_RecordId_": "65ae3316-b395-41e0-883f-c0506882953c"},
+                              {
+                                "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                "_RecordName_": "Tag.6c17f52e-4586-4203-af9a-188b844a57bc",
+                                "_RecordId_": "6c17f52e-4586-4203-af9a-188b844a57bc"}],
+                            "negativeTags": [
+                              {
+                                "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                "_RecordName_": "Tag.a98e69d7-a578-4208-a94e-39b92553916b",
+                                "_RecordId_": "a98e69d7-a578-4208-a94e-39b92553916b"},
+                              {
+                                "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                "_RecordName_": "Tag.5fa026c4-21cc-46e5-801d-ca4e4c9b5fcf",
+                                "_RecordId_": "5fa026c4-21cc-46e5-801d-ca4e4c9b5fcf"},
+                              {
+                                "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                "_RecordName_": "Tag.f5e04773-de5c-497f-828a-4a9440b3c13b",
+                                "_RecordId_": "f5e04773-de5c-497f-828a-4a9440b3c13b"},
+                              {
+                                "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                "_RecordName_": "Tag.5bad39a1-9cf5-4481-9e7b-96a67c8198f7",
+                                "_RecordId_": "5bad39a1-9cf5-4481-9e7b-96a67c8198f7"}]}],
+                        "tagType": "General"}],
+                    "resourceTags": [
+                      {
+                        "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.6804b0a9-b01d-4c9a-8063-67784bd0f021",
+                        "_RecordId_": "6804b0a9-b01d-4c9a-8063-67784bd0f021"}]}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "ShipToBoard_BP",
+                  "extendedTextToken": "Ship",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_ShipSpawnDescriptions",
+                    "spawnDescriptions": [
+                      {
+                        "_Type_": "SpawnDescription_ShipGroup",
+                        "Name": "CaterpillarToBoard",
+                        "embeddedName": null,
+                        "ships": [
+                          {
+                            "_Type_": "SpawnDescription_ShipOptions",
+                            "options": [
+                              {
+                                "_Type_": "SpawnDescription_Ship",
+                                "tags": {
+                                  "_Type_": "TagList",
+                                  "tags": [
+                                    {
+                                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                      "_RecordName_": "Tag.af59d70b-b36e-4f7b-8808-a603aded37af",
+                                      "_RecordId_": "af59d70b-b36e-4f7b-8808-a603aded37af"},
+                                    {
+                                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                      "_RecordName_": "Tag.c1662714-e8aa-4609-85ce-e236630d0935",
+                                      "_RecordId_": "c1662714-e8aa-4609-85ce-e236630d0935"}]},
+                                "negativeTags": {
+                                  "_Type_": "TagList",
+                                  "tags": [
+                                    {
+                                      "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                                      "_RecordName_": "Tag.413b727a-b958-4e1e-87b4-c6347ea43d58",
+                                      "_RecordId_": "413b727a-b958-4e1e-87b4-c6347ea43d58"}]},
+                                "markupTags": {
+                                  "_Type_": "TagList",
+                                  "tags": []},
+                                "entityTags": {
+                                  "_Type_": "TagList",
+                                  "tags": []},
+                                "concurrentAmount": 1,
+                                "crewInheritsLocationFaction": false,
+                                "includeLocationAISpawnTags": false,
+                                "nameProperty": null,
+                                "weight": 1.0,
+                                "initialDamageSettings": "file://./../../../../../../../libs/foundry/records/initialdamageoverrides/salvageinitialdamage/salvagecontractor_highdamage.json"}]}]}],
+                    "allowedForMissionRestrictedDeliveries": false}},
+                {
+                  "_Type_": "MissionProperty",
+                  "missionVariableName": "TargetsOnBoard_BP",
+                  "extendedTextToken": "",
+                  "value": {
+                    "_Type_": "MissionPropertyValue_Tags",
+                    "tags": {
+                      "_Type_": "TagList",
+                      "tags": [
+                        {
+                          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                          "_RecordName_": "Tag.af59d70b-b36e-4f7b-8808-a603aded37af",
+                          "_RecordId_": "af59d70b-b36e-4f7b-8808-a603aded37af"}]},
+                    "negativeTags": {
+                      "_Type_": "TagList",
+                      "tags": []},
+                    "options": []}}],
+              "modifierOverrides": [],
+              "missionTypeOverride": null,
+              "overridePhaseMissionDetailsDisplayInfo": []},
+            "subContracts": [],
+            "additionalPrerequisites": [],
+            "generationParams": {
+              "_Type_": "ContractGenerationParams_Legacy",
+              "maxInstances": -1,
+              "maxInstancesPerPlayer": 1,
+              "respawnTime": 5.0,
+              "respawnTimeVariation": 0.0},
+            "contractLifeTime": {
+              "_Type_": "ContractLifeTime",
+              "instanceLifeTime": 10.0,
+              "instanceLifeTimeVariation": 0.0},
+            "contractPlugins": [],
+            "contractResults": {
+              "_Type_": "ContractResults",
+              "contractResults": [
+                {
+                  "_Type_": "ContractResult_CalculatedReward",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false]},
+                {
+                  "_Type_": "ContractResult_LegacyReputation",
+                  "missionResults": [
+                    true,
+                    false,
+                    false,
+                    false,
+                    false],
+                  "contractResultReputationAmounts": {
+                    "_Type_": "SReputationAmountParams",
+                    "factionReputation": "file://./../../../../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_intersecdefensesolutions.json",
+                    "reputationScope": "file://./../../../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+                    "reward": "file://./../../../../../../../libs/foundry/records/reputation/rewards/missionrewards_reputation/reputationawards_pyro/repuationrewardamount_positive_300.json"}}],
+              "contractBuyInAmount": 0,
+              "timeToComplete": 10.0,
+              "difficulty": {
+                "_Type_": "ContractDifficulty",
+                "difficultyProfile": "file://./../../../../../../../libs/foundry/records/contracts/contractdifficultyprofiles/general.json",
+                "mechanicalSkill": "Easy_PvE_only_action_3",
+                "mentalLoad": "Moments_of_concentration_required_4",
+                "riskOfLoss": "Minimal_danger_FPS_NOT_ship_action_3",
+                "gameKnowledge": "Flight_mechanics_fly_dock_quantum_3"}},
+            "minStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank2.json",
+            "maxStanding": "file://./../../../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank6.json"}]}],
+    "required_active_scenarios": [
+      "file://./../../../../../../../libs/foundry/records/missionscenarios/contentunblocker_scenario.json"]}}

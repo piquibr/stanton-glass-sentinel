@@ -1,0 +1,43 @@
+{
+  "_RecordName_": "LootV3SecondaryChoicesSingleLayerRecord.V3SecondaryChoices_DoorKeycard_Common",
+  "_RecordId_": "05d13b5c-3e91-4c89-af91-7542b3a13c0a",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LootV3SecondaryChoicesSingleLayerRecord",
+    "choices": [
+      {
+        "_Type_": "LootV3SecondaryChoiceEntry",
+        "name": "Low",
+        "weight": 1.0,
+        "selector": {
+          "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+          "tags": {
+            "_Type_": "TagsDNFTerm",
+            "positiveTags": [
+              null],
+            "negativeTags": []}},
+        "subThemeModifier": null},
+      {
+        "_Type_": "LootV3SecondaryChoiceEntry",
+        "name": "Medium",
+        "weight": 1.0,
+        "selector": {
+          "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+          "tags": {
+            "_Type_": "TagsDNFTerm",
+            "positiveTags": [
+              null],
+            "negativeTags": []}},
+        "subThemeModifier": null},
+      {
+        "_Type_": "LootV3SecondaryChoiceEntry",
+        "name": "High",
+        "weight": 1.0,
+        "selector": {
+          "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+          "tags": {
+            "_Type_": "TagsDNFTerm",
+            "positiveTags": [
+              null],
+            "negativeTags": []}},
+        "subThemeModifier": null}]}}

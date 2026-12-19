@@ -1,0 +1,80 @@
+{
+  "_RecordName_": "FactionReputation.FactionReputation_Lawful_FTL",
+  "_RecordId_": "7ec56361-858f-460c-913d-3dc76908020e",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "FactionReputation",
+    "name": "(Default)",
+    "displayName": "@FTLCourier_RepUI_Name",
+    "description": "@FTLCourier_RepUI_Description",
+    "background": "",
+    "GEID": 199998982634,
+    "logo": "UI/SharedAssets/ManufacturerLogos/rep_ui_icon_logo_ftl.tif",
+    "missionBoardLogo": "Textures/starchitect/brands/trans_ftl_courier/logo/ftl_logo_b_diff.tif",
+    "guildBanner": "",
+    "hideInDelpihApp": false,
+    "isNPC": false,
+    "reputationContextPropertiesUI": "file://./../../../../../libs/foundry/records/reputation/contexts/reputationcontext_affinity.json",
+    "allies": [],
+    "enemies": [],
+    "hostilityParams": {
+      "_Type_": "RelationStandingParams",
+      "scope": "file://./../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+      "standing": "file://./../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_negativerep.json",
+      "markerParams": {
+        "_Type_": "RelationMarkerParams",
+        "description": "@LOC_PLACEHOLDER",
+        "icon": ""}},
+    "alliedParams": {
+      "_Type_": "RelationStandingParams",
+      "scope": "file://./../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+      "standing": "file://./../../../../../libs/foundry/records/reputation/standings/faction_reputation_pyro/reputationstanding_factionrep_rank1.json",
+      "markerParams": {
+        "_Type_": "RelationMarkerParams",
+        "description": "@LOC_PLACEHOLDER",
+        "icon": ""}},
+    "propertiesBB": [
+      {
+        "_Type_": "SReputationContextBBPropertyParams",
+        "name": "entityDescription",
+        "dynamicProperty": {
+          "_Type_": "SBBDynamicPropertyLocString",
+          "value": "@LOC_PLACEHOLDER"}},
+      {
+        "_Type_": "SReputationContextBBPropertyParams",
+        "name": "entityLawful",
+        "dynamicProperty": {
+          "_Type_": "SBBDynamicPropertyBool",
+          "value": true}},
+      {
+        "_Type_": "SReputationContextBBPropertyParams",
+        "name": "entityHeadquarters",
+        "dynamicProperty": {
+          "_Type_": "SBBDynamicPropertyLocString",
+          "value": "@LOC_PLACEHOLDER"}},
+      {
+        "_Type_": "SReputationContextBBPropertyParams",
+        "name": "entityFounded",
+        "dynamicProperty": {
+          "_Type_": "SBBDynamicPropertyLocString",
+          "value": "@LOC_PLACEHOLDER"}},
+      {
+        "_Type_": "SReputationContextBBPropertyParams",
+        "name": "entityLeadership",
+        "dynamicProperty": {
+          "_Type_": "SBBDynamicPropertyLocString",
+          "value": "@LOC_PLACEHOLDER"}},
+      {
+        "_Type_": "SReputationContextBBPropertyParams",
+        "name": "entityArea",
+        "dynamicProperty": {
+          "_Type_": "SBBDynamicPropertyLocString",
+          "value": "@LOC_PLACEHOLDER"}},
+      {
+        "_Type_": "SReputationContextBBPropertyParams",
+        "name": "entityFocus",
+        "dynamicProperty": {
+          "_Type_": "SBBDynamicPropertyLocString",
+          "value": "@LOC_PLACEHOLDER"}}],
+    "perkReputationRewardList": [],
+    "sandboxTriggers": []}}

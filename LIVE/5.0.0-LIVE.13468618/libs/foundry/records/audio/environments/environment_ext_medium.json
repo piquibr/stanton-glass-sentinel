@@ -1,0 +1,13 @@
+{
+  "_RecordName_": "AudioEnvironment.Environment_Ext_Medium",
+  "_RecordId_": "b4518928-9f9d-4e50-91eb-ab8cbc9c42a0",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "AudioEnvironment",
+    "wwiseEnvironmentName": "VERB_SYS_EXT_Medium",
+    "interiorityMinimum": 0.0,
+    "interiorityMaximum": 0.95,
+    "sizeMinimum": 20.0,
+    "sizeMaximum": 30.0,
+    "primarySurfaceType": "",
+    "secondarySurfaceType": ""}}

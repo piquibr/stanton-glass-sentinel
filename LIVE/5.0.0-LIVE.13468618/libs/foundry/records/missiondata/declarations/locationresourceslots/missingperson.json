@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "LocationResourceSlot.MissingPerson",
+  "_RecordId_": "47aa1710-66f4-4b7b-a179-55a1f16c4e77",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationResourceSlot",
+    "autoConsumeIfPlayerAtLocation": false,
+    "numberOfResourceSlotsPerEntity": 1}}

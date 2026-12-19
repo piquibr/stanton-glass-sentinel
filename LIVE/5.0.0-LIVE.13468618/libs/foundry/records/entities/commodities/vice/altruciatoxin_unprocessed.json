@@ -1,0 +1,69 @@
+{
+  "_RecordName_": "EntityClassDefinition.altruciatoxin_unprocessed",
+  "_RecordId_": "599a5fca-1d2f-4661-bd97-1fbb17fbc6ac",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "EntityClassDefinition",
+    "Category": "Default",
+    "Icon": "Default.bmp",
+    "Invisible": true,
+    "BBoxSelection": false,
+    "defaultEditorColor": {
+      "_Type_": "RGB",
+      "r": 1.0,
+      "g": 1.0,
+      "b": 0.0},
+    "entityDensityClass": null,
+    "tags": [
+      {
+        "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+        "_RecordName_": "Tag.a106ea0b-89f9-4912-87fb-cdfa2d5f00b4",
+        "_RecordId_": "a106ea0b-89f9-4912-87fb-cdfa2d5f00b4"}],
+    "StaticEntityClassData": [
+      {
+        "_Type_": "EntityUIDisplayParams",
+        "displayName": "@LOC_UNINITIALIZED",
+        "displayDescription": "@LOC_UNINITIALIZED",
+        "displayThumbnail": "",
+        "displayImage": "ui/sharedassets/commodityicons/cargo_comm_050x3_agricultural_supplies_a_diff.tif",
+        "displayIcon": "",
+        "sortString": "",
+        "trackerProperties": {
+          "_Type_": "SObjectDataBankEntryTrackerParams"}}],
+    "Components": [
+      {
+        "_Type_": "SCItemPurchasableParams",
+        "Display": null,
+        "displayName": "@items_commodities_altruciatoxin_unprocessed",
+        "displayType": "@items_commodities_type_vice",
+        "displayThumbnail": "",
+        "allowTryOn": false,
+        "allowQuickBuy": false,
+        "tryOnInteractionText": "@shop_ui_item_action_try",
+        "defaultAttachToPortName": "",
+        "interactionPointTemplate": null,
+        "disabledLoadoutInteractions": [],
+        "tutorialParams": null,
+        "interactionPoints": []},
+      {
+        "_Type_": "ResourceContainer",
+        "capacity": {
+          "_Type_": "SCentiCargoUnit",
+          "centiSCU": 1},
+        "immutable": true,
+        "mutabilityLevel": "ReadWrite",
+        "generateRandomQuality": false,
+        "inclusiveResources": [],
+        "exclusiveResources": [],
+        "inclusiveGroups": [],
+        "exclusiveGroups": [],
+        "defaultComposition": [
+          {
+            "_Type_": "ResourceContainerDefaultCompositionEntry",
+            "entry": {
+              "_RecordPath_": "file://./../../../../../../libs/foundry/records/resourcetypedatabase/resourcetypedatabase.json",
+              "_RecordName_": "ResourceType.AltruciaToxin_unprocessed",
+              "_RecordId_": "ee845b46-a156-47f7-a58a-22f9b77b9c2b"},
+            "weight": 1.0}],
+        "defaultCompositionFillFactor": 1.0,
+        "hideFromUI": false}]}}

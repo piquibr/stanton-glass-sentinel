@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Amenity_Careerboard_MercenaryGuild",
+  "_RecordId_": "89a6178b-3f31-4fa6-b762-c0bdd20d5f60",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.b07d50f8-93b5-4a29-9271-4c1885b30438",
+          "_RecordId_": "b07d50f8-93b5-4a29-9271-4c1885b30438"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": null}}

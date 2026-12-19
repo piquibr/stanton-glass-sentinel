@@ -1,0 +1,67 @@
+{
+  "_RecordName_": "LootThemeRecord.Theme_Flavour_Wealth_LowWealth",
+  "_RecordId_": "3bf09672-08a7-407e-8ba9-cf08274b5920",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "LootThemeRecord",
+    "theme": {
+      "_Type_": "LootTheme_Manual",
+      "tags": {
+        "_Type_": "TagList",
+        "tags": [
+          {
+            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.ec5b3b9c-7d33-47ef-90a3-fc1ade5d3fef",
+            "_RecordId_": "ec5b3b9c-7d33-47ef-90a3-fc1ade5d3fef"}]},
+      "poolFilters": {
+        "_Type_": "PoolFilter_Sequence",
+        "filters": [
+          {
+            "_Type_": "PoolFilterInstance",
+            "name": "Opposite of Theme",
+            "mode": "Cumulative",
+            "filter": {
+              "_Type_": "PoolFilter_Tags",
+              "tagFilter": {
+                "_Type_": "TagsDNFTerm",
+                "positiveTags": [],
+                "negativeTags": [
+                  {
+                    "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                    "_RecordName_": "Tag.cc489a77-a391-448a-b731-bc87155d84bb",
+                    "_RecordId_": "cc489a77-a391-448a-b731-bc87155d84bb"}]}}}]},
+      "secondaryChoices": [
+        {
+          "_Type_": "LootV3SecondaryChoicesLayer",
+          "name": "Flavour",
+          "choices": [
+            {
+              "_Type_": "LootV3SecondaryChoiceEntry",
+              "name": "LowWealth",
+              "weight": 9.0,
+              "selector": {
+                "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+                "tags": {
+                  "_Type_": "TagsDNFTerm",
+                  "positiveTags": [
+                    {
+                      "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.2f77bbf2-5b8c-4d88-a3cc-6541533bc942",
+                      "_RecordId_": "2f77bbf2-5b8c-4d88-a3cc-6541533bc942"}],
+                  "negativeTags": []}},
+              "subThemeModifier": null},
+            {
+              "_Type_": "LootV3SecondaryChoiceEntry",
+              "name": "Everything else",
+              "weight": 1.0,
+              "selector": {
+                "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+                "tags": {
+                  "_Type_": "TagsDNFTerm",
+                  "positiveTags": [],
+                  "negativeTags": [
+                    {
+                      "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                      "_RecordName_": "Tag.2f77bbf2-5b8c-4d88-a3cc-6541533bc942",
+                      "_RecordId_": "2f77bbf2-5b8c-4d88-a3cc-6541533bc942"}]}},
+              "subThemeModifier": null}]}]}}}

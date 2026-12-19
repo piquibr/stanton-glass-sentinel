@@ -1,0 +1,20 @@
+{
+  "_RecordName_": "FactionIdentity.FactionIdentity_Covalex",
+  "_RecordId_": "fceed115-8b26-4c51-b263-2b0be1f0ca3e",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "FactionIdentity",
+    "name": "@LOC_UNINITIALIZED",
+    "description": "@LOC_EMPTY",
+    "factionTag": {
+      "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+      "_RecordName_": "Tag.410e43d5-7e7e-4494-b94e-aa1d667ef278",
+      "_RecordId_": "410e43d5-7e7e-4494-b94e-aa1d667ef278"},
+    "factionRef": "file://./../../../../libs/foundry/records/factions/faction_reputation_lawfulsecurity_covalex.json",
+    "securityNetworkRef": "file://./../../../../libs/foundry/records/lawsystem/securitynetwork/manifests/snm_faction_lawful_covalex.json",
+    "encounterPresetWeights": [
+      {
+        "_Type_": "EncounterPresetWeight",
+        "encounterPreset": "SocialEasy",
+        "weight": 1.0}],
+    "lootPoolThemeTags": []}}

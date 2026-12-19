@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LoadoutKit.RSI_Constellation_Mk5_Patrician_White_Orange_Gray",
+  "_RecordId_": "8d63965e-0284-41cd-856e-312d24db2641",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LoadoutKit",
+    "name": "@item_NameConstellationmk5_Paint_White_Orange_Gray",
+    "description": "@item_DescConstellationmk5_Paint_White_Orange_Gray",
+    "loadout": {
+      "_Type_": "SItemPortLoadoutManualParams",
+      "WearRange": null,
+      "DirtRange": null,
+      "SkipInventoryItemsOnMissionEntities": false,
+      "InventoryItems": [],
+      "entries": [
+        {
+          "_Type_": "SItemPortLoadoutEntryParams",
+          "itemPortName": "hardpoint_paint",
+          "entityClassName": "",
+          "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/paints/paint_constellation_mk5_white_orange_gray.json",
+          "inventoryContainer": null,
+          "loadout": null}]}}}

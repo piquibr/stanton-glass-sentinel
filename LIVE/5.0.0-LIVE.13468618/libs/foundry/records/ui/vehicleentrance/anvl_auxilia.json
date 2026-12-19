@@ -1,0 +1,39 @@
+{
+  "_RecordName_": "SEntrancesDef.ANVL_Auxilia",
+  "_RecordId_": "3b868d57-4e89-46cb-b858-bc6a8628e97e",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "SEntrancesDef",
+    "boundingBoxScale": {
+      "_Type_": "Vec3",
+      "x": 1.5,
+      "y": 1.5,
+      "z": 1.5},
+    "boundingBoxOffset": {
+      "_Type_": "Vec3",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0},
+    "entranceArray": [
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_ramp",
+        "jointName": "hardpoint_door_ramp",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": -0.357,
+          "y": -1.248,
+          "z": 0.284},
+        "shipState": "Both"},
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_ramp",
+        "jointName": "hardpoint_door_right_ramp",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": -0.357,
+          "y": 1.248,
+          "z": 0.284},
+        "shipState": "Both"}]}}

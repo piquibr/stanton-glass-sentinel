@@ -1,0 +1,24 @@
+{
+  "esquema": 1,
+  "canal": "LIVE",
+  "versoes": [
+    {
+      "versao": "5.0.0-LIVE.13468618",
+      "de": "4.10.3-LIVE.13220821",
+      "changelist": "13468618",
+      "build": "5.0.205.33738",
+      "data_build": "Fri Dec 18 2026",
+      "build_id": "d3a8a3b1-7ae2-45b7-a0e7-771fe5ae2de2",
+      "shelved": null,
+      "gerado": "2026-12-19T09:50:45Z",
+      "totais": {
+        "novos": 3686,
+        "removidos": 356,
+        "alterados": 38338,
+        "mudancas_comuns": 2579,
+        "registros_com_mudanca_propria": 4899,
+        "arquivos_git": 42391
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "_RecordName_": "LootGenerationGlobalParams.LootGenerationGlobalParams",
+  "_RecordId_": "a056eb2f-de8a-4b9a-b4c6-05c0609d97cb",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LootGenerationGlobalParams",
+    "specialEventArchetypes": [
+      {
+        "_Type_": "LootGenerationSpecialEventArchetype",
+        "eventString": "ChristmasEvent",
+        "probabilityPerContainer": 0.033,
+        "minEntriesPerContainer": 1,
+        "maxEntriesPerContainer": 3,
+        "archetype": "file://./../../../../libs/foundry/records/lootgeneration/lootarchetypes/lootarchetype_specialevent_luminalia.json",
+        "archetypeV3": {
+          "_Type_": "LootArchetypeV3_RecordRef",
+          "lootArchetypeRecord": null}},
+      {
+        "_Type_": "LootGenerationSpecialEventArchetype",
+        "eventString": "HalloweenEvent",
+        "probabilityPerContainer": 0.05,
+        "minEntriesPerContainer": 1,
+        "maxEntriesPerContainer": 1,
+        "archetype": "file://./../../../../libs/foundry/records/lootgeneration/lootarchetypes/lootarchetype_specialevent_vara.json",
+        "archetypeV3": null},
+      {
+        "_Type_": "LootGenerationSpecialEventArchetype",
+        "eventString": "Darkwater",
+        "probabilityPerContainer": 0.03,
+        "minEntriesPerContainer": 1,
+        "maxEntriesPerContainer": 1,
+        "archetype": "file://./../../../../libs/foundry/records/lootgeneration/lootarchetypes/lootarchetype_specialevent_darkwater.json",
+        "archetypeV3": null},
+      {
+        "_Type_": "LootGenerationSpecialEventArchetype",
+        "eventString": "DarkwaterHalloweenEvent",
+        "probabilityPerContainer": 0.05,
+        "minEntriesPerContainer": 1,
+        "maxEntriesPerContainer": 1,
+        "archetype": "file://./../../../../libs/foundry/records/lootgeneration/lootarchetypes/lootarchetype_specialevent_darkwatervara.json",
+        "archetypeV3": null},
+      {
+        "_Type_": "LootGenerationSpecialEventArchetype",
+        "eventString": "DarkwaterChristmasEvent",
+        "probabilityPerContainer": 0.033,
+        "minEntriesPerContainer": 1,
+        "maxEntriesPerContainer": 3,
+        "archetype": "file://./../../../../libs/foundry/records/lootgeneration/lootarchetypes/lootarchetype_specialevent_darkwaterluminalia.json",
+        "archetypeV3": null}],
+    "themeCategoryOrdering": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.5e98d41b-d499-4a9f-89b0-6c2a34ef81fd",
+          "_RecordId_": "5e98d41b-d499-4a9f-89b0-6c2a34ef81fd"},
+        {
+          "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.8b494c6f-d29d-41ee-8c84-e85b62f55669",
+          "_RecordId_": "8b494c6f-d29d-41ee-8c84-e85b62f55669"},
+        {
+          "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.031a3034-56ae-4125-a500-8134e1125151",
+          "_RecordId_": "031a3034-56ae-4125-a500-8134e1125151"},
+        {
+          "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.0eae5b56-574a-489a-99a2-4964a2287733",
+          "_RecordId_": "0eae5b56-574a-489a-99a2-4964a2287733"},
+        {
+          "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.ec5b3b9c-7d33-47ef-90a3-fc1ade5d3fef",
+          "_RecordId_": "ec5b3b9c-7d33-47ef-90a3-fc1ade5d3fef"},
+        {
+          "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.4a3444d6-edec-4204-8609-1c021c0020d4",
+          "_RecordId_": "4a3444d6-edec-4204-8609-1c021c0020d4"}]}}}

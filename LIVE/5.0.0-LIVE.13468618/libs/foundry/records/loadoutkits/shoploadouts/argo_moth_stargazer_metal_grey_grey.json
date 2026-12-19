@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LoadoutKit.ARGO_MOTH_Stargazer_Metal_Grey_Grey",
+  "_RecordId_": "42762542-219c-44a4-ac32-e81121718428",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LoadoutKit",
+    "name": "@item_NameMoth_Paint_Metal_Grey_Grey",
+    "description": "@item_DescMoth_Paint_Metal_Grey_Grey",
+    "loadout": {
+      "_Type_": "SItemPortLoadoutManualParams",
+      "WearRange": null,
+      "DirtRange": null,
+      "SkipInventoryItemsOnMissionEntities": false,
+      "InventoryItems": [],
+      "entries": [
+        {
+          "_Type_": "SItemPortLoadoutEntryParams",
+          "itemPortName": "hardpoint_paint",
+          "entityClassName": "",
+          "entityClassReference": "file://./../../../../../libs/foundry/records/entities/scitem/ships/paints/paint_moth_metal_grey_grey.json",
+          "inventoryContainer": null,
+          "loadout": null}]}}}

@@ -1,0 +1,25 @@
+{
+  "_RecordName_": "CommsNotification.MCN_PeoplesAlliance_Lucas_RBM_Mission1_DistressCall",
+  "_RecordId_": "c0b65b1f-d360-472a-8268-a3264992cd7c",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.b9675fd9-e22e-45de-a58d-e4990aa92c32",
+          "_RecordId_": "b9675fd9-e22e-45de-a58d-e4990aa92c32"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.413b727a-b958-4e1e-87b4-c6347ea43d58",
+          "_RecordId_": "413b727a-b958-4e1e-87b4-c6347ea43d58"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.4f308536-5934-4eb2-9cad-851caae068c0",
+          "_RecordId_": "4f308536-5934-4eb2-9cad-851caae068c0"}]},
+    "communicationName": "file://./../../../../../../libs/foundry/records/communicationname/missioncommunications/rbm/rbm_mission1_emergency_distresscall.json",
+    "characterEntityClass": "file://./../../../../../../libs/foundry/records/actor/actors/npc_archetypes/male/human/missiongivers/npc_archetypes-male-human-missiongivers-amirlucas.json",
+    "fakeCommsAudioEntityClass": null,
+    "stage": "file://./../../../../../../libs/foundry/records/commsnotificationstages/cns_test.json"}}

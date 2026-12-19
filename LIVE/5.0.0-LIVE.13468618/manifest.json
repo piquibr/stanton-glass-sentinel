@@ -1,0 +1,26 @@
+{
+    "canal":  "LIVE",
+    "versao":  "5.0.0",
+    "changelist":  "13468618",
+    "pasta":  "LIVE/5.0.0-LIVE.13468618",
+    "build_manifest":  {
+                           "Branch":  "sc-alpha-5.0.0",
+                           "Version":  "5.0.205.33738",
+                           "BuildDateStamp":  "Fri Dec 18 2026",
+                           "BuildId":  "d3a8a3b1-7ae2-45b7-a0e7-771fe5ae2de2",
+                           "Tag":  "public",
+                           "Config":  "shipping",
+                           "Shelved_Change":  ""
+                       },
+    "data_p4k":  {
+                     "bytes":  165450260480,
+                     "modificado":  "2026-12-19 10:17 (Europe/Madrid)"
+                 },
+    "extraido_em":  "2026-12-19",
+    "extrator":  "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+    "conteudo":  {
+                     "registros_datacore":  66770,
+                     "arquivos_localizacao":  11,
+                     "bytes_total":  3429347314
+                 }
+}

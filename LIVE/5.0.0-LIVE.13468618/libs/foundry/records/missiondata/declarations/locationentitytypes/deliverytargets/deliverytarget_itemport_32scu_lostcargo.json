@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.DeliveryTarget_ItemPort_32SCU_LostCargo",
+  "_RecordId_": "f1eaa49b-517e-4e74-a09a-d2412b21b09c",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.56710010-25af-4205-a9c0-6309dc6c52c8",
+          "_RecordId_": "56710010-25af-4205-a9c0-6309dc6c52c8"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.e7a2042d-dc6d-48c3-9fab-ed50266a2218",
+          "_RecordId_": "e7a2042d-dc6d-48c3-9fab-ed50266a2218"}]},
+    "type": {
+      "_Type_": "LocationEntityType_DeliveryTarget",
+      "type": "ItemPort_Entity",
+      "targetDescription": "@location_delivery_target_item_port"},
+    "resourceSlot": "file://./../../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/deliveryitemport_32scu_lostcargo.json"}}

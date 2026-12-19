@@ -1,0 +1,112 @@
+{
+  "_RecordName_": "LootTableV3Record.V3LootTable_Event_SuperHeavySuit_SOO",
+  "_RecordId_": "92a14f88-f73a-4e31-a2d4-093319ae1131",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LootTableV3Record",
+    "lootTable": {
+      "_Type_": "LootTableV3",
+      "lootArchetypes": [
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Suit",
+          "weight": 1.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3",
+            "entries": [
+              {
+                "_Type_": "LootArchetypeV3Entry",
+                "name": "Suit",
+                "weight": 1.0,
+                "selector": {
+                  "_Type_": "LootArchetypeV3Selector_Tags",
+                  "tags": {
+                    "_Type_": "TagsDNFTerm",
+                    "positiveTags": [
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.7857cd96-b161-4f56-a076-32ab859778bc",
+                        "_RecordId_": "7857cd96-b161-4f56-a076-32ab859778bc"},
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.85e008e3-cc4e-4d13-98f6-b33c234dd82c",
+                        "_RecordId_": "85e008e3-cc4e-4d13-98f6-b33c234dd82c"}],
+                    "negativeTags": []}},
+                "optionalData": []}]},
+          "optionalData": [
+            {
+              "_Type_": "LootTableOptionalDataV3_PriorityChoice",
+              "priorityCount": 1},
+            {
+              "_Type_": "LootTableOptionalDataV3_ChoiceLimit",
+              "choiceLimit": 1},
+            {
+              "_Type_": "LootTableOptionalDataV3_ChanceToExist",
+              "chanceToExist": 0.75}]},
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "CouncilScrip",
+          "weight": 1.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3",
+            "entries": [
+              {
+                "_Type_": "LootArchetypeV3Entry",
+                "name": "CouncilScrip",
+                "weight": 1.0,
+                "selector": {
+                  "_Type_": "LootArchetypeV3Selector_EntityClasses",
+                  "entityClasses": {
+                    "_Type_": "EntityClassList_Manual",
+                    "entityClasses": [
+                      "file://./../../../../../libs/foundry/records/entities/scitem/carryables/1h/carryable_1h_cy_physical_currency_scrip_council_1.json"]}},
+                "optionalData": [
+                  {
+                    "_Type_": "ArchetypeOptionalDataV3_StackSize",
+                    "stackSize": {
+                      "_Type_": "QuantityRange_Linear",
+                      "min": 25,
+                      "max": 28}}]}]},
+          "optionalData": [
+            {
+              "_Type_": "LootTableOptionalDataV3_PriorityChoice",
+              "priorityCount": 1},
+            {
+              "_Type_": "LootTableOptionalDataV3_ChoiceLimit",
+              "choiceLimit": 1}]},
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "HMG ammo",
+          "weight": 1.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3",
+            "entries": [
+              {
+                "_Type_": "LootArchetypeV3Entry",
+                "name": "HMG ammo",
+                "weight": 1.0,
+                "selector": {
+                  "_Type_": "LootArchetypeV3Selector_Tags",
+                  "tags": {
+                    "_Type_": "TagsDNFTerm",
+                    "positiveTags": [
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.aff6d7ae-12ae-4520-b91d-fa35ea10a652",
+                        "_RecordId_": "aff6d7ae-12ae-4520-b91d-fa35ea10a652"},
+                      {
+                        "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                        "_RecordName_": "Tag.6c6028af-fcc2-4205-b18c-8e344c629c10",
+                        "_RecordId_": "6c6028af-fcc2-4205-b18c-8e344c629c10"}],
+                    "negativeTags": []}},
+                "optionalData": [
+                  {
+                    "_Type_": "ArchetypeOptionalDataV3_StackSize",
+                    "stackSize": {
+                      "_Type_": "QuantityRange_Linear",
+                      "min": 2,
+                      "max": 4}}]}]},
+          "optionalData": [
+            {
+              "_Type_": "LootTableOptionalDataV3_ChoiceLimit",
+              "choiceLimit": 1}]}]}}}
