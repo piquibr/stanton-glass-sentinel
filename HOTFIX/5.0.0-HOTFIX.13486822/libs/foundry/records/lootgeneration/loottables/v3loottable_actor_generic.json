@@ -1,0 +1,45 @@
+{
+  "_RecordName_": "LootTableV3Record.V3LootTable_Actor_Generic",
+  "_RecordId_": "922fc1fc-9419-4d63-aa7f-e3d3789db000",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "LootTableV3Record",
+    "lootTable": {
+      "_Type_": "LootTableV3",
+      "lootArchetypes": [
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Medgun ammo",
+          "weight": 0.1,
+          "archetype": {
+            "_Type_": "LootArchetypeV3",
+            "entries": [
+              {
+                "_Type_": "LootArchetypeV3Entry",
+                "name": "Medgun ammo",
+                "weight": 1.0,
+                "selector": {
+                  "_Type_": "LootArchetypeV3Selector_EntityClasses",
+                  "entityClasses": {
+                    "_Type_": "EntityClassList_Manual",
+                    "entityClasses": [
+                      "file://./../../../../../libs/foundry/records/entities/scitem/weapons/magazines/crlf_medgun_vial_01.json"]}},
+                "optionalData": []}]},
+          "optionalData": []},
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "CryptoKeys",
+          "weight": 100.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3_RecordRef",
+            "lootArchetypeRecord": "file://./../../../../../libs/foundry/records/lootgeneration/lootarchetypes/v3lootarchetype_cryptokeys.json"},
+          "optionalData": [
+            {
+              "_Type_": "LootTableOptionalDataV3_DupeLimit",
+              "dupeLimit": 1},
+            {
+              "_Type_": "LootTableOptionalDataV3_ChanceToExist",
+              "chanceToExist": 0.12},
+            {
+              "_Type_": "LootTableOptionalDataV3_PriorityChoice",
+              "priorityCount": 1}]}]}}}

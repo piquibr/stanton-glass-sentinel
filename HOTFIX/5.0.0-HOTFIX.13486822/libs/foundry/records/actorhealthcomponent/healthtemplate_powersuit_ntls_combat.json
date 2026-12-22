@@ -1,0 +1,8 @@
+{
+  "_RecordName_": "HealthTemplate.HealthTemplate_PowerSuit_NTLS_Combat",
+  "_RecordId_": "e174b38d-81c0-4483-8089-595e6f68fc24",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "HealthTemplate",
+    "bodyMapping": "file://./../../../../libs/foundry/records/actorhealthcomponent/bodymapping/bodymapping_powersuit_combat.json",
+    "healthConfig": "file://./../../../../libs/foundry/records/actorhealthcomponent/healthconfig/healthconfig_powersuit_ntls_combat.json"}}

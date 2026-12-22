@@ -1,0 +1,127 @@
+{
+  "_RecordName_": "SEntrancesDef.ANVL_Liberator",
+  "_RecordId_": "ad9b6a83-f295-4405-9f83-25ca891d8aab",
+  "_RecordTag_": "Content",
+  "_RecordValue_": {
+    "_Type_": "SEntrancesDef",
+    "boundingBoxScale": {
+      "_Type_": "Vec3",
+      "x": 1.2,
+      "y": 1.2,
+      "z": 1.2},
+    "boundingBoxOffset": {
+      "_Type_": "Vec3",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0},
+    "entranceArray": [
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_ramp",
+        "jointName": "hardpoint_front_ramp",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": 13.972,
+          "y": 19.5028,
+          "z": -4.5393},
+        "shipState": "Both"},
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_ramp",
+        "jointName": "hardpoint_front_ramp",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": -13.972,
+          "y": 19.5028,
+          "z": -4.5393},
+        "shipState": "Both"},
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_ramp",
+        "jointName": "hardpoint_rear_ramp",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": -11.5313,
+          "y": -1.965,
+          "z": -4.958},
+        "shipState": "Both"},
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_ramp",
+        "jointName": "hardpoint_rear_ramp",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": 11.5313,
+          "y": -1.965,
+          "z": -4.958},
+        "shipState": "Both"},
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_dock",
+        "jointName": "hardpoint_docking_collar",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 2.0},
+        "shipState": "Flying"},
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_elevator",
+        "jointName": "hardpoint_transport_lift_a",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": -3.65,
+          "y": -0.5,
+          "z": -9.78},
+        "shipState": "Both"},
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_elevator",
+        "jointName": "hardpoint_transport_lift_b",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": -0.0874,
+          "y": -0.5936,
+          "z": -8.5302},
+        "shipState": "Both"},
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_airlock",
+        "jointName": "hardpoint_landing_pad_door_left",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": 1.3302,
+          "y": -0.4262,
+          "z": 1.0894},
+        "shipState": "Both"},
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_airlock",
+        "jointName": "hardpoint_landing_pad_door_right",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": 1.3302,
+          "y": -0.4262,
+          "z": 1.0894},
+        "shipState": "Both"},
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_airlock",
+        "jointName": "hardpoint_landing_pad_door_lower",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": 1.3302,
+          "y": -0.4262,
+          "z": 1.0894},
+        "shipState": "Both"}]}}

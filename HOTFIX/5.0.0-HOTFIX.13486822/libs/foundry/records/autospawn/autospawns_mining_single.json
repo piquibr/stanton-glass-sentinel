@@ -1,0 +1,10 @@
+{
+  "_RecordName_": "AutoSpawns.AutoSpawns_Mining_Single",
+  "_RecordId_": "5e47b8d3-79c3-4c74-88b5-2f4daf8fb77e",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawns",
+    "autoSpawnData": [
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_mining.json"}]}}

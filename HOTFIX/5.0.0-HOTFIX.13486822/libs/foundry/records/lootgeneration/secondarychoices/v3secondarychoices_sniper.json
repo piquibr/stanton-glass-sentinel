@@ -1,0 +1,22 @@
+{
+  "_RecordName_": "LootV3SecondaryChoicesSingleLayerRecord.V3SecondaryChoices_Sniper",
+  "_RecordId_": "cf26b9c3-e17a-423c-910d-205370fca23c",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LootV3SecondaryChoicesSingleLayerRecord",
+    "choices": [
+      {
+        "_Type_": "LootV3SecondaryChoiceEntry",
+        "name": "Sniper",
+        "weight": 1.0,
+        "selector": {
+          "_Type_": "LootV3SecondaryChoiceEntrySelector_Tags",
+          "tags": {
+            "_Type_": "TagsDNFTerm",
+            "positiveTags": [
+              {
+                "_RecordPath_": "file://./../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                "_RecordName_": "Tag.e00c2c31-1a12-40ef-9bc8-7304bfa63e49",
+                "_RecordId_": "e00c2c31-1a12-40ef-9bc8-7304bfa63e49"}],
+            "negativeTags": []}},
+        "subThemeModifier": null}]}}

@@ -1,0 +1,26 @@
+{
+    "canal":  "HOTFIX",
+    "versao":  "5.0.0",
+    "changelist":  "13486822",
+    "pasta":  "HOTFIX/5.0.0-HOTFIX.13486822",
+    "build_manifest":  {
+                           "Branch":  "sc-alpha-5.0.0",
+                           "Version":  "5.0.205.51942",
+                           "BuildDateStamp":  "Tue Dec 22 2026",
+                           "BuildId":  "90fb2cbd-25f7-4a7b-8054-42bcc0c073d6",
+                           "Tag":  "public",
+                           "Config":  "shipping",
+                           "Shelved_Change":  ""
+                       },
+    "data_p4k":  {
+                     "bytes":  165384384512,
+                     "modificado":  "2026-12-23 00:13 (Europe/Madrid)"
+                 },
+    "extraido_em":  "2026-12-23",
+    "extrator":  "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+    "conteudo":  {
+                     "registros_datacore":  66770,
+                     "arquivos_localizacao":  11,
+                     "bytes_total":  3429347314
+                 }
+}

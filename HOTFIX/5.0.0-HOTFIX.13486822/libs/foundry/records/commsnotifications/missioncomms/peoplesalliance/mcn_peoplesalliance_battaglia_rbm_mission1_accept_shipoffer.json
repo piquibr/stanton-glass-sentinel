@@ -1,0 +1,33 @@
+{
+  "_RecordName_": "CommsNotification.MCN_PeoplesAlliance_Battaglia_RBM_Mission1_Accept_ShipOffer",
+  "_RecordId_": "b3e47eed-7db7-4786-9caf-8a3e68418b1f",
+  "_RecordTag_": "Content",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.693cad9b-33a2-4cea-bc9e-25c48d1c1116",
+          "_RecordId_": "693cad9b-33a2-4cea-bc9e-25c48d1c1116"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.111d40e6-1c8b-465b-ab5e-059ef8e86f31",
+          "_RecordId_": "111d40e6-1c8b-465b-ab5e-059ef8e86f31"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.8f3546e5-7c73-4498-9191-ffbd90cc4e1b",
+          "_RecordId_": "8f3546e5-7c73-4498-9191-ffbd90cc4e1b"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.c3d2bfb5-46cb-4ffa-a0e0-97aa0982e68a",
+          "_RecordId_": "c3d2bfb5-46cb-4ffa-a0e0-97aa0982e68a"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.fa9a5787-8fd1-4a97-a6c4-9da4e62e2264",
+          "_RecordId_": "fa9a5787-8fd1-4a97-a6c4-9da4e62e2264"}]},
+    "communicationName": "file://./../../../../../../libs/foundry/records/communicationname/missioncommunications/rbm/rbm_mission1_missionaccept.json",
+    "characterEntityClass": null,
+    "fakeCommsAudioEntityClass": null,
+    "stage": "file://./../../../../../../libs/foundry/records/commsnotificationstages/cns_template.json"}}

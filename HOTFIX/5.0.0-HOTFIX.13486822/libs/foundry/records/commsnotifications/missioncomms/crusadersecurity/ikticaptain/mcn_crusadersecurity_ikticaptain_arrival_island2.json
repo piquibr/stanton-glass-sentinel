@@ -1,0 +1,29 @@
+{
+  "_RecordName_": "CommsNotification.MCN_CrusaderSecurity_IKTICaptain_Arrival_Island2",
+  "_RecordId_": "b9213238-bedc-4b3d-b21e-aa1fd090d120",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.bcd638fd-40df-47a5-9ada-20805046107b",
+          "_RecordId_": "bcd638fd-40df-47a5-9ada-20805046107b"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.11bf1d4e-a588-4e99-9852-19b4ae9905b1",
+          "_RecordId_": "11bf1d4e-a588-4e99-9852-19b4ae9905b1"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.62e67f2d-71a2-44d2-8cf5-0893b62fe4dd",
+          "_RecordId_": "62e67f2d-71a2-44d2-8cf5-0893b62fe4dd"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.ccdeca91-4752-460f-97d8-a947e16f4d1c",
+          "_RecordId_": "ccdeca91-4752-460f-97d8-a947e16f4d1c"}]},
+    "communicationName": "file://./../../../../../../../libs/foundry/records/communicationname/missioncommunications/soo/soo_ikticaptain_arrival_island2.json",
+    "characterEntityClass": "file://./../../../../../../../libs/foundry/records/actor/actors/crusader/pu_human-crusader-guard-female-heavy_03-ikticaptaintemp.json",
+    "fakeCommsAudioEntityClass": null,
+    "stage": "file://./../../../../../../../libs/foundry/records/commsnotificationstages/cns_test.json"}}

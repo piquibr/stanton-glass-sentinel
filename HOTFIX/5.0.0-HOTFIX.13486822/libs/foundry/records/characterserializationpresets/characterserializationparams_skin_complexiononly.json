@@ -1,0 +1,38 @@
+{
+  "_RecordName_": "CharacterSerializationSettingsPreset.CharacterSerializationParams_Skin_ComplexionOnly",
+  "_RecordId_": "34da0b71-74c1-41a3-bcca-013cab0eb0cb",
+  "_RecordTag_": "Character",
+  "_RecordValue_": {
+    "_Type_": "CharacterSerializationSettingsPreset",
+    "modelTag": false,
+    "voiceTag": false,
+    "dna": false,
+    "loadout": false,
+    "customizationLoadoutOnly": false,
+    "fullLoadout": false,
+    "specifyLoadoutPorts": false,
+    "materials": true,
+    "fullMaterials": false,
+    "decals": false,
+    "materialSettings": [
+      {
+        "_Type_": "SCharacterSerializationMaterialsSettingsPreset",
+        "attachmentName": "head_itemport_skinitemport",
+        "shaderParamsToExport": [
+          "FrecklesAmount",
+          "FrecklesOpacity",
+          "SunSpotsAmount",
+          "SunSpotsOpacity"],
+        "textureSlotsToExport": [
+          {
+            "_Type_": "SCharacterSerializationTexture",
+            "debugName": "BlemishMask",
+            "slot": 5},
+          {
+            "_Type_": "SCharacterSerializationTexture",
+            "debugName": "BlemishID",
+            "slot": 10}],
+        "includeMaterialGUID": false,
+        "subMaterials": [
+          0]}],
+    "loadoutPorts": []}}

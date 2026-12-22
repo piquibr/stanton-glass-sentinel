@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.AttackZone_Supplies_Unlocked",
+  "_RecordId_": "e81ddc18-fad8-46d5-abb1-a93bc6d79714",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.cc9889a2-61da-4aab-acc8-471f83fd8f78",
+          "_RecordId_": "cc9889a2-61da-4aab-acc8-471f83fd8f78"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/attacklocation.json"}}

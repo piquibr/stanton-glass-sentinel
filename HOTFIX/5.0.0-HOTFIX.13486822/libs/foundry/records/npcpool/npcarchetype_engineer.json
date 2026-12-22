@@ -1,0 +1,67 @@
+{
+  "_RecordName_": "NPCArchetype.NPCArchetype_Engineer",
+  "_RecordId_": "cf13600d-69b6-4dbf-874a-72efcf48d966",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCArchetype",
+    "identity": [
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_covalex.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_engineer_midwealth_covalex.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_foxwell.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_engineer_midwealth_foxwell.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_genericlawful.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_engineer_midwealth_genericlawful.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_genericoutlaws.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_engineer_lowwealth_genericunlawful.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_moraine.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_engineer_lowwealth_genericunlawful.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_ninetails.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_engineer_lowwealth_genericunlawful.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_peoplesalliance.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_engineer_lowwealth_genericlawful.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_rayari.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_engineer_midwealth_rayari.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_salamanders.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_engineer_lowwealth_genericunlawful.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_shatteredblade.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_engineer_lowwealth_genericunlawful.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_shubin.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_engineer_midwealth_shubin.json"]},
+      {
+        "_Type_": "NPCIdentityToArchetype",
+        "identity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_firstlegion.json",
+        "npcPools": [
+          "file://./../../../../libs/foundry/records/npcpool/npcclasspool_noncombatant_engineer_midwealth_genericunlawful.json"]}]}}

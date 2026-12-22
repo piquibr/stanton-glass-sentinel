@@ -1,0 +1,31 @@
+{
+  "_RecordName_": "ModuleDeclaration.Survey_Location",
+  "_RecordId_": "feedbd5b-3de9-4d64-9a88-7b2bf81652ac",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "ModuleDeclaration",
+    "module": "Libs/Subsumption/Missions/PU/Modules/SurveyLocation/SurveyLocation.xml",
+    "moduleType": {
+      "_Type_": "ModuleDeclarationType_Mission",
+      "requiredLocationModules": [],
+      "requiredResourceSlot": null,
+      "pausesLocationNPCAutospawns": false},
+    "locationEntities": [
+      {
+        "_Pointer_": "ptr:1",
+        "_Type_": "ModuleLocationEntities_Static",
+        "debugName": "Location_Tagpoint",
+        "requiredForInit": true,
+        "optional": false,
+        "acquiringStrategy": null,
+        "entityDeclarations": [
+          "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationentitytypes/surveylocation_poi.json"]}],
+    "properties": [],
+    "spawnedEntities": [],
+    "declaredObjectives": [],
+    "declaredVariables": [
+      {
+        "_Type_": "VariableDeclaration_LocationEntities",
+        "subsumptionVariableName": "SurveyPoint_Tagpoint_O",
+        "locationEntities": [
+          "_PointsTo_:ptr:1"]}]}}

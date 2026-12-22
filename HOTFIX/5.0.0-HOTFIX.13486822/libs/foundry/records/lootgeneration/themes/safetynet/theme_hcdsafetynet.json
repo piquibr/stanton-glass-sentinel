@@ -1,0 +1,33 @@
+{
+  "_RecordName_": "LootThemeRecord.Theme_HCDSafetyNet",
+  "_RecordId_": "9efff5ca-f063-491c-9473-27c89e68ce5f",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "LootThemeRecord",
+    "theme": {
+      "_Type_": "LootTheme_Manual",
+      "tags": {
+        "_Type_": "TagList",
+        "tags": [
+          {
+            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.5e98d41b-d499-4a9f-89b0-6c2a34ef81fd",
+            "_RecordId_": "5e98d41b-d499-4a9f-89b0-6c2a34ef81fd"}]},
+      "poolFilters": {
+        "_Type_": "PoolFilter_Sequence",
+        "filters": [
+          {
+            "_Type_": "PoolFilterInstance",
+            "name": "No event",
+            "mode": "Cumulative",
+            "filter": {
+              "_Type_": "PoolFilter_RecordRef",
+              "filterRecord": "file://./../../../../../../libs/foundry/records/lootgeneration/filters/v3poolfilter_noevent.json"}},
+          {
+            "_Type_": "PoolFilterInstance",
+            "name": "No faction",
+            "mode": "Cumulative",
+            "filter": {
+              "_Type_": "PoolFilter_RecordRef",
+              "filterRecord": "file://./../../../../../../libs/foundry/records/lootgeneration/filters/v3poolfilter_nofactions.json"}}]},
+      "secondaryChoices": []}}}

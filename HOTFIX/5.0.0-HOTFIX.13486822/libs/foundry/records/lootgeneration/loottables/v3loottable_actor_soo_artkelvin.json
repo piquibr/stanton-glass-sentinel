@@ -1,0 +1,59 @@
+{
+  "_RecordName_": "LootTableV3Record.V3LootTable_Actor_SOO_ArtKelvin",
+  "_RecordId_": "f01e176c-7113-483e-9034-8db4dd75f568",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LootTableV3Record",
+    "lootTable": {
+      "_Type_": "LootTableV3",
+      "lootArchetypes": [
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Ammo",
+          "weight": 3.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3_RecordRef",
+            "lootArchetypeRecord": "file://./../../../../../libs/foundry/records/lootgeneration/lootarchetypes/v3lootarchetype_weapons_ammo_large.json"},
+          "optionalData": [
+            {
+              "_Type_": "LootTableOptionalDataV3_DupeLimit",
+              "dupeLimit": 1}]},
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Medpens",
+          "weight": 1.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3_RecordRef",
+            "lootArchetypeRecord": "file://./../../../../../libs/foundry/records/lootgeneration/lootarchetypes/v3lootarchetype_medpen_healing.json"},
+          "optionalData": []},
+        {
+          "_Type_": "LootTableV3Entry",
+          "name": "Scrip",
+          "weight": 1.0,
+          "archetype": {
+            "_Type_": "LootArchetypeV3",
+            "entries": [
+              {
+                "_Type_": "LootArchetypeV3Entry",
+                "name": "Scrip",
+                "weight": 1.0,
+                "selector": {
+                  "_Type_": "LootArchetypeV3Selector_EntityClasses",
+                  "entityClasses": {
+                    "_Type_": "EntityClassList_Manual",
+                    "entityClasses": [
+                      "file://./../../../../../libs/foundry/records/entities/scitem/carryables/1h/carryable_1h_cy_physical_currency_scrip_council_1.json"]}},
+                "optionalData": [
+                  {
+                    "_Type_": "ArchetypeOptionalDataV3_StackSize",
+                    "stackSize": {
+                      "_Type_": "QuantityRange_Linear",
+                      "min": 5,
+                      "max": 5}}]}]},
+          "optionalData": [
+            {
+              "_Type_": "LootTableOptionalDataV3_PriorityChoice",
+              "priorityCount": 1},
+            {
+              "_Type_": "LootTableOptionalDataV3_ChoiceLimit",
+              "choiceLimit": 1}]}]}}}
