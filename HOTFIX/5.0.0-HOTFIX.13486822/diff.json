@@ -1,0 +1,94 @@
+{
+  "esquema": 1,
+  "canal": "HOTFIX",
+  "de": {
+    "versao": "5.0.0-LIVE.13468618",
+    "canal": "LIVE",
+    "manifesto": {
+      "canal": "LIVE",
+      "versao": "5.0.0",
+      "changelist": "13468618",
+      "pasta": "LIVE/5.0.0-LIVE.13468618",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.205.33738",
+        "BuildDateStamp": "Fri Dec 18 2026",
+        "BuildId": "d3a8a3b1-7ae2-45b7-a0e7-771fe5ae2de2",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": ""
+      },
+      "data_p4k": {
+        "bytes": 165450260480,
+        "modificado": "2026-12-19 10:17 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-19",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66770,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3429347314
+      }
+    }
+  },
+  "para": {
+    "versao": "5.0.0-HOTFIX.13486822",
+    "manifesto": {
+      "canal": "HOTFIX",
+      "versao": "5.0.0",
+      "changelist": "13486822",
+      "pasta": "HOTFIX/5.0.0-HOTFIX.13486822",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.205.51942",
+        "BuildDateStamp": "Tue Dec 22 2026",
+        "BuildId": "90fb2cbd-25f7-4a7b-8054-42bcc0c073d6",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": ""
+      },
+      "data_p4k": {
+        "bytes": 165384384512,
+        "modificado": "2026-12-23 00:13 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-23",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66770,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3429347314
+      }
+    }
+  },
+  "gerado": "2026-12-23T01:06:26Z",
+  "totais": {
+    "novos": 0,
+    "removidos": 0,
+    "alterados": 0,
+    "mudancas_comuns": 0,
+    "registros_com_mudanca_propria": 0,
+    "arquivos_git": 2
+  },
+  "categorias": [],
+  "novos": [],
+  "removidos": [],
+  "comuns": [],
+  "registros": [],
+  "textos": {
+    "en": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    },
+    "pt": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    },
+    "es": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    }
+  }
+}

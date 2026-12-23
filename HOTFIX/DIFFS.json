@@ -1,0 +1,25 @@
+{
+  "esquema": 1,
+  "canal": "HOTFIX",
+  "versoes": [
+    {
+      "versao": "5.0.0-HOTFIX.13486822",
+      "de": "5.0.0-LIVE.13468618",
+      "de_canal": "LIVE",
+      "changelist": "13486822",
+      "build": "5.0.205.51942",
+      "data_build": "Tue Dec 22 2026",
+      "build_id": "90fb2cbd-25f7-4a7b-8054-42bcc0c073d6",
+      "shelved": null,
+      "gerado": "2026-12-23T01:06:26Z",
+      "totais": {
+        "novos": 0,
+        "removidos": 0,
+        "alterados": 0,
+        "mudancas_comuns": 0,
+        "registros_com_mudanca_propria": 0,
+        "arquivos_git": 2
+      }
+    }
+  ]
+}
