@@ -1,0 +1,29 @@
+{
+  "_RecordName_": "CommsNotification.MCN_Northrock_Dubuisson_AmbushHideMarkedLocation",
+  "_RecordId_": "f7ec3866-e855-495e-844f-57db15979e11",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.4460eecc-f0e1-41dc-b56a-56261138ce1e",
+          "_RecordId_": "4460eecc-f0e1-41dc-b56a-56261138ce1e"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.52deb888-b69f-4928-8786-3bee7d47c8f8",
+          "_RecordId_": "52deb888-b69f-4928-8786-3bee7d47c8f8"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.b872a335-aa12-4310-baad-69e6108c0cf2",
+          "_RecordId_": "b872a335-aa12-4310-baad-69e6108c0cf2"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.3b2d199b-42e1-41d7-bb86-c577dcd14608",
+          "_RecordId_": "3b2d199b-42e1-41d7-bb86-c577dcd14608"}]},
+    "communicationName": "file://./../../../../../../../libs/foundry/records/communicationname/missioncommunications/ambushmission/ambush_hide.json",
+    "characterEntityClass": null,
+    "fakeCommsAudioEntityClass": "file://./../../../../../../../libs/foundry/records/entities/audio/fakecommsaudioentity_northrock_dubuisson.json",
+    "stage": "file://./../../../../../../../libs/foundry/records/commsnotificationstages/cns_test.json"}}

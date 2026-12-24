@@ -1,0 +1,33 @@
+{
+  "_RecordName_": "CommsNotification.MCN_Northrock_Dubuisson_SoO_Callout_LockedIFFI",
+  "_RecordId_": "5cd12646-cd07-4bfc-b3be-539ffa2d967b",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.4460eecc-f0e1-41dc-b56a-56261138ce1e",
+          "_RecordId_": "4460eecc-f0e1-41dc-b56a-56261138ce1e"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.52deb888-b69f-4928-8786-3bee7d47c8f8",
+          "_RecordId_": "52deb888-b69f-4928-8786-3bee7d47c8f8"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.4c856dbc-cd67-46cd-89bd-10d600e24b12",
+          "_RecordId_": "4c856dbc-cd67-46cd-89bd-10d600e24b12"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.97d95b54-4b15-458c-adf8-7a4a4679dab5",
+          "_RecordId_": "97d95b54-4b15-458c-adf8-7a4a4679dab5"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.cb86e04a-0e08-4e0e-906b-1ac5a475d9d0",
+          "_RecordId_": "cb86e04a-0e08-4e0e-906b-1ac5a475d9d0"}]},
+    "communicationName": "file://./../../../../../../../libs/foundry/records/communicationname/missioncommunications/soo/soo_callout_lockediffi.json",
+    "characterEntityClass": null,
+    "fakeCommsAudioEntityClass": "file://./../../../../../../../libs/foundry/records/entities/audio/fakecommsaudioentity_northrock_dubuisson.json",
+    "stage": "file://./../../../../../../../libs/foundry/records/commsnotificationstages/cns_test.json"}}

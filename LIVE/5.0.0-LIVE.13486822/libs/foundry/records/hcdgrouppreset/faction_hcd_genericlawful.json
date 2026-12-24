@@ -1,0 +1,49 @@
+{
+  "_RecordName_": "HierarchicalContextualDataPresetRecord.Faction_HCD_GenericLawful",
+  "_RecordId_": "0dd7aae2-6bcc-4f58-9650-f3173e11186c",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "HierarchicalContextualDataPresetRecord",
+    "HCDs": [
+      {
+        "_Type_": "LocationFactionContextData",
+        "factionIdentity": "file://./../../../../libs/foundry/records/factionidentity/factionidentity_genericlawful.json"},
+      {
+        "_Type_": "GeometryBaseHierarchicalData",
+        "ExternalWear": 0.2,
+        "ExternalDirt": 0.0,
+        "InternalWear": 0.0,
+        "InternalDirt": 0.0,
+        "TintPaletteOverride": "file://./../../../../libs/foundry/records/tintpalettes/locations/outpost/ht_a/ht_a_outpost_civilian_a.json"},
+      {
+        "_Type_": "LifetimeOverrideHierarchicalData",
+        "debugInfo": "Generic Override",
+        "densityLifetimeOverrideRef": "file://./../../../../libs/foundry/records/densityclasses/overrides/generic_lz_default.json"},
+      {
+        "_Type_": "LocationLootGenerationContextData",
+        "themes": [
+          "file://./../../../../libs/foundry/records/lootgeneration/themes/flavour/theme_flavour_wealth_midwealth.json",
+          "file://./../../../../libs/foundry/records/lootgeneration/themes/flavour/theme_flavour_tech_midtech.json",
+          "file://./../../../../libs/foundry/records/lootgeneration/themes/flavour/theme_flavour_lawfulness_mid.json",
+          "file://./../../../../libs/foundry/records/lootgeneration/themes/factions/theme_faction_civilians.json"],
+        "parentThemesToIgnore": {
+          "_Type_": "LootThemeSelector_Tags",
+          "tags": {
+            "_Type_": "TagsDNF",
+            "terms": [
+              {
+                "_Type_": "TagsDNFTerm",
+                "positiveTags": [
+                  {
+                    "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                    "_RecordName_": "Tag.0eae5b56-574a-489a-99a2-4964a2287733",
+                    "_RecordId_": "0eae5b56-574a-489a-99a2-4964a2287733"}],
+                "negativeTags": []},
+              {
+                "_Type_": "TagsDNFTerm",
+                "positiveTags": [
+                  {
+                    "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                    "_RecordName_": "Tag.ec5b3b9c-7d33-47ef-90a3-fc1ade5d3fef",
+                    "_RecordId_": "ec5b3b9c-7d33-47ef-90a3-fc1ade5d3fef"}],
+                "negativeTags": []}]}}}]}}

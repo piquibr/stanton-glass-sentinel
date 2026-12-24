@@ -1,0 +1,11 @@
+{
+  "_RecordName_": "NPCClassPool.NPCClasspool_Combatant_Criminal_Medium_Rifle_GenericOutlaws",
+  "_RecordId_": "121d85a5-ba4d-4c88-b78e-d09f9def0582",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "NPCClassPool",
+    "npcClasses": [
+      {
+        "_Type_": "NPCClassPoolEntry",
+        "weight": 1.0,
+        "npcClass": "file://./../../../../libs/foundry/records/actor/actors/v2_combatant_criminal_medium_rifle_genericoutlaws.json"}]}}

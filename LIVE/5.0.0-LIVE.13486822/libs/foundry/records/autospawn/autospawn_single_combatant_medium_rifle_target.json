@@ -1,0 +1,36 @@
+{
+  "_RecordName_": "AutoSpawn.AutoSpawn_Single_Combatant_Medium_Rifle_Target",
+  "_RecordId_": "4770812f-0063-4caf-95f7-a0df307f769e",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawn",
+    "autoSpawnData": {
+      "_Type_": "AutoSpawnData",
+      "class": {
+        "_Type_": "AutoSpawnArchetype",
+        "archetype": [
+          {
+            "_Type_": "NPCArchetypeWeight",
+            "weight": 1.0,
+            "record": "file://./../../../../libs/foundry/records/npcpool/npcarchetype_combatant_medium_rifle.json"}]},
+      "identity": null,
+      "initialActivity": "Sentry",
+      "onSpawnAssignment": null,
+      "minGroupSize": 1,
+      "maxGroupSize": 1,
+      "maxConcurrentSpawns": 1,
+      "maxSpawns": 1,
+      "minSpawnDelay": -1.0,
+      "maxSpawnDelay": -1.0,
+      "inventoryItems": [],
+      "entityTags": {
+        "_Type_": "TagList",
+        "tags": [
+          {
+            "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.6a7d46fa-68cc-4c1e-9e4d-73af17c3f3ea",
+            "_RecordId_": "6a7d46fa-68cc-4c1e-9e4d-73af17c3f3ea"},
+          {
+            "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.5dd5cf71-80b4-464e-9b5c-159f215c8ca9",
+            "_RecordId_": "5dd5cf71-80b4-464e-9b5c-159f215c8ca9"}]}}}}

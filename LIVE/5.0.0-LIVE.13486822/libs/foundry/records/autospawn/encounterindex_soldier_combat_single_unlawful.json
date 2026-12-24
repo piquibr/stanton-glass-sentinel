@@ -1,0 +1,26 @@
+{
+  "_RecordName_": "EncounterIndex.EncounterIndex_Soldier_Combat_Single_Unlawful",
+  "_RecordId_": "f922a50d-b2de-4eb1-ab6e-939daa012bd2",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "EncounterIndex",
+    "encounters": [
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_rifle_single_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatMedium",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_rifle_single_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatHard",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_rifle_single_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "SocialEasy",
+        "autoSpawns": []}]}}

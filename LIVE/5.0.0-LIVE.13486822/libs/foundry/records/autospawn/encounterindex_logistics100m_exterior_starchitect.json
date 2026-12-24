@@ -1,0 +1,35 @@
+{
+  "_RecordName_": "EncounterIndex.EncounterIndex_Logistics100m_Exterior_Starchitect",
+  "_RecordId_": "e3bd29b9-4c41-4ed8-af2a-d871f77ca1cc",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "EncounterIndex",
+    "encounters": [
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_shotgun_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combat_light_smg_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_rifle_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_rifle_single_starchitect.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_light_sniper_single_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatMedium",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_shotgun_single_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatHard",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_combatant_medium_shotgun_single_starchitect.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "SocialEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_engineer_single.json"]}]}}

@@ -1,0 +1,10 @@
+{
+  "_RecordName_": "AutoSpawns.AutoSpawns_EliminateSpecific_BossMedium_Single",
+  "_RecordId_": "e95d844f-5114-4db0-8af4-a04d3d28fd49",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "AutoSpawns",
+    "autoSpawnData": [
+      {
+        "_Type_": "AutoSpawnsDataRef",
+        "record": "file://./../../../../libs/foundry/records/autospawn/autospawn_single_combatant_medium_shotgun_target.json"}]}}

@@ -1,0 +1,39 @@
+{
+  "_RecordName_": "EncounterIndex.EncounterIndex_Workers_Logistics_Four",
+  "_RecordId_": "621c6846-dafc-4a5e-ad5c-038705935136",
+  "_RecordTag_": "MissionFeatures",
+  "_RecordValue_": {
+    "_Type_": "EncounterIndex",
+    "encounters": [
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "SocialEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "SocialMedium",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "SocialHard",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json"]},
+      {
+        "_Type_": "EncounterIndexEntry",
+        "encounterPreset": "CombatEasy",
+        "autoSpawns": [
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json",
+          "file://./../../../../libs/foundry/records/autospawn/autospawns_logistics_single.json"]}]}}

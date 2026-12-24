@@ -1,0 +1,23 @@
+{
+  "_RecordName_": "Faction.Faction_Reputation_Lawful_HockrowAgency",
+  "_RecordId_": "a4883578-c5b6-4449-9326-2120ca546d61",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "Faction",
+    "name": "@LOC_UNINITIALIZED",
+    "description": "@LOC_EMPTY",
+    "defaultReaction": "Neutral",
+    "alliedFactions": [
+      "file://./../../../../libs/foundry/records/factions/faction_special_alliedtoall.json"],
+    "enemyFactions": [],
+    "friendlyFireBehaviorOverrides": [
+      {
+        "_Type_": "FriendlyFireReactionOverride",
+        "reactionType": "Neutral",
+        "shouldAllowFriendlyFire": false}],
+    "factionType": "Lawful",
+    "ableToArrest": false,
+    "policesLawfulTrespass": false,
+    "policesCriminality": false,
+    "noLegalRights": false,
+    "factionReputationRef": "file://./../../../../libs/foundry/records/factions/factionreputation/factionreputation_lawful_hockrowagency.json"}}

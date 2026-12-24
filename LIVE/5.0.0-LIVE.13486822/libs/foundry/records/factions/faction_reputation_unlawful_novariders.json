@@ -1,0 +1,20 @@
+{
+  "_RecordName_": "Faction.Faction_Reputation_Unlawful_NovaRiders",
+  "_RecordId_": "7af596a4-645b-4214-aafe-8affb7b2119b",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "Faction",
+    "name": "@LOC_UNINITIALIZED",
+    "description": "@LOC_EMPTY",
+    "defaultReaction": "Neutral",
+    "alliedFactions": [
+      "file://./../../../../libs/foundry/records/factions/faction_special_alliedtoall.json",
+      "file://./../../../../libs/foundry/records/factions/faction_creature_neutral_livestock.json"],
+    "enemyFactions": [],
+    "friendlyFireBehaviorOverrides": [],
+    "factionType": "Unlawful",
+    "ableToArrest": false,
+    "policesLawfulTrespass": false,
+    "policesCriminality": false,
+    "noLegalRights": true,
+    "factionReputationRef": null}}

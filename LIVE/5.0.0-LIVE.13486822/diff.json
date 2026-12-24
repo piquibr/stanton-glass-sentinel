@@ -1,0 +1,329 @@
+{
+  "esquema": 1,
+  "canal": "LIVE",
+  "de": {
+    "versao": "5.0.0-LIVE.13468618",
+    "canal": "LIVE",
+    "manifesto": {
+      "canal": "LIVE",
+      "versao": "5.0.0",
+      "changelist": "13468618",
+      "pasta": "LIVE/5.0.0-LIVE.13468618",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.205.33738",
+        "BuildDateStamp": "Fri Dec 18 2026",
+        "BuildId": "d3a8a3b1-7ae2-45b7-a0e7-771fe5ae2de2",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": ""
+      },
+      "data_p4k": {
+        "bytes": 165450260480,
+        "modificado": "2026-12-19 10:17 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-19",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66770,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3429347314
+      }
+    }
+  },
+  "para": {
+    "versao": "5.0.0-LIVE.13486822",
+    "manifesto": {
+      "canal": "LIVE",
+      "versao": "5.0.0",
+      "changelist": "13486822",
+      "pasta": "LIVE/5.0.0-LIVE.13486822",
+      "build_manifest": {
+        "Branch": "sc-alpha-5.0.0",
+        "Version": "5.0.205.51942",
+        "BuildDateStamp": "Tue Dec 22 2026",
+        "BuildId": "90fb2cbd-25f7-4a7b-8054-42bcc0c073d6",
+        "Tag": "public",
+        "Config": "shipping",
+        "Shelved_Change": ""
+      },
+      "data_p4k": {
+        "bytes": 167559143424,
+        "modificado": "2026-12-24 13:26 (Europe/Madrid)"
+      },
+      "extraido_em": "2026-12-24",
+      "extrator": "StarBreaker (dcb extract --format json, sem filtro; p4k extract de **/Localization/**/global.ini)",
+      "conteudo": {
+        "registros_datacore": 66770,
+        "arquivos_localizacao": 11,
+        "bytes_total": 3429347314
+      }
+    }
+  },
+  "gerado": "2026-12-24T12:45:44Z",
+  "totais": {
+    "novos": 0,
+    "removidos": 0,
+    "alterados": 0,
+    "mudancas_comuns": 0,
+    "registros_com_mudanca_propria": 0,
+    "arquivos_git": 2
+  },
+  "categorias": [],
+  "novos": [],
+  "removidos": [],
+  "comuns": [],
+  "registros": [],
+  "textos": {
+    "en": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    },
+    "pt": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    },
+    "es": {
+      "novos": [],
+      "removidos": [],
+      "alterados": []
+    }
+  },
+  "arquivos": {
+    "esquema": 1,
+    "total_de": 1429743,
+    "total_para": 1429743,
+    "brutos": 714,
+    "so_formato": 666,
+    "nao_conferidos": 0,
+    "programa": [
+      {
+        "arquivo": "CIGSocial.dll",
+        "de": 12130816,
+        "para": 12130816
+      },
+      {
+        "arquivo": "OpenXRWrapper.dll",
+        "de": 79360,
+        "para": 79360
+      },
+      {
+        "arquivo": "StarCitizen.exe",
+        "de": 183114240,
+        "para": 183128576
+      }
+    ],
+    "grupos": [
+      {
+        "id": "animacoes",
+        "novos": 0,
+        "removidos": 0,
+        "alterados": 2,
+        "nomes": [
+          {
+            "t": "~",
+            "n": "Data/Animations/Characters/Human/male_v7/ai/civ/beds/ai_civ_lie_00_ntrl_b_long_idle_02.cax"
+          },
+          {
+            "t": "~",
+            "n": "Data/Animations/Characters/Human/male_v7/ai/civ/beds/ai_civ_lie_00_ntrl_b_long_idle_02_with_sleepwear.cax"
+          }
+        ]
+      },
+      {
+        "id": "gerado",
+        "novos": 0,
+        "removidos": 0,
+        "alterados": 7,
+        "nomes": [
+          {
+            "t": "~",
+            "n": "Data/Localization/common.set"
+          },
+          {
+            "t": "~",
+            "n": "Data/Localization/global.set"
+          },
+          {
+            "t": "~",
+            "n": "Engine/PSOCache.pso"
+          },
+          {
+            "t": "~",
+            "n": "Engine/ShaderCache_D3D11.pak"
+          },
+          {
+            "t": "~",
+            "n": "Engine/ShaderCache_Vulkan.pak"
+          },
+          {
+            "t": "~",
+            "n": "Engine/ShaderList_PC.txt"
+          },
+          {
+            "t": "~",
+            "n": "Engine/ShaderList_Vulkan.txt"
+          }
+        ]
+      },
+      {
+        "id": "ia",
+        "novos": 0,
+        "removidos": 0,
+        "alterados": 24,
+        "nomes": [
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/Combat/HelperFunctions/MonitorLostThreat.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/ExitLowReaction.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/GeneralCivilianReaction.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/GeneralReaction.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/GeneralReactionAnimate.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/GeneralReactionBypass.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/GeneralReactionEnter.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/GeneralReactionExit.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/GeneralReactionExitUsable.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/GeneralReactionGetReactionCause.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/GeneralReactionInvestigate.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/GeneralReactionLoop.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/GeneralReactionUnholsterWeapon.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/MoveToOrNearReferencePoint.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/NoWeaponCombatEscalate.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/ReactToAimedAt.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/ReactToBody.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/ReactToGrenade.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/HelperFunctions/ReactToTargetDowned.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/VisualThreatReaction/FirstReaction_OnAimedAt.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/VisualThreatReaction/FirstReaction_OnFriendlyNoticedThreat.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/FirstReactions/VisualThreatReaction/FirstReaction_OnNeutralArmedPlayerSeen.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/HelperFunctions/ExitCombat.xml"
+          },
+          {
+            "t": "~",
+            "n": "Data/Libs/Subsumption/Activities/Actor_Combat/HumanCombat/NoCombat/Cower.xml"
+          }
+        ]
+      },
+      {
+        "id": "modelos",
+        "novos": 0,
+        "removidos": 0,
+        "alterados": 7,
+        "nomes": [
+          {
+            "t": "~",
+            "n": "Data/Objects/Characters/Creatures/kopion/kopion_horn_01_lod1.cgf"
+          },
+          {
+            "t": "~",
+            "n": "Data/Objects/Characters/Creatures/kopion/kopion_horn_01_lod2.cgf"
+          },
+          {
+            "t": "~",
+            "n": "Data/Objects/Characters/Creatures/kopion/kopion_horn_01_lod3.cgf"
+          },
+          {
+            "t": "~",
+            "n": "Data/Objects/Characters/Creatures/quasigrazer/quasigrazer_spacecow_egg_m_01_lod2.cgf"
+          },
+          {
+            "t": "~",
+            "n": "Data/Objects/Characters/Creatures/quasigrazer/quasigrazer_spacecow_tongue_m_02_lod1.cgf"
+          },
+          {
+            "t": "~",
+            "n": "Data/Objects/Characters/Creatures/quasigrazer/quasigrazer_spacecow_tongue_m_02_lod3.cgf"
+          },
+          {
+            "t": "~",
+            "n": "Data/Objects/Characters/Creatures/quasigrazer/quasigrazer_spacecow_tongue_m_02_lod5.cgf"
+          }
+        ]
+      },
+      {
+        "id": "texturas",
+        "novos": 0,
+        "removidos": 0,
+        "alterados": 2,
+        "nomes": [
+          {
+            "t": "~",
+            "n": "Data/Textures/VFX/energy/flamefractal_5x5.dds"
+          },
+          {
+            "t": "~",
+            "n": "Data/Textures/VFX/water/drool_water.dds"
+          }
+        ]
+      }
+    ]
+  }
+}

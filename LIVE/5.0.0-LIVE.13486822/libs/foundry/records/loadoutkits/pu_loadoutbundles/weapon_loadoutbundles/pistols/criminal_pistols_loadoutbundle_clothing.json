@@ -1,0 +1,31 @@
+{
+  "_RecordName_": "SLoadoutAssortment.criminal_pistols_Loadoutbundle_clothing",
+  "_RecordId_": "05af06df-f896-4a07-81ae-42a9383c013f",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "SLoadoutAssortment",
+    "Requirement": null,
+    "GroupedLoadouts": [
+      {
+        "_Type_": "SGroupedLoadouts",
+        "Group": "SecondaryWeapon",
+        "Requirement": {
+          "_Type_": "SLoadoutRequirementTags",
+          "RequiredTags": [],
+          "BannedTags": [
+            {
+              "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+              "_RecordName_": "Tag.b7bacdf6-28f8-4d81-a1f2-ddcd4de7965f",
+              "_RecordId_": "b7bacdf6-28f8-4d81-a1f2-ddcd4de7965f"}]},
+        "Loadouts": [
+          {
+            "_Type_": "SItemPortLoadoutRandomGeneratedParams",
+            "WearRange": null,
+            "DirtRange": null,
+            "SkipInventoryItemsOnMissionEntities": false,
+            "InventoryItems": [],
+            "GenerationSeed": 0,
+            "LoadoutAssortments": [
+              "file://./../../../../../../../libs/foundry/records/loadoutkits/pu_loadoutbundles/weapon_loadoutbundles/pistols/ksar_pistol_loadoutbundle_clothing.json",
+              "file://./../../../../../../../libs/foundry/records/loadoutkits/pu_loadoutbundles/weapon_loadoutbundles/pistols/none_pistol_loadoutbundle_clothing.json",
+              "file://./../../../../../../../libs/foundry/records/loadoutkits/pu_loadoutbundles/weapon_loadoutbundles/pistols/gmni_pistol_loadoutbundle_clothing.json"]}]}]}}

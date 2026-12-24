@@ -1,0 +1,33 @@
+{
+  "_RecordName_": "ModuleDeclaration.PickupDropoff_Vehicle",
+  "_RecordId_": "7d03da4f-6bf0-4c46-b0ff-77954f11f6eb",
+  "_RecordTag_": "Design",
+  "_RecordValue_": {
+    "_Type_": "ModuleDeclaration",
+    "module": "Libs/Subsumption/Missions/PU/Modules/PickupDropOff_Vehicle/PickupDropOff_Vehicle.xml",
+    "moduleType": {
+      "_Type_": "ModuleDeclarationType_Mission",
+      "requiredLocationModules": [],
+      "requiredResourceSlot": null,
+      "pausesLocationNPCAutospawns": false},
+    "locationEntities": [
+      {
+        "_Pointer_": "ptr:1",
+        "_Type_": "ModuleLocationEntities_Static",
+        "debugName": "Spawn_Tagpoint",
+        "requiredForInit": true,
+        "optional": false,
+        "acquiringStrategy": {
+          "_Type_": "ModuleLocationEntitiesAcquiringStrategy_ExactCount",
+          "count": 1},
+        "entityDeclarations": [
+          "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationentitytypes/ground_vehicle_spawn.json"]}],
+    "properties": [],
+    "spawnedEntities": [],
+    "declaredObjectives": [],
+    "declaredVariables": [
+      {
+        "_Type_": "VariableDeclaration_LocationEntities",
+        "subsumptionVariableName": "Spawn_Tagpoint_O",
+        "locationEntities": [
+          "_PointsTo_:ptr:1"]}]}}

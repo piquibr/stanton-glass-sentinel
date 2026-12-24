@@ -1,0 +1,47 @@
+{
+  "_RecordName_": "LootThemeRecord.Theme_Event_DCDelving",
+  "_RecordId_": "bc4fc7b7-5b50-4261-bd9f-f164c606035e",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "LootThemeRecord",
+    "theme": {
+      "_Type_": "LootTheme_Manual",
+      "tags": {
+        "_Type_": "TagList",
+        "tags": [
+          {
+            "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+            "_RecordName_": "Tag.8b494c6f-d29d-41ee-8c84-e85b62f55669",
+            "_RecordId_": "8b494c6f-d29d-41ee-8c84-e85b62f55669"}]},
+      "poolFilters": {
+        "_Type_": "PoolFilter_Sequence",
+        "filters": [
+          {
+            "_Type_": "PoolFilterInstance",
+            "name": "Remove all events",
+            "mode": "Cumulative",
+            "filter": {
+              "_Type_": "PoolFilter_Tags",
+              "tagFilter": {
+                "_Type_": "TagsDNFTerm",
+                "positiveTags": [],
+                "negativeTags": [
+                  {
+                    "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                    "_RecordName_": "Tag.85e008e3-cc4e-4d13-98f6-b33c234dd82c",
+                    "_RecordId_": "85e008e3-cc4e-4d13-98f6-b33c234dd82c"}]}}},
+          {
+            "_Type_": "PoolFilterInstance",
+            "name": "Add back in specific event",
+            "mode": "Additive",
+            "filter": {
+              "_Type_": "PoolFilter_Tags",
+              "tagFilter": {
+                "_Type_": "TagsDNFTerm",
+                "positiveTags": [
+                  {
+                    "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                    "_RecordName_": "Tag.6c42138f-0f96-4ccc-a4de-e0482667d315",
+                    "_RecordId_": "6c42138f-0f96-4ccc-a4de-e0482667d315"}],
+                "negativeTags": []}}}]},
+      "secondaryChoices": []}}}

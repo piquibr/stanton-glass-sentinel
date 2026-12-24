@@ -1,0 +1,42 @@
+{
+  "_RecordName_": "LootArchetypeV3Record.V3LootArchetype_DoorAccessKeycard",
+  "_RecordId_": "bb0dd2b7-ebe6-40c9-8e91-dcb6dae6fa2c",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "LootArchetypeV3Record",
+    "lootArchetype": {
+      "_Type_": "LootArchetypeV3",
+      "entries": [
+        {
+          "_Type_": "LootArchetypeV3Entry",
+          "name": "Keycard low sec",
+          "weight": 50.0,
+          "selector": {
+            "_Type_": "LootArchetypeV3Selector_EntityClasses",
+            "entityClasses": {
+              "_Type_": "EntityClassList_Manual",
+              "entityClasses": [
+                "file://./../../../../../libs/foundry/records/entities/scitem/gameplayinteractables/readablechips/gpi_readablechip_keycard_faction_a_lowsec.json"]}},
+          "optionalData": []},
+        {
+          "_Type_": "LootArchetypeV3Entry",
+          "name": "Keycard medium sec",
+          "weight": 35.0,
+          "selector": {
+            "_Type_": "LootArchetypeV3Selector_EntityClasses",
+            "entityClasses": {
+              "_Type_": "EntityClassList_Manual",
+              "entityClasses": [
+                "file://./../../../../../libs/foundry/records/entities/scitem/gameplayinteractables/readablechips/gpi_readablechip_keycard_faction_a_medsec.json"]}},
+          "optionalData": []},
+        {
+          "_Type_": "LootArchetypeV3Entry",
+          "name": "Keycard high sec",
+          "weight": 15.0,
+          "selector": {
+            "_Type_": "LootArchetypeV3Selector_EntityClasses",
+            "entityClasses": {
+              "_Type_": "EntityClassList_Manual",
+              "entityClasses": [
+                "file://./../../../../../libs/foundry/records/entities/scitem/gameplayinteractables/readablechips/gpi_readablechip_keycard_faction_a_highsec.json"]}},
+          "optionalData": []}]}}}

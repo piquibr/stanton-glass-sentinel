@@ -1,0 +1,37 @@
+{
+  "_RecordName_": "CommsNotification.MCN_Northrock_Dubuisson_SoO_SecurityReset_FirstTime_All",
+  "_RecordId_": "3d7dc133-a172-4c67-8023-9e1c3369fbbc",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "CommsNotification",
+    "tags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.4460eecc-f0e1-41dc-b56a-56261138ce1e",
+          "_RecordId_": "4460eecc-f0e1-41dc-b56a-56261138ce1e"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.52deb888-b69f-4928-8786-3bee7d47c8f8",
+          "_RecordId_": "52deb888-b69f-4928-8786-3bee7d47c8f8"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.4c856dbc-cd67-46cd-89bd-10d600e24b12",
+          "_RecordId_": "4c856dbc-cd67-46cd-89bd-10d600e24b12"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.9c132978-099a-46bc-9b19-9d77bcef8b9b",
+          "_RecordId_": "9c132978-099a-46bc-9b19-9d77bcef8b9b"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.ed85d3eb-29be-4029-b577-bfe93c2ef7f1",
+          "_RecordId_": "ed85d3eb-29be-4029-b577-bfe93c2ef7f1"},
+        {
+          "_RecordPath_": "file://./../../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.5692a6ce-9d29-473e-aba7-191d8c53dba6",
+          "_RecordId_": "5692a6ce-9d29-473e-aba7-191d8c53dba6"}]},
+    "communicationName": "file://./../../../../../../../libs/foundry/records/communicationname/missioncommunications/soo/soo_securityreset_firsttime_allreset.json",
+    "characterEntityClass": null,
+    "fakeCommsAudioEntityClass": "file://./../../../../../../../libs/foundry/records/entities/audio/fakecommsaudioentity_northrock_dubuisson.json",
+    "stage": "file://./../../../../../../../libs/foundry/records/commsnotificationstages/cns_test.json"}}

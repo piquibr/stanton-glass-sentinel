@@ -1,0 +1,87 @@
+{
+  "_RecordName_": "CraftingBlueprintRecord.BP_CRAFT_klwe_optics_tsco_2_5x_s2",
+  "_RecordId_": "ee30f6c9-3309-4dbf-b5ee-c412a6cc10c2",
+  "_RecordTag_": "SystemsDesign",
+  "_RecordValue_": {
+    "_Type_": "CraftingBlueprintRecord",
+    "blueprint": {
+      "_Type_": "CraftingBlueprint",
+      "category": {
+        "_RecordPath_": "file://./../../../../../../../../../libs/foundry/records/crafting/blueprintcategories/blueprintcategorydatabase.json",
+        "_RecordName_": "BlueprintCategoryRecord.FPSWeapons",
+        "_RecordId_": "f9ccf95d-ad0e-4c33-97e0-e56c847a7e37"},
+      "blueprintName": "@LOC_PLACEHOLDER",
+      "processSpecificData": {
+        "_Type_": "CraftingProcess_Creation",
+        "entityClass": "file://./../../../../../../../../../libs/foundry/records/entities/scitem/weapons/weapon_modifier/klwe_optics_tsco_2_5x_s2.json"},
+      "tiers": [
+        {
+          "_Type_": "CraftingBlueprintTier",
+          "recipe": {
+            "_Type_": "CraftingRecipe",
+            "processSpecificData": null,
+            "costs": {
+              "_Type_": "CraftingRecipeCosts",
+              "craftTime": {
+                "_Type_": "TimeValue_Partitioned",
+                "days": 0,
+                "hours": 0,
+                "minutes": 0,
+                "seconds": 45.0},
+              "mandatoryCost": {
+                "_Type_": "CraftingCost_Select",
+                "context": [
+                  {
+                    "_Type_": "CraftingCostContext_ResultCompositionInclusion",
+                    "option": "Exclude"}],
+                "nameInfo": {
+                  "_Type_": "CraftingNameInfo",
+                  "debugName": "ASPECTS",
+                  "displayName": "@LOC_PLACEHOLDER"},
+                "count": 2,
+                "options": [
+                  {
+                    "_Type_": "CraftingCost_Select",
+                    "context": [],
+                    "nameInfo": {
+                      "_Type_": "CraftingNameInfo",
+                      "debugName": "LENSES",
+                      "displayName": "@crafting_ui_slotname_lenses"},
+                    "count": 1,
+                    "options": [
+                      {
+                        "_Type_": "CraftingCost_Resource",
+                        "context": [],
+                        "resource": {
+                          "_RecordPath_": "file://./../../../../../../../../../libs/foundry/records/resourcetypedatabase/resourcetypedatabase.json",
+                          "_RecordName_": "ResourceType.Quartz",
+                          "_RecordId_": "35121003-f1af-481a-b16f-7f48d8af0efb"},
+                        "quantity": {
+                          "_Type_": "SStandardCargoUnit",
+                          "standardCargoUnits": 0.13},
+                        "minQuality": 0}]},
+                  {
+                    "_Type_": "CraftingCost_Select",
+                    "context": [],
+                    "nameInfo": {
+                      "_Type_": "CraftingNameInfo",
+                      "debugName": "CASING",
+                      "displayName": "@crafting_ui_slotname_casing"},
+                    "count": 1,
+                    "options": [
+                      {
+                        "_Type_": "CraftingCost_Resource",
+                        "context": [],
+                        "resource": {
+                          "_RecordPath_": "file://./../../../../../../../../../libs/foundry/records/resourcetypedatabase/resourcetypedatabase.json",
+                          "_RecordName_": "ResourceType.Hephaestanite",
+                          "_RecordId_": "61189578-ed7a-4491-9774-37ae2f82b8b0"},
+                        "quantity": {
+                          "_Type_": "SStandardCargoUnit",
+                          "standardCargoUnits": 0.12},
+                        "minQuality": 0}]}]},
+              "optionalCosts": []},
+            "results": {
+              "_Type_": "CraftingRecipeResults",
+              "results": []}},
+          "research": null}]}}}

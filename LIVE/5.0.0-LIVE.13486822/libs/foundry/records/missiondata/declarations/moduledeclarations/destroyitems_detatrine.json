@@ -1,0 +1,18 @@
+{
+  "_RecordName_": "ModuleDeclaration.DestroyItems_Detatrine",
+  "_RecordId_": "2ae36ed1-0e7a-4e73-9896-bf9043778e90",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "ModuleDeclaration",
+    "module": "Libs/Subsumption/Missions/PU/Missions/DestroyItems.xml",
+    "moduleType": {
+      "_Type_": "ModuleDeclarationType_Mission",
+      "requiredLocationModules": [
+        "file://./../../../../../../libs/foundry/records/missiondata/declarations/moduledeclarations/location_entityspawnmanager.json"],
+      "requiredResourceSlot": null,
+      "pausesLocationNPCAutospawns": false},
+    "locationEntities": [],
+    "properties": [],
+    "spawnedEntities": [],
+    "declaredObjectives": [],
+    "declaredVariables": []}}

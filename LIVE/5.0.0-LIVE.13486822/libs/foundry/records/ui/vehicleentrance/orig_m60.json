@@ -1,0 +1,39 @@
+{
+  "_RecordName_": "SEntrancesDef.ORIG_M60",
+  "_RecordId_": "702729e8-6fb5-487e-9aed-a1f7ad4a1584",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "SEntrancesDef",
+    "boundingBoxScale": {
+      "_Type_": "Vec3",
+      "x": 1.5,
+      "y": 1.5,
+      "z": 1.5},
+    "boundingBoxOffset": {
+      "_Type_": "Vec3",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0},
+    "entranceArray": [
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_ladder",
+        "jointName": "orig_m60",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": -1.641,
+          "y": 1.75,
+          "z": 0.16},
+        "shipState": "Grounded"},
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_canopy",
+        "jointName": "orig_m60",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": 0.0,
+          "y": 1.887,
+          "z": 1.111},
+        "shipState": "Flying"}]}}

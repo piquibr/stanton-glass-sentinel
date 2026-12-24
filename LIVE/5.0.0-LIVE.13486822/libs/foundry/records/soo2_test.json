@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "SOCInstanceRulesConfig.SOO2_Test",
+  "_RecordId_": "d3387546-f53d-4e7e-be34-93166ddc1ddf",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "SOCInstanceRulesConfig",
+    "locNameId": "@ui_interactor_lobby",
+    "cleanupStrategy": "Bury",
+    "instanceLocationType": "DungeonClosed",
+    "creationCooldown": 3.0,
+    "joinCooldown": 3.0,
+    "lifeTime": 1800.0,
+    "maxCapacity": 4,
+    "ignoreCooldowns": false,
+    "ignoreCreationLimits": false,
+    "requiredPartySize": 0}}

@@ -1,0 +1,13 @@
+{
+  "_RecordName_": "AudioEnvironment.Environment_Int_Metal_Huge",
+  "_RecordId_": "1e8baed7-3aa0-4c61-9f93-d91c06c307fc",
+  "_RecordTag_": "Audio",
+  "_RecordValue_": {
+    "_Type_": "AudioEnvironment",
+    "wwiseEnvironmentName": "VERB_SYS_INT_Metal_Huge",
+    "interiorityMinimum": 0.95,
+    "interiorityMaximum": 1.0,
+    "sizeMinimum": 10.0,
+    "sizeMaximum": 250.0,
+    "primarySurfaceType": "metal_dense",
+    "secondarySurfaceType": "concrete_dense"}}

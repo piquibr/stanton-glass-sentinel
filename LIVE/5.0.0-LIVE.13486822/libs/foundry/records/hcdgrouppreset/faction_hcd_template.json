@@ -1,0 +1,48 @@
+{
+  "_RecordName_": "HierarchicalContextualDataPresetRecord.Faction_HCD_TEMPLATE",
+  "_RecordId_": "268d7f63-1291-44d3-8546-a7579404bf5a",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "HierarchicalContextualDataPresetRecord",
+    "HCDs": [
+      {
+        "_Type_": "LocationFactionContextData",
+        "factionIdentity": null},
+      {
+        "_Type_": "GeometryBaseHierarchicalData",
+        "ExternalWear": 0.0,
+        "ExternalDirt": 0.0,
+        "InternalWear": 0.0,
+        "InternalDirt": 0.0,
+        "TintPaletteOverride": null},
+      {
+        "_Type_": "LifetimeOverrideHierarchicalData",
+        "debugInfo": "Generic Override",
+        "densityLifetimeOverrideRef": "file://./../../../../libs/foundry/records/densityclasses/overrides/generic_lz_default.json"},
+      {
+        "_Type_": "LocationLootGenerationContextData",
+        "themes": [
+          "file://./../../../../libs/foundry/records/lootgeneration/themes/flavour/theme_flavour_wealth_midwealth.json",
+          "file://./../../../../libs/foundry/records/lootgeneration/themes/flavour/theme_flavour_tech_midtech.json",
+          "file://./../../../../libs/foundry/records/lootgeneration/themes/flavour/theme_flavour_lawfulness_mid.json"],
+        "parentThemesToIgnore": {
+          "_Type_": "LootThemeSelector_Tags",
+          "tags": {
+            "_Type_": "TagsDNF",
+            "terms": [
+              {
+                "_Type_": "TagsDNFTerm",
+                "positiveTags": [
+                  {
+                    "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                    "_RecordName_": "Tag.0eae5b56-574a-489a-99a2-4964a2287733",
+                    "_RecordId_": "0eae5b56-574a-489a-99a2-4964a2287733"}],
+                "negativeTags": []},
+              {
+                "_Type_": "TagsDNFTerm",
+                "positiveTags": [
+                  {
+                    "_RecordPath_": "file://./../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+                    "_RecordName_": "Tag.ec5b3b9c-7d33-47ef-90a3-fc1ade5d3fef",
+                    "_RecordId_": "ec5b3b9c-7d33-47ef-90a3-fc1ade5d3fef"}],
+                "negativeTags": []}]}}}]}}

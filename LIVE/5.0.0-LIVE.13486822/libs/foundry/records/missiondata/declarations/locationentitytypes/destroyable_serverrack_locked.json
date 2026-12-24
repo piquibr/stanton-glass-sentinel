@@ -1,0 +1,24 @@
+{
+  "_RecordName_": "LocationEntityDeclaration.Destroyable_ServerRack_Locked",
+  "_RecordId_": "74a8d379-737e-444e-9ac5-6b6aa8f6f12b",
+  "_RecordTag_": "MissionDesign",
+  "_RecordValue_": {
+    "_Type_": "LocationEntityDeclaration",
+    "entityTags": {
+      "_Type_": "TagList",
+      "tags": [
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.e98fcc7f-632e-4ac0-8c61-7e63be3780c3",
+          "_RecordId_": "e98fcc7f-632e-4ac0-8c61-7e63be3780c3"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.cdbd1a06-1f45-425f-8f33-140c152ecc83",
+          "_RecordId_": "cdbd1a06-1f45-425f-8f33-140c152ecc83"},
+        {
+          "_RecordPath_": "file://./../../../../../../libs/foundry/records/tagdatabase/tagdatabase.tagdatabase.json",
+          "_RecordName_": "Tag.9548288a-d04c-4341-8af1-48f48c8558c0",
+          "_RecordId_": "9548288a-d04c-4341-8af1-48f48c8558c0"}]},
+    "type": {
+      "_Type_": "LocationEntityType_StaticEntity"},
+    "resourceSlot": "file://./../../../../../../libs/foundry/records/missiondata/declarations/locationresourceslots/destroyservers.json"}}

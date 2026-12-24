@@ -1,0 +1,16 @@
+{
+  "_RecordName_": "SReputationContextUI.ReputationContext_Planet",
+  "_RecordId_": "4673d272-cb5a-43a1-90ed-fbf8aa725378",
+  "_RecordTag_": "Unknown",
+  "_RecordValue_": {
+    "_Type_": "SReputationContextUI",
+    "sortOrderScope": "Alphabetical",
+    "primaryScopeContext": {
+      "_Type_": "SReputationScopeContextUI",
+      "scope": "file://./../../../../../libs/foundry/records/reputation/scopes/reputationscope_affinity.json",
+      "propertiesBB": []},
+    "scopeContextList": [
+      {
+        "_Type_": "SReputationScopeContextUI",
+        "scope": "file://./../../../../../libs/foundry/records/reputation/scopes/factionreputationscope.json",
+        "propertiesBB": []}]}}

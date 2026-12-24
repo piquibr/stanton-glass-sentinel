@@ -1,0 +1,28 @@
+{
+  "_RecordName_": "SEntrancesDef.GAMA_Hyun",
+  "_RecordId_": "611d31ed-1650-4822-8059-86b7baffa025",
+  "_RecordTag_": "Ship",
+  "_RecordValue_": {
+    "_Type_": "SEntrancesDef",
+    "boundingBoxScale": {
+      "_Type_": "Vec3",
+      "x": 1.2,
+      "y": 1.2,
+      "z": 1.2},
+    "boundingBoxOffset": {
+      "_Type_": "Vec3",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0},
+    "entranceArray": [
+      {
+        "_Type_": "SCEntranceItem",
+        "entranceName": "@entrance_airlock",
+        "jointName": "gama_hyun",
+        "optionalItemPortName": "",
+        "positionOffset": {
+          "_Type_": "Vec3",
+          "x": -1.2645,
+          "y": -19.0476,
+          "z": 9.9923},
+        "shipState": "Both"}]}}
